@@ -1,0 +1,36 @@
+# Local development
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+*.p12
+
+# Keep private examples and human review exports out of Git
+private/
+chats/
+uploads/
+exports/
+reviewer*.json
+resolution*.json
+PlanTrace-analysis*.json
+plantrace-analysis*.json
+*responses*.json
+
+# Generated notebook outputs
+trial/
+PlanTrace-*-Results.zip

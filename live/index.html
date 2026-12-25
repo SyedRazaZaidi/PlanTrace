@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PlanTrace · Guided demo</title><meta name="theme-color" content="#0a312e"><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head>
+<body data-page="guide">
+<div id="shade" hidden></div>
+<aside id="rail" inert>
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M8 7v14q0 8 8 8h12M8 17Q21 17 27 7" stroke="currentColor" stroke-width="3.5"/><circle cx="8" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="29" r="5.3" fill="currentColor"/></svg>PlanTrace<button data-i="x" id="closeRail" aria-label="Close navigation" title="Close menu"></button></div>
+<div class="cap">Workspace</div>
+<nav><button data-tab="guide"><i data-i="present"></i>Guided demo</button><button data-tab="lab"><i data-i="lab"></i>Chat lab</button><button data-tab="library"><i data-i="grid"></i>Examples</button><button data-tab="charts"><i data-i="stats"></i>Results</button><button data-tab="study"><i data-i="review"></i>Human review</button><button data-tab="files"><i data-i="folder"></i>Project files</button></nav>
+<div class="cap cap2">Demo picks</div><div id="samples"></div><button id="seeAll">Browse 60 chats <i data-i="arrow"></i></button>
+<div class="sideEnd"><div id="sideArt"></div>
+<a id="bundle" class="lime btn" href="/PlanTrace-05-Data.zip" download><i data-i="download"></i><span>Evaluation data</span></a>
+<div class="course"><b>AIDC 3063</b><small>Natural Language Processing</small></div></div>
+</aside>
+<main>
+<header class="mast"><div class="mastWrap">
+<div class="row brandRow"><button class="icon" id="hamb" aria-label="Open menu" aria-expanded="false" data-i="menu"></button><button id="homeMark" aria-label="PlanTrace home"><span><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M8 7v14q0 8 8 8h12M8 17Q21 17 27 7" stroke="currentColor" stroke-width="3.5"/><circle cx="8" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="29" r="5.3" fill="currentColor"/></svg></span>PlanTrace</button></div>
+<div class="navLinks" role="navigation" aria-label="Main pages">
+<button data-dest="guide">Guided demo</button><button data-dest="lab">Chat lab</button><button data-dest="library">Examples</button><button data-dest="charts">Results</button><button data-dest="files">Project files</button>
+</div>
+<div class="tools"><button class="icon" id="theme" aria-label="Toggle color theme" title="Switch theme" data-i="moon"></button><button id="present" class="btn primary" aria-label="Toggle presentation view" title="Show this page in presentation mode"><i data-i="wide"></i><span>Present</span></button></div>
+</div><b id="where" hidden></b></header>
+<div class="center">
+<section id="guide" hidden>
+<div class="storyHero">
+<div class="introText">
+<h1>From chat to <span>task list<svg viewBox="0 0 178 11" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 Q79 -3 175 6" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" pathLength="1"/></svg></span></h1>
+<p>PlanTrace reads Roman Urdu and English messages to find who’s doing what and when it’s due.</p>
+<div class="row heroButtons"><button id="autoDemo" class="btn lime" disabled><i data-i="play"></i>Play demo</button><button id="learn" class="howLink"><i data-i="info"></i>How it works</button></div>
+</div><svg class="storyArt" viewBox="0 0 485 186" fill="none" aria-hidden="true">
+<defs>
+<linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d4f2e6"/></linearGradient>
+<linearGradient id="limeChip" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e6ffa2"/><stop offset="1" stop-color="#a7e660"/></linearGradient>
+<linearGradient id="periwinkle" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#e0d9ff"/><stop offset="1" stop-color="#a999fc"/></linearGradient>
+<pattern id="littleDots" x="0" y="0" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a5ffd7" opacity=".25"/></pattern>
+<filter id="floater" x="-40%" y="-50%" width="180%" height="235%"><feDropShadow dx="-2" dy="10" stdDeviation="8" flood-color="#001c17" flood-opacity=".32"/></filter>
+</defs>
+<path fill="url(#littleDots)" d="M55 8h415v170H55z"/>
+<g stroke="#97e5bf" stroke-width=".85" opacity=".22"><ellipse cx="289" cy="98" rx="173" ry="67" transform="rotate(-14 289 98)"/><ellipse cx="289" cy="98" rx="201" ry="82" transform="rotate(-14 289 98)"/></g>
+<path d="M8 146C91 188 58 71 137 85S178 180 250 119S329 7 396 53S461 72 472 40" stroke="#c5fa8e" opacity=".62" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round" class="dashPath"/>
+<g transform="translate(230 22) rotate(8 65 70)">
+ <g filter="url(#floater)">
+ <rect y="5" width="125" height="137" rx="15" fill="#87cdb2"/>
+ <rect width="125" height="137" rx="15" fill="url(#sheet)"/>
+ <rect x="35" y="-7" width="55" height="20" rx="6" fill="#63b298"/><rect x="35" y="-10" width="55" height="20" rx="6" fill="#99efd0"/><rect x="50" y="-2" width="25" height="4" rx="2" fill="#418873"/>
+ <rect x="17" y="24" width="72" height="7" rx="3.5" fill="#124b43"/>
+ <g stroke="#acccbf" stroke-width="5" stroke-linecap="round"><path d="M46 51h54M46 80h43M46 109h52"/></g>
+ <g fill="#b6e7cf"><rect x="16" y="42" width="18" height="18" rx="5"/><rect x="16" y="71" width="18" height="18" rx="5"/><rect x="16" y="100" width="18" height="18" rx="5"/></g>
+ <g stroke="#0a795d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" class="artTicks"><path pathLength="1" d="M20 51l4 4 7-9"/><path pathLength="1" d="M20 80l4 4 7-9"/><path pathLength="1" d="M20 109l4 4 7-9"/></g>
+ </g>
+</g>
+<g transform="translate(103 30) rotate(-10 47 39)"><g class="lift1" filter="url(#floater)">
+<path d="M4 22Q4 6 20 6H95Q111 6 111 22V57Q111 72 95 72H51L26 87V72H20Q4 72 4 57Z" fill="#55aa69"/>
+<path d="M4 16Q4 0 20 0H95Q111 0 111 16V51Q111 66 95 66H51L26 81V66H20Q4 66 4 51Z" fill="url(#limeChip)" stroke="#e6ffb0" stroke-width="1.3"/>
+<g fill="#11644c" class="typingDots"><circle cx="35" cy="33" r="6"/><circle cx="57" cy="33" r="6"/><circle cx="79" cy="33" r="6"/></g></g></g>
+<g transform="translate(152 96) rotate(8 30 23)"><g class="lift2" filter="url(#floater)"><path d="M0 12Q0 0 12 0H65Q77 0 77 12V35Q77 47 65 47H60V58L43 47H12Q0 47 0 35Z" fill="url(#periwinkle)" stroke="#e6dcff" stroke-width="1.6"/><path d="M15 17H60M15 29H46" stroke="#6159b4" stroke-width="5.5" stroke-linecap="round"/></g></g>
+<g transform="translate(348 122)"><g class="lift2" filter="url(#floater)">
+<circle cy="5" r="34" fill="#4b9960"/><circle r="34" fill="url(#limeChip)" stroke="#e6fda6" stroke-width="1.8"/><path d="M-14 0l10 11 19-21" stroke="#145343" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g fill="#e1fe99" class="twinkles"><path d="M65 35q1 12 12 13-11 1-12 12-1-11-12-12Q64 47 65 35"/><path d="M395 24q2 16 16 17-14 2-16 16-2-14-16-16 14-1 16-17"/><circle cx="118" cy="141" r="3"/><circle cx="411" cy="124" r="3"/><path d="M214 150q1 8 8 9-7 1-8 9-2-8-9-9 7-1 9-9"/></g>
+</svg></div>
+<div id="gLesson">
+<div class="storyNav"><label class="unitWrap"><span id="unitName">Class presentation</span><i data-i="down"></i><select id="unit" aria-label="Choose a guided example"></select></label>
+<button class="textBtn" id="inLab">Open in chat lab <i data-i="rise"></i></button></div>
+<div id="lessonPanels">
+<article class="panel readPanel"><div class="guideHead"><h2><i data-i="lab"></i>Group chat</h2><span id="readCount"></span></div><div id="gChat" aria-label="Messages"></div></article>
+<div id="bridge" aria-hidden="true"><i data-i="arrow"></i></div>
+<article class="panel writePanel"><div class="guideHead"><h2><i data-i="board"></i>Task list</h2><span id="taskTotal"></span></div>
+<div id="gTable" aria-label="Current tasks"></div>
+<div id="why" aria-live="polite" aria-atomic="true"></div></article>
+</div>
+<div class="gControls"><div class="gProgress"><span id="stepWord"></span><div id="gSteps"></div></div>
+<div class="row pager"><button class="btn soft" id="gBack"><i data-i="left"></i>Back</button><button class="btn primary" id="gNext">Next message<i data-i="arrow"></i></button></div></div>
+<div class="gFoot"><button id="allExamples" class="textBtn"><i data-i="grid"></i>Explore 60 chats</button><button id="downloadAll" class="textBtn"><i data-i="download"></i>Download project</button></div>
+</div><div class="panel" id="lessonError" hidden><p>The example could not load. Check the connection or open the offline replay.</p><button class="btn primary" id="retryLesson">Try again</button></div>
+</section>
+<section id="lab" hidden>
+<div class="heading"><div><button id="choose" aria-label="Select a chat example"><h1 id="topic">Project kickoff</h1><i data-i="down"></i></button><div id="summary" class="muted"></div></div>
+<div class="actions"><span id="online"><em></em>Connecting</span><button class="btn soft" id="compare"><i data-i="compare"></i>Compare</button><button class="btn soft" id="export"><i data-i="download"></i>Export</button><button class="btn primary" id="new"><i data-i="plus"></i>New chat</button></div></div>
+<div id="pathNav" hidden></div><div class="workspace">
+<article class="panel conversation"><div class="phead"><h2><i data-i="lab"></i>Conversation</h2><button id="edit" class="textBtn"><i data-i="edit"></i>Edit chat</button></div>
+<div id="feed"></div>
+<div class="writer"><form id="send"><label class="speaker"><span id="avatar"></span><i data-i="down"></i><select aria-label="Message sender" id="person"></select></label><input type="text" aria-label="New message" placeholder="Type in Roman Urdu or English…" id="message" maxlength="600" required autocomplete="off"><button type="submit" class="sendBtn" aria-label="Send message" data-i="send"></button></form><div class="muted" id="privacy"></div></div>
+</article>
+<div class="right">
+<article class="panel board"><div class="phead"><h2><i data-i="board"></i>Task board <span id="count">0</span></h2><div class="switch" id="switchView"><button data-view="cards" aria-pressed="true" title="List view" aria-label="List view" data-i="list"></button><button data-view="calendar" title="Calendar view" aria-label="Calendar view" data-i="date"></button></div></div><div id="board" aria-live="polite"></div><div id="pending"></div></article>
+<article id="traceBox"><div id="traceArt" aria-hidden="true"></div>
+<div class="traceTitle"><h2><i data-i="trace"></i>What changed</h2><button id="inspect">Details <i data-i="rise"></i></button></div><div id="trace" aria-live="polite"></div></article></div>
+</div>
+<div id="player" class="panel"><div class="pcontrols"><button class="icon" id="prev" title="Previous message (←)" aria-label="Previous message" data-i="prev"></button><button id="play" aria-label="Play replay" title="Replay conversation (Space)" data-i="play"></button><button class="icon" id="next" title="Next message (→)" aria-label="Next message" data-i="next"></button></div>
+<div class="timeline"><div class="scrub"><div class="markers" id="markers"></div><input type="range" id="range" min="1" max="5" value="5" aria-label="Conversation position"></div><span id="progress"></span></div>
+<select class="speed" id="speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+<button id="settings" class="textBtn" title="Select tracker and linker"><i data-i="settings"></i><span id="model">PlanTrace 05</span><i data-i="down"></i></button></div>
+<div id="note" class="muted"></div>
+</section>
+<section id="library" hidden></section><section id="charts" hidden></section><section id="study" hidden></section><section id="files" hidden></section>
+</div>
+</main>
+<dialog id="dialog"><div class="dialogHead"><h2 id="dialogTitle"></h2><button class="icon" data-i="x" id="close" aria-label="Close dialog"></button></div><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="/icons.js"></script><script src="/dataset.js"></script><script src="/insights.js"></script><script src="/app.js"></script>
+</body></html>

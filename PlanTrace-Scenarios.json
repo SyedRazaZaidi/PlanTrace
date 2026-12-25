@@ -1,0 +1,3876 @@
+{
+  "title": "PlanTrace · Classroom conversations",
+  "purpose": "AI-authored demonstrations. No human annotations. No new training or test examples. The missed handoff reuses probe s05_06_A. Tasks and skills summarize default PlanTrace 05 predictions.",
+  "languages": {
+    "EN": "English",
+    "RU": "Roman Urdu",
+    "MX": "Roman Urdu + English"
+  },
+  "scenarios": [
+    {
+      "id": "expo",
+      "title": "University innovation expo",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "A full planning meeting in one chat. Follow eight deliverables through revisions, collisions and late cancellations.",
+      "peer": null,
+      "tasks": 8,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Multiple actions",
+        "Unassigned task",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Maha",
+        "Ahsan",
+        "Esha",
+        "Hamza",
+        "Zara",
+        "Daniyal",
+        "Sana",
+        "Iqra"
+      ],
+      "messages": [
+        {
+          "speaker": "Maha",
+          "text": "Assalam o alaikum team! Aaj expo ki planning final karni hai."
+        },
+        {
+          "speaker": "Ahsan",
+          "text": "Hall confirm ho gaya?"
+        },
+        {
+          "speaker": "Esha",
+          "text": "Haan, main auditorium mein hai."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Ahsan will prepare the Welcome Desk by Monday."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Project Catalogue Esha ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Hamza will prepare the Floor Map by Friday."
+        },
+        {
+          "speaker": "Zara",
+          "text": "Zara will prepare the Judge Badges by Thursday."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Sponsor Board Daniyal ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Sana will prepare the Demo Reel by Tuesday."
+        },
+        {
+          "speaker": "Iqra",
+          "text": "Guest Schedule Iqra ke zimmay hai, Itwar tak."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Budget bhi Saturday ko due hai."
+        },
+        {
+          "speaker": "Ahsan",
+          "text": "Budget ab Maha ke paas hai."
+        },
+        {
+          "speaker": "Zara",
+          "text": "Printing ka masla hai."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Kya Floor Map cancel kar dein?"
+        },
+        {
+          "speaker": "Maha",
+          "text": "Floor Map cancel mat karna."
+        },
+        {
+          "speaker": "Esha",
+          "text": "Friday wala kaam Monday tak kar do."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Sirf Sponsor Board."
+        },
+        {
+          "speaker": "Ahsan",
+          "text": "Zara will take over the Floor Map."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Move the Welcome Desk to Wednesday."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Demo Reel ka soundtrack mil gaya."
+        },
+        {
+          "speaker": "Iqra",
+          "text": "Judge Badges ab Hamza ke paas hain."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Guest Schedule Sunday nahi, Saturday. Esha submit karegi."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Give Esha's task to Iqra."
+        },
+        {
+          "speaker": "Maha",
+          "text": "I meant the Project Catalogue."
+        },
+        {
+          "speaker": "Ahsan",
+          "text": "Move the Budget to Tuesday."
+        },
+        {
+          "speaker": "Esha",
+          "text": "Old logo ki jagah naya laga diya hai."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Woh wala cancel kar do."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Mera matlab Sponsor Board."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Agar waqt kam hua to Demo Reel cancel kar dena."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Keep the Demo Reel."
+        },
+        {
+          "speaker": "Iqra",
+          "text": "Hamza ki file print ho gai hai."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Floor Map ab Ahsan ke paas hai."
+        },
+        {
+          "speaker": "Ahsan",
+          "text": "Move the Floor Map to Sunday."
+        },
+        {
+          "speaker": "Esha",
+          "text": "Guest Schedule cancel kar dein?"
+        },
+        {
+          "speaker": "Maha",
+          "text": "No changes to the Guest Schedule."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "The Sunday task is mine now."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Budget ab Zara ke paas hai."
+        },
+        {
+          "speaker": "Iqra",
+          "text": "Cancel the Judge Badges and Welcome Desk."
+        },
+        {
+          "speaker": "Ahsan",
+          "text": "Project Catalogue ki tareekh Jumma tak kar do."
+        },
+        {
+          "speaker": "Esha",
+          "text": "Our guests are downstairs."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Sab ko badges ki jagah QR code milega."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Thank you team!"
+        }
+      ]
+    },
+    {
+      "id": "defense",
+      "title": "Final-year defense",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "Follow the slides across three handoffs, a rejected suggestion and two changes of day.",
+      "peer": null,
+      "tasks": 5,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Multiple actions",
+        "Unassigned task",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Hina",
+        "Ali",
+        "Ayesha",
+        "Bilal",
+        "Zoya",
+        "Sana"
+      ],
+      "messages": [
+        {
+          "speaker": "Hina",
+          "text": "Kal wali rehearsal kaisi rahi?"
+        },
+        {
+          "speaker": "Ali",
+          "text": "Projector wala masla solve ho gaya."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Ali slides Friday tak submit karega."
+        },
+        {
+          "speaker": "Ayesha",
+          "text": "Sana will prepare the Demo Video by Monday."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Research Poster Bilal ke zimmay hai, Thursday tak."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Abstract bhi Friday ko due hai."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Abstract ab Zoya ke paas hai."
+        },
+        {
+          "speaker": "Ayesha",
+          "text": "Slides Friday nahi, Monday. Ayesha submit karegi."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Demo Video cancel kar dein?"
+        },
+        {
+          "speaker": "Hina",
+          "text": "Nahi, Demo Video cancel mat karna."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Poster ka size A2 hai."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Move the Research Poster to Tuesday."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Hina will prepare the Viva Notes by Sunday."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Tuesday wala kaam Budh tak kar do."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Should we move the slides to Saturday?"
+        },
+        {
+          "speaker": "Ayesha",
+          "text": "Keep the slides as is."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Bilal will take over the slides."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Sir ne kaha tha examples kam hain."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Zoya will take over the slides."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Woh wala cancel kar do."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Mera matlab Research Poster."
+        },
+        {
+          "speaker": "Ayesha",
+          "text": "Move the slides to Saturday."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Acha, slides ka link isi group mein bhejti hoon."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Shukriya sab ka!"
+        }
+      ]
+    },
+    {
+      "id": "hack",
+      "title": "Hackathon control room",
+      "area": "Tech",
+      "lang": "MX",
+      "hint": "Track six parallel workstreams from the first assignment to the last-minute demo.",
+      "peer": null,
+      "tasks": 6,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Hamza",
+        "Noor",
+        "Rayan",
+        "Eman",
+        "Umer",
+        "Faiza"
+      ],
+      "messages": [
+        {
+          "speaker": "Hamza",
+          "text": "Welcome team! Seedha kaam pe aate hain."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Noor will prepare the Login Screen by Tuesday and Rayan will prepare the Search Index by Friday."
+        },
+        {
+          "speaker": "Noor",
+          "text": "Eman will prepare the Error Report by Wednesday."
+        },
+        {
+          "speaker": "Rayan",
+          "text": "Umer will prepare the Demo Script by Sunday."
+        },
+        {
+          "speaker": "Umer",
+          "text": "Test Checklist Faiza ke zimmay hai, Thursday tak."
+        },
+        {
+          "speaker": "Eman",
+          "text": "Hamza will prepare the Pitch Deck by Saturday."
+        },
+        {
+          "speaker": "Faiza",
+          "text": "Login Screen ka mobile layout bhi chahiye?"
+        },
+        {
+          "speaker": "Noor",
+          "text": "Haan, mobile pe bhi."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Give Rayan's task to Eman."
+        },
+        {
+          "speaker": "Eman",
+          "text": "Error Report cancel mat karna."
+        },
+        {
+          "speaker": "Umer",
+          "text": "Friday wla kaam Monday tak krdo."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Move the Pitch Deck to Friday."
+        },
+        {
+          "speaker": "Rayan",
+          "text": "Demo Script ab Noor ke paas hai."
+        },
+        {
+          "speaker": "Noor",
+          "text": "Can we cancel the Login Screen?"
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Keep the Login Screen."
+        },
+        {
+          "speaker": "Umer",
+          "text": "Eman ki do cheezen hain."
+        },
+        {
+          "speaker": "Faiza",
+          "text": "Give Eman's task to Rayan."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "I meant the Error Report."
+        },
+        {
+          "speaker": "Rayan",
+          "text": "Move the Error Report to Tuesday."
+        },
+        {
+          "speaker": "Eman",
+          "text": "Test Checklist ab Umer ke paas hai."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "The Monday item is mine now."
+        },
+        {
+          "speaker": "Umer",
+          "text": "Cancel the Demo Script."
+        },
+        {
+          "speaker": "Noor",
+          "text": "Pitch Deck Friday nahi, Sunday. Faiza submit karegi."
+        },
+        {
+          "speaker": "Eman",
+          "text": "Judges aa gaye hain!"
+        },
+        {
+          "speaker": "Faiza",
+          "text": "Final build ready hai."
+        },
+        {
+          "speaker": "Hamza",
+          "text": "Thanks team!"
+        }
+      ]
+    },
+    {
+      "id": "proposal",
+      "title": "Proposal example",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "Two tasks share Friday. A single message changes both the slides deadline and owner.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Multiple actions",
+        "Unassigned task",
+        "Handoff",
+        "Date change"
+      ],
+      "roster": [
+        "Hina",
+        "Ali",
+        "Ayesha"
+      ],
+      "messages": [
+        {
+          "speaker": "Hina",
+          "text": "Ali slides Friday tak submit karega."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Report bhi Friday ko due hai."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Slides Friday nahi, Monday. Ayesha submit karegi."
+        }
+      ]
+    },
+    {
+      "id": "foodru",
+      "title": "Food stall",
+      "area": "Events",
+      "lang": "RU",
+      "hint": "A vague cancellation is followed by a short clarification in Roman Urdu.",
+      "peer": "fooden",
+      "tasks": 2,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Raza",
+        "Faiza",
+        "Rehan"
+      ],
+      "messages": [
+        {
+          "speaker": "Raza",
+          "text": "Menu Board Faiza ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Faiza",
+          "text": "Token Sheet Rehan ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Rehan",
+          "text": "Paise kis ko dene hain?"
+        },
+        {
+          "speaker": "Raza",
+          "text": "Woh wala cancel kar do."
+        },
+        {
+          "speaker": "Raza",
+          "text": "Mera matlab Token Sheet."
+        },
+        {
+          "speaker": "Faiza",
+          "text": "Menu Board ab Raza ke paas hai."
+        }
+      ]
+    },
+    {
+      "id": "failure",
+      "title": "Missed handoff",
+      "area": "Events",
+      "lang": "EN",
+      "hint": "Look for a limitation. The tracker misses a volunteer who uses the word “job” instead of “task”.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Ambiguity",
+        "Unassigned task",
+        "No change",
+        "Model limitation"
+      ],
+      "roster": [
+        "Kamran",
+        "Bushra",
+        "Noman",
+        "Hira"
+      ],
+      "messages": [
+        {
+          "speaker": "Hira",
+          "text": "Kamran will prepare the Welcome Panel by Tuesday."
+        },
+        {
+          "speaker": "Hira",
+          "text": "Bushra will prepare the Visitor Badges by Friday."
+        },
+        {
+          "speaker": "Kamran",
+          "text": "The printers are upstairs."
+        },
+        {
+          "speaker": "Noman",
+          "text": "The Tuesday job is mine starting today."
+        }
+      ]
+    },
+    {
+      "id": "mehndi",
+      "title": "Mehndi night",
+      "area": "Events",
+      "lang": "RU",
+      "hint": "Separate questions about the decorations from the confirmed change to the guest list.",
+      "peer": null,
+      "tasks": 4,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Saira",
+        "Zain",
+        "Dua",
+        "Maham",
+        "Asad"
+      ],
+      "messages": [
+        {
+          "speaker": "Saira",
+          "text": "Sab tayyar ho? Bas do din reh gaye!"
+        },
+        {
+          "speaker": "Zain",
+          "text": "Guest List Zain ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Saira",
+          "text": "Stage Decor Dua ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Maham",
+          "text": "Song List Maham ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Asad",
+          "text": "Asad ka kaam kya hai?"
+        },
+        {
+          "speaker": "Saira",
+          "text": "Food Menu Asad ke zimmay hai, Jumeraat tak."
+        },
+        {
+          "speaker": "Zain",
+          "text": "Guest List ab Saira ke paas hai."
+        },
+        {
+          "speaker": "Dua",
+          "text": "Stage Decor cancel kar dein?"
+        },
+        {
+          "speaker": "Saira",
+          "text": "Stage Decor cancel mat karna."
+        },
+        {
+          "speaker": "Maham",
+          "text": "Theek hai, phool aa gaye."
+        },
+        {
+          "speaker": "Saira",
+          "text": "Jumma wala kaam Mangal tak kar do."
+        },
+        {
+          "speaker": "Asad",
+          "text": "Woh wala cancel kar do."
+        },
+        {
+          "speaker": "Saira",
+          "text": "Mera matlab Song List."
+        },
+        {
+          "speaker": "Zain",
+          "text": "Food Menu ab Dua ke paas hai."
+        },
+        {
+          "speaker": "Saira",
+          "text": "Guest List Mangal nahi, Budh. Zain submit karega."
+        },
+        {
+          "speaker": "Dua",
+          "text": "Sab ko paigham mil gaya?"
+        },
+        {
+          "speaker": "Maham",
+          "text": "Haan ji, bohat shukriya."
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": "Mobile app release",
+      "area": "Tech",
+      "lang": "MX",
+      "hint": "A late release requires repeated edits, two tasks with similar titles and a temporary hold.",
+      "peer": null,
+      "tasks": 6,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Multiple actions",
+        "Unassigned task",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Zoya",
+        "Asim",
+        "Rabia",
+        "Daniyal",
+        "Amal"
+      ],
+      "messages": [
+        {
+          "speaker": "Zoya",
+          "text": "Android build ready hai?"
+        },
+        {
+          "speaker": "Asim",
+          "text": "Testing chal rahi hai."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Asim will prepare the Android Build by Friday."
+        },
+        {
+          "speaker": "Rabia",
+          "text": "Rabia will prepare the Desktop Build by Tuesday."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Bug Report Daniyal ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Amal",
+          "text": "Amal will prepare the Release Notes by Thursday."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Account Screen Zoya ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Asim",
+          "text": "Android Build cancel mat karna."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Move the Desktop Build to Monday."
+        },
+        {
+          "speaker": "Rabia",
+          "text": "Account Screen ab Rabia ke paas hai."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Friday wala kaam cancel kar do."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "I meant the Bug Report."
+        },
+        {
+          "speaker": "Amal",
+          "text": "Desktop Build ab Daniyal ke paas hai."
+        },
+        {
+          "speaker": "Rabia",
+          "text": "The Monday task is mine now."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Move the Android Build to Sunday."
+        },
+        {
+          "speaker": "Asim",
+          "text": "Account Screen ready hai?"
+        },
+        {
+          "speaker": "Rabia",
+          "text": "Haan, bas icons reh gaye hain."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Release Notes Thursday nahi, Saturday. Asim submit karega."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Give Asim's task to Amal."
+        },
+        {
+          "speaker": "Asim",
+          "text": "I meant the Android Build."
+        },
+        {
+          "speaker": "Amal",
+          "text": "Keep the Android Build."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Security Checklist bhi Tuesday ko due hai."
+        },
+        {
+          "speaker": "Rabia",
+          "text": "Security Checklist ab Zoya ke paas hai."
+        },
+        {
+          "speaker": "Daniyal",
+          "text": "Tuesday wala kaam Budh tak kar do."
+        },
+        {
+          "speaker": "Amal",
+          "text": "Sirf Security Checklist."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Move the Account Screen to Thursday."
+        },
+        {
+          "speaker": "Asim",
+          "text": "Screenshots bhi chahiye?"
+        },
+        {
+          "speaker": "Rabia",
+          "text": "Nahi, bas itna hi."
+        },
+        {
+          "speaker": "Zoya",
+          "text": "Shukriya!"
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "title": "Interfaculty cricket cup",
+      "area": "Sports",
+      "lang": "MX",
+      "hint": "Trace the score sheet while weather chatter and a cancelled bus ride leave the match plan intact.",
+      "peer": null,
+      "tasks": 5,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Usman",
+        "Laiba",
+        "Talha",
+        "Hira",
+        "Sameer"
+      ],
+      "messages": [
+        {
+          "speaker": "Usman",
+          "text": "Final match ke liye sab ready?"
+        },
+        {
+          "speaker": "Laiba",
+          "text": "Team Sheet Laiba ke zimmay hai, Monday tak."
+        },
+        {
+          "speaker": "Talha",
+          "text": "Talha will prepare the Score Sheet by Friday."
+        },
+        {
+          "speaker": "Hira",
+          "text": "Hira will prepare the Match Poster by Tuesday."
+        },
+        {
+          "speaker": "Sameer",
+          "text": "Sameer will prepare the Ground Map by Saturday."
+        },
+        {
+          "speaker": "Usman",
+          "text": "Umpire List Usman ke zimmay hai, Thursday tak."
+        },
+        {
+          "speaker": "Laiba",
+          "text": "My bus was cancelled."
+        },
+        {
+          "speaker": "Talha",
+          "text": "Rain on Friday?"
+        },
+        {
+          "speaker": "Usman",
+          "text": "Ground bilkul dry hai."
+        },
+        {
+          "speaker": "Hira",
+          "text": "Score Sheet ab Hira ke paas hai."
+        },
+        {
+          "speaker": "Laiba",
+          "text": "Team Sheet cancel mat karna."
+        },
+        {
+          "speaker": "Sameer",
+          "text": "Move the Ground Map to Wednesday."
+        },
+        {
+          "speaker": "Talha",
+          "text": "Friday wala kaam Sunday tak kar do."
+        },
+        {
+          "speaker": "Usman",
+          "text": "Talha will take over the Match Poster."
+        },
+        {
+          "speaker": "Laiba",
+          "text": "Agar barish hui to Match Poster cancel kar dena."
+        },
+        {
+          "speaker": "Hira",
+          "text": "Score Sheet ab Sameer ke paas hai."
+        },
+        {
+          "speaker": "Usman",
+          "text": "Umpire List cancel kar do."
+        },
+        {
+          "speaker": "Talha",
+          "text": "Move the Score Sheet to Saturday."
+        },
+        {
+          "speaker": "Sameer",
+          "text": "Score ka link kahan hai?"
+        },
+        {
+          "speaker": "Usman",
+          "text": "Group mein bhej diya hai."
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "title": "Riverbank field survey",
+      "area": "Fieldwork",
+      "lang": "EN",
+      "hint": "Use task ownership as a reference after roles change and deadlines collide.",
+      "peer": null,
+      "tasks": 4,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Noah",
+        "Amina",
+        "Bilal",
+        "Esha",
+        "Arif"
+      ],
+      "messages": [
+        {
+          "speaker": "Noah",
+          "text": "We have permission to map the riverbank."
+        },
+        {
+          "speaker": "Amina",
+          "text": "Amina will prepare the Access Map by Monday."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Bilal will prepare the Photo Log by Tuesday."
+        },
+        {
+          "speaker": "Noah",
+          "text": "Esha will prepare the Site Notes by Thursday."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Arif will prepare the Travel Budget by Saturday."
+        },
+        {
+          "speaker": "Esha",
+          "text": "The path near the bridge is closed."
+        },
+        {
+          "speaker": "Amina",
+          "text": "Give Arif's task to Bilal."
+        },
+        {
+          "speaker": "Noah",
+          "text": "Give Bilal's task to Amina."
+        },
+        {
+          "speaker": "Amina",
+          "text": "I meant the Photo Log."
+        },
+        {
+          "speaker": "Noah",
+          "text": "Move the Access Map to Tuesday."
+        },
+        {
+          "speaker": "Esha",
+          "text": "The Tuesday item is mine now."
+        },
+        {
+          "speaker": "Amina",
+          "text": "I meant the Access Map."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Do not cancel the Site Notes."
+        },
+        {
+          "speaker": "Noah",
+          "text": "Move the Travel Budget to Sunday."
+        },
+        {
+          "speaker": "Arif",
+          "text": "The Sunday item is mine now."
+        },
+        {
+          "speaker": "Esha",
+          "text": "Cancel the Photo Log."
+        },
+        {
+          "speaker": "Noah",
+          "text": "The tide report arrived."
+        },
+        {
+          "speaker": "Amina",
+          "text": "The bus is outside."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Thanks for the lift!"
+        }
+      ]
+    },
+    {
+      "id": "weburdu",
+      "title": "Website refresh",
+      "area": "Tech",
+      "lang": "RU",
+      "hint": "A shared deadline makes a change unsafe until the designer specifies the page.",
+      "peer": "webeng",
+      "tasks": 2,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Amna",
+        "Hasan",
+        "Sana"
+      ],
+      "messages": [
+        {
+          "speaker": "Amna",
+          "text": "Home Page Hasan ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Help Page Sana ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Amna",
+          "text": "Jumma wla kaam Mangal tak krdo."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Konsa?"
+        },
+        {
+          "speaker": "Amna",
+          "text": "Sirf Home Page."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Help Page cancel mt krna."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Home Page ab Amna ke paas hai."
+        }
+      ]
+    },
+    {
+      "id": "podcast",
+      "title": "Podcast production",
+      "area": "Media",
+      "lang": "EN",
+      "hint": "Watch two cancelled items drop out of consideration before a speaker volunteers.",
+      "peer": null,
+      "tasks": 4,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Olivia",
+        "Omar",
+        "Maryam",
+        "Jake",
+        "Zara"
+      ],
+      "messages": [
+        {
+          "speaker": "Olivia",
+          "text": "We have a guest for the climate episode."
+        },
+        {
+          "speaker": "Olivia",
+          "text": "Omar will prepare the Guest Brief by Friday."
+        },
+        {
+          "speaker": "Maryam",
+          "text": "Maryam will prepare the Audio Edit by Tuesday."
+        },
+        {
+          "speaker": "Olivia",
+          "text": "Jake will prepare the Show Notes by Thursday."
+        },
+        {
+          "speaker": "Zara",
+          "text": "Zara will prepare the Cover Art by Saturday."
+        },
+        {
+          "speaker": "Omar",
+          "text": "The guest asked for a shorter intro."
+        },
+        {
+          "speaker": "Maryam",
+          "text": "Should we cancel the Guest Brief?"
+        },
+        {
+          "speaker": "Olivia",
+          "text": "Keep the Guest Brief."
+        },
+        {
+          "speaker": "Jake",
+          "text": "Move the Show Notes to Wednesday."
+        },
+        {
+          "speaker": "Zara",
+          "text": "The Tuesday item is mine now."
+        },
+        {
+          "speaker": "Olivia",
+          "text": "Cancel the Guest Brief and Cover Art."
+        },
+        {
+          "speaker": "Maryam",
+          "text": "I will take over the Show Notes."
+        },
+        {
+          "speaker": "Jake",
+          "text": "Could we move the Audio Edit to Monday?"
+        },
+        {
+          "speaker": "Zara",
+          "text": "The studio is still booked."
+        },
+        {
+          "speaker": "Olivia",
+          "text": "Move the Audio Edit to Sunday."
+        },
+        {
+          "speaker": "Omar",
+          "text": "The Sunday task is mine."
+        },
+        {
+          "speaker": "Maryam",
+          "text": "The episode sounds much better."
+        },
+        {
+          "speaker": "Olivia",
+          "text": "Thanks everyone!"
+        }
+      ]
+    },
+    {
+      "id": "relief",
+      "title": "Winter donation drive",
+      "area": "Community",
+      "lang": "MX",
+      "hint": "A shared Friday deadline makes a cancellation ambiguous. Listen for the organizer’s clarification.",
+      "peer": null,
+      "tasks": 5,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Sana",
+        "Adeel",
+        "Javeria",
+        "Kabir",
+        "Hiba",
+        "Faraz"
+      ],
+      "messages": [
+        {
+          "speaker": "Sana",
+          "text": "Garam kapron ki sorting shuru ho gayi hai."
+        },
+        {
+          "speaker": "Adeel",
+          "text": "Adeel will prepare the Stock List by Friday."
+        },
+        {
+          "speaker": "Javeria",
+          "text": "Pickup Map Javeria ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Kabir",
+          "text": "Kabir will prepare the Volunteer Roster by Saturday."
+        },
+        {
+          "speaker": "Hiba",
+          "text": "Hiba will prepare the Donation Poster by Monday."
+        },
+        {
+          "speaker": "Faraz",
+          "text": "Transport Plan Faraz ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Boxes kis ke paas hain?"
+        },
+        {
+          "speaker": "Hiba",
+          "text": "Mere ghar par hain."
+        },
+        {
+          "speaker": "Adeel",
+          "text": "Friday wala kaam cancel kar do."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Sirf Pickup Map."
+        },
+        {
+          "speaker": "Kabir",
+          "text": "Cancel the Donation Poster?"
+        },
+        {
+          "speaker": "Hiba",
+          "text": "Poster cancel mt krna."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Volunteer Roster ab Sana ke paas hai."
+        },
+        {
+          "speaker": "Faraz",
+          "text": "Move the Stock List to Thursday."
+        },
+        {
+          "speaker": "Adeel",
+          "text": "Wednesday wala kaam Sunday tak kar do."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Give Hiba's task to Javeria."
+        },
+        {
+          "speaker": "Javeria",
+          "text": "Stock List ab Kabir ke paas hai."
+        },
+        {
+          "speaker": "Kabir",
+          "text": "Kitne blankets chahiye?"
+        },
+        {
+          "speaker": "Adeel",
+          "text": "Pachaas aur mil gaye hain."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Shabash!"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "title": "Bakery launch",
+      "area": "Business",
+      "lang": "RU",
+      "hint": "Notice how chat abbreviations and three different weekday spellings affect the order plan.",
+      "peer": null,
+      "tasks": 4,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Anum",
+        "Hamid",
+        "Sidra",
+        "Nida",
+        "Fahad"
+      ],
+      "messages": [
+        {
+          "speaker": "Anum",
+          "text": "Dukaan ka naam final ho gaya hai!"
+        },
+        {
+          "speaker": "Anum",
+          "text": "Cake Menu Sidra ke zimmay hai, Jummah tak."
+        },
+        {
+          "speaker": "Hamid",
+          "text": "Price List Hamid ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Nida",
+          "text": "Box Design Nida ke zimmay hai, Jumraat tak."
+        },
+        {
+          "speaker": "Sidra",
+          "text": "Order Form Fahad ke zimmay hai, Itwar tak."
+        },
+        {
+          "speaker": "Fahad",
+          "text": "Cake Menu ka rang konsa rakhein?"
+        },
+        {
+          "speaker": "Sidra",
+          "text": "Halka gulabi."
+        },
+        {
+          "speaker": "Anum",
+          "text": "Mangal wla kaam Budh tak krdo."
+        },
+        {
+          "speaker": "Hamid",
+          "text": "Price List ab Anum ke paas hai."
+        },
+        {
+          "speaker": "Nida",
+          "text": "Box Design cancel mt krna."
+        },
+        {
+          "speaker": "Fahad",
+          "text": "Order Form ab Hamid ke paas hai."
+        },
+        {
+          "speaker": "Anum",
+          "text": "Cake Menu Jumma nahi, Somwar. Nida submit karegi."
+        },
+        {
+          "speaker": "Hamid",
+          "text": "Woh wala hata do."
+        },
+        {
+          "speaker": "Sidra",
+          "text": "Mera matlab Order Form."
+        },
+        {
+          "speaker": "Nida",
+          "text": "Dibbe dukaan par aa gaye hain."
+        },
+        {
+          "speaker": "Anum",
+          "text": "Box Design ab Fahad ke paas hai."
+        },
+        {
+          "speaker": "Fahad",
+          "text": "Bohat khoob."
+        }
+      ]
+    },
+    {
+      "id": "conference",
+      "title": "Research conference",
+      "area": "Events",
+      "lang": "EN",
+      "hint": "Follow a six-person organizing team as they split one message into two assignments and later cancel a pair.",
+      "peer": null,
+      "tasks": 6,
+      "skills": [
+        "Multiple actions",
+        "Unassigned task",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Ivy",
+        "Sami",
+        "Zoe",
+        "Ray",
+        "Adam",
+        "Mia"
+      ],
+      "messages": [
+        {
+          "speaker": "Ivy",
+          "text": "We have a room for the student conference."
+        },
+        {
+          "speaker": "Ivy",
+          "text": "Sami will prepare the Guest Badges by Thursday and Zoe will prepare the Seating Chart by Friday."
+        },
+        {
+          "speaker": "Ray",
+          "text": "Ray will prepare the Session Guide by Tuesday."
+        },
+        {
+          "speaker": "Adam",
+          "text": "Adam will prepare the Keynote Slides by Monday."
+        },
+        {
+          "speaker": "Sami",
+          "text": "Mia will prepare the Sponsor Wall by Saturday."
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Travel Guide is also due on Friday."
+        },
+        {
+          "speaker": "Ivy",
+          "text": "The registration desk is upstairs."
+        },
+        {
+          "speaker": "Adam",
+          "text": "The guest wrote \"Cancel the Session Guide\" as an example."
+        },
+        {
+          "speaker": "Sami",
+          "text": "Do not cancel the Session Guide."
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Move the Seating Chart to Wednesday."
+        },
+        {
+          "speaker": "Mia",
+          "text": "The Wednesday item is mine now."
+        },
+        {
+          "speaker": "Ray",
+          "text": "Give Adam's task to Sami."
+        },
+        {
+          "speaker": "Ivy",
+          "text": "Please cancel the Guest Badges and Sponsor Wall."
+        },
+        {
+          "speaker": "Sami",
+          "text": "Should we move the Keynote Slides to Friday?"
+        },
+        {
+          "speaker": "Ivy",
+          "text": "Move the Keynote Slides to Thursday."
+        },
+        {
+          "speaker": "Adam",
+          "text": "The Thursday task is mine."
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Ray will take over the Seating Chart."
+        },
+        {
+          "speaker": "Mia",
+          "text": "Move the Session Guide to Monday."
+        },
+        {
+          "speaker": "Ray",
+          "text": "The doors are open."
+        },
+        {
+          "speaker": "Ivy",
+          "text": "Thank you for getting this together."
+        }
+      ]
+    },
+    {
+      "id": "kickoff",
+      "title": "Project kickoff",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "Use the current weekday to find the right task, even after its owner changes.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Handoff",
+        "Date change"
+      ],
+      "roster": [
+        "Hina",
+        "Ali",
+        "Sana",
+        "Ayesha"
+      ],
+      "messages": [
+        {
+          "speaker": "Hina",
+          "text": "Ali slides Friday tak submit karega."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Sana will prepare the Demo Video by Monday."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Research Poster Hina ke zimmay hai, Thursday tak."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Ayesha will take over the slides."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Friday wala kaam Budh tak kar do."
+        }
+      ]
+    },
+    {
+      "id": "combined",
+      "title": "Two tasks",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "One message creates two tasks. A vague cancellation needs a second message to fix its target.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Multiple actions",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Hina",
+        "Ali",
+        "Sana"
+      ],
+      "messages": [
+        {
+          "speaker": "Hina",
+          "text": "Ali will prepare the Research Poster by Friday and Sana will prepare the Demo Video by Monday."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Friday wla kaam Budh tak krdo."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Demo Video cancel mt krna."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Woh wala cancel kar do."
+        },
+        {
+          "speaker": "Hina",
+          "text": "I meant the poster."
+        }
+      ]
+    },
+    {
+      "id": "campus",
+      "title": "Campus team",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "See why “woh wala” leaves the cancellation waiting for clarification.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Ali",
+        "Ayesha",
+        "Hina"
+      ],
+      "messages": [
+        {
+          "speaker": "Hina",
+          "text": "Ali slides Friday tak submit karega."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Ayesha report Monday tak banaye gi."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Friday wala kaam Tuesday tak kar do."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Ayesha will take over the slides."
+        },
+        {
+          "speaker": "Ayesha",
+          "text": "Report cancel mat karna."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Woh wala cancel kar do."
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "title": "Design studio",
+      "area": "Media",
+      "lang": "MX",
+      "hint": "Listen for a negation before a direct cancellation. Only one task should leave the active list.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Hina",
+        "Saad",
+        "Ali"
+      ],
+      "messages": [
+        {
+          "speaker": "Ali",
+          "text": "Hina will put together the Research Poster by Thursday."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Saad will put together the Demo Video by Monday."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Monday wala kaam Saturday tak kar do."
+        },
+        {
+          "speaker": "Saad",
+          "text": "Research Poster ab Ali ke paas hai."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Demo Video cancel mat karna."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Research Poster cancel kar do."
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": "English benchmark",
+      "area": "Campus",
+      "lang": "EN",
+      "hint": "Follow a deadline change, a handoff and an instruction to protect the report.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Ali",
+        "Ayesha",
+        "Hina"
+      ],
+      "messages": [
+        {
+          "speaker": "Hina",
+          "text": "Ali will prepare the slides by Friday."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Ayesha will prepare the report by Monday."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Move the slides to Tuesday."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Ayesha will take over the slides."
+        },
+        {
+          "speaker": "Ayesha",
+          "text": "Do not cancel the report."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Cancel the Monday task."
+        }
+      ]
+    },
+    {
+      "id": "thesisru",
+      "title": "Thesis handoff",
+      "area": "Campus",
+      "lang": "RU",
+      "hint": "Two Friday submissions share a deadline. Decide which one also changes owner.",
+      "peer": "thesisen",
+      "tasks": 2,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Sidra",
+        "Ali",
+        "Maha",
+        "Sana"
+      ],
+      "messages": [
+        {
+          "speaker": "Sidra",
+          "text": "Literature Review Ali ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Title Page Maha ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Dono ki tareekh aik hi hai?"
+        },
+        {
+          "speaker": "Sidra",
+          "text": "Haan, filhaal."
+        },
+        {
+          "speaker": "Sidra",
+          "text": "Title Page Jumma nahi, Mangal. Sana submit karegi."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Literature Review cancel mat karna."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Title Page ka naya format mil gaya."
+        }
+      ]
+    },
+    {
+      "id": "thesisen",
+      "title": "Thesis handoff",
+      "area": "Campus",
+      "lang": "EN",
+      "hint": "See whether a correction and a new owner stay attached to the same submission.",
+      "peer": "thesisru",
+      "tasks": 2,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Sidra",
+        "Ali",
+        "Maha",
+        "Sana"
+      ],
+      "messages": [
+        {
+          "speaker": "Sidra",
+          "text": "Ali will prepare the Literature Review by Friday."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Maha will prepare the Title Page by Friday."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Are both due on the same day?"
+        },
+        {
+          "speaker": "Sidra",
+          "text": "Yes, for now."
+        },
+        {
+          "speaker": "Sidra",
+          "text": "Move the Title Page from Friday to Tuesday. Sana will submit it."
+        },
+        {
+          "speaker": "Maha",
+          "text": "Do not cancel the Literature Review."
+        },
+        {
+          "speaker": "Sana",
+          "text": "The new format just arrived."
+        }
+      ]
+    },
+    {
+      "id": "cameraru",
+      "title": "Camera crew",
+      "area": "Media",
+      "lang": "RU",
+      "hint": "A short correction refers to a weekday instead of a video title.",
+      "peer": "cameraen",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Amal",
+        "Bilal",
+        "Rafay"
+      ],
+      "messages": [
+        {
+          "speaker": "Amal",
+          "text": "Shot List Bilal ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Promo Clip Rafay ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Rafay",
+          "text": "Roshni thori kam hai."
+        },
+        {
+          "speaker": "Amal",
+          "text": "Budh wala kaam Mangal tak kar do."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Promo Clip ab Amal ke paas hai."
+        },
+        {
+          "speaker": "Rafay",
+          "text": "Kya Shot List cancel karni hai?"
+        },
+        {
+          "speaker": "Amal",
+          "text": "Shot List cancel mat karna."
+        }
+      ]
+    },
+    {
+      "id": "cameraen",
+      "title": "Camera crew",
+      "area": "Media",
+      "lang": "EN",
+      "hint": "Use an earlier deadline to select a task while protecting a second one.",
+      "peer": "cameraru",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Amal",
+        "Bilal",
+        "Rafay"
+      ],
+      "messages": [
+        {
+          "speaker": "Amal",
+          "text": "Bilal will prepare the Shot List by Wednesday."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Rafay will prepare the Promo Clip by Friday."
+        },
+        {
+          "speaker": "Rafay",
+          "text": "The light is a little dim."
+        },
+        {
+          "speaker": "Amal",
+          "text": "Move the Wednesday task to Tuesday."
+        },
+        {
+          "speaker": "Bilal",
+          "text": "Amal will take over the Promo Clip."
+        },
+        {
+          "speaker": "Rafay",
+          "text": "Should we cancel the Shot List?"
+        },
+        {
+          "speaker": "Amal",
+          "text": "Do not cancel the Shot List."
+        }
+      ]
+    },
+    {
+      "id": "fooden",
+      "title": "Food stall",
+      "area": "Events",
+      "lang": "EN",
+      "hint": "Wait for the organizer to specify the intended task before cancelling it.",
+      "peer": "foodru",
+      "tasks": 2,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Raza",
+        "Faiza",
+        "Rehan"
+      ],
+      "messages": [
+        {
+          "speaker": "Raza",
+          "text": "Faiza will prepare the Menu Board by Friday."
+        },
+        {
+          "speaker": "Faiza",
+          "text": "Rehan will prepare the Token Sheet by Tuesday."
+        },
+        {
+          "speaker": "Rehan",
+          "text": "Who gets the money?"
+        },
+        {
+          "speaker": "Raza",
+          "text": "Cancel that one."
+        },
+        {
+          "speaker": "Raza",
+          "text": "I meant the Token Sheet."
+        },
+        {
+          "speaker": "Faiza",
+          "text": "Raza will take over the Menu Board."
+        }
+      ]
+    },
+    {
+      "id": "drilleru",
+      "title": "Football practice",
+      "area": "Sports",
+      "lang": "RU",
+      "hint": "An old weekday disappears after a correction. Follow the updated day in the next message.",
+      "peer": "drille",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Hiba",
+        "Imran",
+        "Saad"
+      ],
+      "messages": [
+        {
+          "speaker": "Hiba",
+          "text": "Drill Plan Imran ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Imran",
+          "text": "Player List Saad ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Hiba",
+          "text": "Drill Plan ki tareekh Budh tak badal do."
+        },
+        {
+          "speaker": "Saad",
+          "text": "Budh wala kaam Itwar tak kar do."
+        },
+        {
+          "speaker": "Imran",
+          "text": "Player List ab Hiba ke paas hai."
+        },
+        {
+          "speaker": "Hiba",
+          "text": "Sab ko samajh aa gaya?"
+        },
+        {
+          "speaker": "Saad",
+          "text": "Haan."
+        }
+      ]
+    },
+    {
+      "id": "drille",
+      "title": "Football practice",
+      "area": "Sports",
+      "lang": "EN",
+      "hint": "The second date change depends on the first. Compare with title or latest-task selection.",
+      "peer": "drilleru",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Hiba",
+        "Imran",
+        "Saad"
+      ],
+      "messages": [
+        {
+          "speaker": "Hiba",
+          "text": "Imran will prepare the Drill Plan by Tuesday."
+        },
+        {
+          "speaker": "Imran",
+          "text": "Saad will prepare the Player List by Friday."
+        },
+        {
+          "speaker": "Hiba",
+          "text": "Move the Drill Plan to Wednesday."
+        },
+        {
+          "speaker": "Saad",
+          "text": "Move the Wednesday task to Sunday."
+        },
+        {
+          "speaker": "Imran",
+          "text": "Hiba will take over the Player List."
+        },
+        {
+          "speaker": "Hiba",
+          "text": "Is everyone clear?"
+        },
+        {
+          "speaker": "Saad",
+          "text": "Yes."
+        }
+      ]
+    },
+    {
+      "id": "marketru",
+      "title": "Market orders",
+      "area": "Business",
+      "lang": "RU",
+      "hint": "Read a quoted cancellation as a report of someone else’s words.",
+      "peer": "marketen",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Dua",
+        "Hamna",
+        "Umer"
+      ],
+      "messages": [
+        {
+          "speaker": "Dua",
+          "text": "Stock Report Hamna ke zimmay hai, Peer tak."
+        },
+        {
+          "speaker": "Hamna",
+          "text": "Order List Umer ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Dua",
+          "text": "Us ne likha \"Order List cancel kar do\"."
+        },
+        {
+          "speaker": "Umer",
+          "text": "Order List cancel mat karna."
+        },
+        {
+          "speaker": "Hamna",
+          "text": "Stock Report ab Dua ke paas hai."
+        },
+        {
+          "speaker": "Dua",
+          "text": "Order List ki tareekh Mangal tak kar do."
+        }
+      ]
+    },
+    {
+      "id": "marketen",
+      "title": "Market orders",
+      "area": "Business",
+      "lang": "EN",
+      "hint": "Distinguish a quoted instruction from an actual decision.",
+      "peer": "marketru",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Dua",
+        "Hamna",
+        "Umer"
+      ],
+      "messages": [
+        {
+          "speaker": "Dua",
+          "text": "Hamna will prepare the Stock Report by Monday."
+        },
+        {
+          "speaker": "Hamna",
+          "text": "Umer will prepare the Order List by Friday."
+        },
+        {
+          "speaker": "Dua",
+          "text": "She wrote \"Cancel the Order List\"."
+        },
+        {
+          "speaker": "Umer",
+          "text": "Do not cancel the Order List."
+        },
+        {
+          "speaker": "Hamna",
+          "text": "Dua will take over the Stock Report."
+        },
+        {
+          "speaker": "Dua",
+          "text": "Move the Order List to Tuesday."
+        }
+      ]
+    },
+    {
+      "id": "trailru",
+      "title": "Trail mapping",
+      "area": "Fieldwork",
+      "lang": "RU",
+      "hint": "A conditional cancellation is followed by an unconditional one.",
+      "peer": "trailen",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Haris",
+        "Saba",
+        "Zain"
+      ],
+      "messages": [
+        {
+          "speaker": "Haris",
+          "text": "Route Map Saba ke zimmay hai, Jumeraat tak."
+        },
+        {
+          "speaker": "Zain",
+          "text": "Photo Log Zain ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Saba",
+          "text": "Agar barish hui to Route Map cancel kar do."
+        },
+        {
+          "speaker": "Haris",
+          "text": "Barish ruk gayi hai."
+        },
+        {
+          "speaker": "Zain",
+          "text": "Photo Log cancel kar do."
+        },
+        {
+          "speaker": "Haris",
+          "text": "Route Map ab Haris ke paas hai."
+        },
+        {
+          "speaker": "Saba",
+          "text": "Jumeraat wala kaam Jumma tak kar do."
+        }
+      ]
+    },
+    {
+      "id": "trailen",
+      "title": "Trail mapping",
+      "area": "Fieldwork",
+      "lang": "EN",
+      "hint": "Only a confirmed cancellation should change the plan.",
+      "peer": "trailru",
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Haris",
+        "Saba",
+        "Zain"
+      ],
+      "messages": [
+        {
+          "speaker": "Haris",
+          "text": "Saba will prepare the Route Map by Thursday."
+        },
+        {
+          "speaker": "Zain",
+          "text": "Zain will prepare the Photo Log by Tuesday."
+        },
+        {
+          "speaker": "Saba",
+          "text": "If it rains, cancel the Route Map."
+        },
+        {
+          "speaker": "Haris",
+          "text": "It stopped raining."
+        },
+        {
+          "speaker": "Zain",
+          "text": "Cancel the Photo Log."
+        },
+        {
+          "speaker": "Haris",
+          "text": "Haris will take over the Route Map."
+        },
+        {
+          "speaker": "Saba",
+          "text": "Move the Thursday task to Friday."
+        }
+      ]
+    },
+    {
+      "id": "booksru",
+      "title": "Book collection",
+      "area": "Community",
+      "lang": "RU",
+      "hint": "Two tasks must be cancelled together while a third remains active.",
+      "peer": "booksen",
+      "tasks": 3,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Areeba",
+        "Adil",
+        "Farah"
+      ],
+      "messages": [
+        {
+          "speaker": "Areeba",
+          "text": "Donor List Adil ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Adil",
+          "text": "Thank You Cards Farah ke zimmay hain, Peer tak."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Shelf Labels Areeba ke zimmay hain, Budh tak."
+        },
+        {
+          "speaker": "Adil",
+          "text": "Doosri almari aa gayi hai."
+        },
+        {
+          "speaker": "Areeba",
+          "text": "Donor List aur Shelf Labels dono cancel kar do."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Thank You Cards ab Adil ke paas hain."
+        }
+      ]
+    },
+    {
+      "id": "booksen",
+      "title": "Book collection",
+      "area": "Community",
+      "lang": "EN",
+      "hint": "One cancellation verb applies to two different objects.",
+      "peer": "booksru",
+      "tasks": 3,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Areeba",
+        "Adil",
+        "Farah"
+      ],
+      "messages": [
+        {
+          "speaker": "Areeba",
+          "text": "Adil will prepare the Donor List by Friday."
+        },
+        {
+          "speaker": "Adil",
+          "text": "Farah will prepare the Thank You Cards by Monday."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Areeba will prepare the Shelf Labels by Wednesday."
+        },
+        {
+          "speaker": "Adil",
+          "text": "The second cupboard has arrived."
+        },
+        {
+          "speaker": "Areeba",
+          "text": "Cancel both the Donor List and Shelf Labels."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Adil will take over the Thank You Cards."
+        }
+      ]
+    },
+    {
+      "id": "webeng",
+      "title": "Website refresh",
+      "area": "Tech",
+      "lang": "EN",
+      "hint": "Clarify a shared Friday reference after an intervening question.",
+      "peer": "weburdu",
+      "tasks": 2,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Amna",
+        "Hasan",
+        "Sana"
+      ],
+      "messages": [
+        {
+          "speaker": "Amna",
+          "text": "Hasan will prepare the Home Page by Friday."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Sana will prepare the Help Page by Friday."
+        },
+        {
+          "speaker": "Amna",
+          "text": "Move the Friday task to Tuesday."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Which one?"
+        },
+        {
+          "speaker": "Amna",
+          "text": "I meant the Home Page."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Do not cancel the Help Page."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Amna will take over the Home Page."
+        }
+      ]
+    },
+    {
+      "id": "lab",
+      "title": "Computing lab booking",
+      "area": "Campus",
+      "lang": "RU",
+      "hint": "A message about a late bus is unrelated to the lab duties.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Haroon",
+        "Aqsa",
+        "Noman"
+      ],
+      "messages": [
+        {
+          "speaker": "Haroon",
+          "text": "Lab Keys Aqsa ke zimmay hain, Mangal tak."
+        },
+        {
+          "speaker": "Noman",
+          "text": "Seating Chart Noman ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Aqsa",
+          "text": "Meri bus late hai."
+        },
+        {
+          "speaker": "Noman",
+          "text": "Aaj chhutti hai?"
+        },
+        {
+          "speaker": "Haroon",
+          "text": "Nahi, lab khuli hai."
+        },
+        {
+          "speaker": "Haroon",
+          "text": "Seating Chart ab Haroon ke paas hai."
+        },
+        {
+          "speaker": "Aqsa",
+          "text": "Lab Keys cancel mat karna."
+        },
+        {
+          "speaker": "Noman",
+          "text": "Mangal wala kaam Jumma tak kar do."
+        }
+      ]
+    },
+    {
+      "id": "studygroup",
+      "title": "Exam study circle",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "Two people take ownership in the first person. Check who actually spoke each line.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Haider",
+        "Arfa",
+        "Arham",
+        "Fatima"
+      ],
+      "messages": [
+        {
+          "speaker": "Haider",
+          "text": "Revision Notes Arfa ke zimmay hain, Itwar tak."
+        },
+        {
+          "speaker": "Arfa",
+          "text": "Haider will prepare the Practice Quiz by Tuesday."
+        },
+        {
+          "speaker": "Arham",
+          "text": "I will take over the Practice Quiz."
+        },
+        {
+          "speaker": "Fatima",
+          "text": "Revision Notes main karungi."
+        },
+        {
+          "speaker": "Arfa",
+          "text": "Chapters kitne hain?"
+        },
+        {
+          "speaker": "Fatima",
+          "text": "Sirf chaar."
+        },
+        {
+          "speaker": "Haider",
+          "text": "Move the Practice Quiz to Friday."
+        },
+        {
+          "speaker": "Arham",
+          "text": "Practice Quiz cancel mat karna."
+        },
+        {
+          "speaker": "Arfa",
+          "text": "PDF phone pe khul rahi hai?"
+        },
+        {
+          "speaker": "Haider",
+          "text": "Bilkul."
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "Library duty swap",
+      "area": "Campus",
+      "lang": "EN",
+      "hint": "Resolve “its” with a single active task, then repeat the instruction with two active tasks.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Ari",
+        "Dani",
+        "Sam"
+      ],
+      "messages": [
+        {
+          "speaker": "Ari",
+          "text": "Dani will prepare the Book Index by Tuesday."
+        },
+        {
+          "speaker": "Dani",
+          "text": "Move its deadline to Thursday."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Sam will prepare the Reading List by Saturday."
+        },
+        {
+          "speaker": "Ari",
+          "text": "Move its deadline to Friday."
+        },
+        {
+          "speaker": "Dani",
+          "text": "Which task do you mean?"
+        },
+        {
+          "speaker": "Ari",
+          "text": "I meant the Reading List."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Can we cancel the Book Index?"
+        },
+        {
+          "speaker": "Ari",
+          "text": "Do not cancel the Book Index."
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "title": "Society elections",
+      "area": "Campus",
+      "lang": "MX",
+      "hint": "The chair requests a vote, then makes one final decision.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Urooj",
+        "Hashim",
+        "Junaid"
+      ],
+      "messages": [
+        {
+          "speaker": "Urooj",
+          "text": "Voter List Hashim ke zimmay hai, Peer tak."
+        },
+        {
+          "speaker": "Junaid",
+          "text": "Junaid will prepare the Ballot Design by Thursday."
+        },
+        {
+          "speaker": "Hashim",
+          "text": "Should we cancel the Ballot Design?"
+        },
+        {
+          "speaker": "Junaid",
+          "text": "Maybe move the Voter List to Friday."
+        },
+        {
+          "speaker": "Urooj",
+          "text": "No changes to the Voter List."
+        },
+        {
+          "speaker": "Urooj",
+          "text": "Ballot Design ab Urooj ke paas hai."
+        },
+        {
+          "speaker": "Hashim",
+          "text": "Counting kis waqt hogi?"
+        },
+        {
+          "speaker": "Urooj",
+          "text": "Lunch ke baad."
+        },
+        {
+          "speaker": "Junaid",
+          "text": "Ballot Design ki tareekh Budh tak kar do."
+        }
+      ]
+    },
+    {
+      "id": "debug",
+      "title": "Bug triage",
+      "area": "Tech",
+      "lang": "EN",
+      "hint": "An incoming maintainer replaces the current owner. A second transfer names the previous owner.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Grace",
+        "Adam",
+        "Maya",
+        "Evan"
+      ],
+      "messages": [
+        {
+          "speaker": "Grace",
+          "text": "Adam will prepare the Crash Log by Monday."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Maya will prepare the Screen Recording by Tuesday."
+        },
+        {
+          "speaker": "Adam",
+          "text": "Give Adam's task to Evan."
+        },
+        {
+          "speaker": "Grace",
+          "text": "Give Adam's task to Maya."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Adam no longer has a task."
+        },
+        {
+          "speaker": "Grace",
+          "text": "Give Evan's task to Maya."
+        },
+        {
+          "speaker": "Evan",
+          "text": "Move the Crash Log to Wednesday."
+        },
+        {
+          "speaker": "Grace",
+          "text": "Do not cancel the Screen Recording."
+        }
+      ]
+    },
+    {
+      "id": "robot",
+      "title": "Robotics race",
+      "area": "Tech",
+      "lang": "RU",
+      "hint": "Track a spelling variation and the difference between a question and an instruction.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Fahad",
+        "Sana",
+        "Musa",
+        "Adeel"
+      ],
+      "messages": [
+        {
+          "speaker": "Fahad",
+          "text": "Motor Test Musa ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Adeel",
+          "text": "Sensor Check Adeel ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Musa",
+          "text": "Battery Report Sana ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Motor Test cancel krna hai?"
+        },
+        {
+          "speaker": "Fahad",
+          "text": "Motor Test cancel mt krna."
+        },
+        {
+          "speaker": "Adeel",
+          "text": "Jumma wla kaam Itwar tak krdo."
+        },
+        {
+          "speaker": "Musa",
+          "text": "Battery Report ab Fahad ke paas hai."
+        },
+        {
+          "speaker": "Fahad",
+          "text": "Sensor Check radd kar do."
+        },
+        {
+          "speaker": "Sana",
+          "text": "Bohat shukriya."
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Dataset cleanup",
+      "area": "Tech",
+      "lang": "MX",
+      "hint": "Compare an unassigned task with an assigned one before a teammate volunteers.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Unassigned task",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Kiran",
+        "Ayaan",
+        "Huda",
+        "Umer"
+      ],
+      "messages": [
+        {
+          "speaker": "Kiran",
+          "text": "Ayaan will prepare the Label Guide by Monday."
+        },
+        {
+          "speaker": "Ayaan",
+          "text": "Error List bhi Thursday ko due hai."
+        },
+        {
+          "speaker": "Huda",
+          "text": "Audit Notes Huda ke zimmay hain, Jumma tak."
+        },
+        {
+          "speaker": "Umer",
+          "text": "The Thursday item is mine now."
+        },
+        {
+          "speaker": "Kiran",
+          "text": "Friday wala kaam Tuesday tak kar do."
+        },
+        {
+          "speaker": "Ayaan",
+          "text": "Please keep the Label Guide."
+        },
+        {
+          "speaker": "Huda",
+          "text": "Error List ab Huda ke paas hai."
+        },
+        {
+          "speaker": "Kiran",
+          "text": "Move the Error List to Saturday."
+        },
+        {
+          "speaker": "Umer",
+          "text": "Labels mein abhi bhi duplicates hain?"
+        },
+        {
+          "speaker": "Ayaan",
+          "text": "Do rows reh gayi hain."
+        },
+        {
+          "speaker": "Kiran",
+          "text": "Huda will take over the Label Guide."
+        }
+      ]
+    },
+    {
+      "id": "chatbot",
+      "title": "Student help bot",
+      "area": "Tech",
+      "lang": "EN",
+      "hint": "The same person owns two tasks. A short follow-up resolves which job should change hands.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Ella",
+        "Mark",
+        "Ali",
+        "Noor"
+      ],
+      "messages": [
+        {
+          "speaker": "Ella",
+          "text": "Ali will prepare the Intent List by Thursday."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Ali will prepare the Reply Bank by Monday."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Noor will prepare the Chat Widget by Sunday."
+        },
+        {
+          "speaker": "Ella",
+          "text": "Give Ali's task to Mark."
+        },
+        {
+          "speaker": "Ella",
+          "text": "I meant the Reply Bank."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Did you say cancel the Chat Widget?"
+        },
+        {
+          "speaker": "Noor",
+          "text": "Keep the Chat Widget."
+        },
+        {
+          "speaker": "Mark",
+          "text": "Move the Reply Bank to Saturday."
+        },
+        {
+          "speaker": "Ella",
+          "text": "The Thursday task is mine."
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "Internship fair",
+      "area": "Events",
+      "lang": "MX",
+      "hint": "Two volunteers claim tasks by their deadlines without naming them.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Zain",
+        "Maryam",
+        "Shayan",
+        "Esha",
+        "Iman"
+      ],
+      "messages": [
+        {
+          "speaker": "Zain",
+          "text": "Maryam will prepare the Employer List by Wednesday."
+        },
+        {
+          "speaker": "Maryam",
+          "text": "Interview Slots Shayan ke zimmay hain, Friday tak."
+        },
+        {
+          "speaker": "Esha",
+          "text": "The Wednesday item is mine now."
+        },
+        {
+          "speaker": "Iman",
+          "text": "The Friday assignment is my responsibility."
+        },
+        {
+          "speaker": "Shayan",
+          "text": "Stalls ke numbers mil gaye hain."
+        },
+        {
+          "speaker": "Zain",
+          "text": "Move the Employer List to Monday."
+        },
+        {
+          "speaker": "Maryam",
+          "text": "Friday wla kaam Mangal tak krdo."
+        },
+        {
+          "speaker": "Esha",
+          "text": "Interview Slots cancel mat karna."
+        },
+        {
+          "speaker": "Iman",
+          "text": "Thanks!"
+        }
+      ]
+    },
+    {
+      "id": "concert",
+      "title": "Acoustic evening",
+      "area": "Events",
+      "lang": "RU",
+      "hint": "A clear correction follows a tentative suggestion about a performance.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Yasir",
+        "Huma",
+        "Hasan",
+        "Sadaf"
+      ],
+      "messages": [
+        {
+          "speaker": "Yasir",
+          "text": "Sound Check Hasan ke zimmay hai, Jumeraat tak."
+        },
+        {
+          "speaker": "Huma",
+          "text": "Guest Passes Huma ke zimmay hain, Peer tak."
+        },
+        {
+          "speaker": "Sadaf",
+          "text": "Lighting Plan Sadaf ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Shayad Sound Check cancel kar dein."
+        },
+        {
+          "speaker": "Yasir",
+          "text": "Sound Check cancel mat karna."
+        },
+        {
+          "speaker": "Sadaf",
+          "text": "Guest Passes ab Yasir ke paas hain."
+        },
+        {
+          "speaker": "Yasir",
+          "text": "Lighting Plan cancel kar do."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Jumeraat wala kaam Jumma tak kar do."
+        },
+        {
+          "speaker": "Huma",
+          "text": "Zabardast!"
+        }
+      ]
+    },
+    {
+      "id": "alumni",
+      "title": "Alumni dinner",
+      "area": "Events",
+      "lang": "EN",
+      "hint": "A replacement owner is named after two jobs acquire the same due date.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Dean",
+        "Sara",
+        "Nina",
+        "Ben"
+      ],
+      "messages": [
+        {
+          "speaker": "Dean",
+          "text": "Sara will prepare the Table Cards by Sunday."
+        },
+        {
+          "speaker": "Sara",
+          "text": "Ben will prepare the Dinner Menu by Tuesday."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Nina will prepare the Stage Plan by Wednesday."
+        },
+        {
+          "speaker": "Dean",
+          "text": "Move the Stage Plan to Tuesday."
+        },
+        {
+          "speaker": "Nina",
+          "text": "The Tuesday task is mine now."
+        },
+        {
+          "speaker": "Dean",
+          "text": "I meant the Dinner Menu."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Cancel the Table Cards."
+        },
+        {
+          "speaker": "Dean",
+          "text": "Move the Stage Plan to Friday."
+        },
+        {
+          "speaker": "Sara",
+          "text": "The hall is ready."
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "title": "Campus newsroom",
+      "area": "Media",
+      "lang": "MX",
+      "hint": "One editor quotes a cancellation. Another editor actually cancels a different story.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Amir",
+        "Hadi",
+        "Aqsa",
+        "Taha"
+      ],
+      "messages": [
+        {
+          "speaker": "Amir",
+          "text": "Hadi will prepare the Match Story by Monday."
+        },
+        {
+          "speaker": "Hadi",
+          "text": "Arts Review Aqsa ke zimmay hai, Tuesday tak."
+        },
+        {
+          "speaker": "Aqsa",
+          "text": "Taha will prepare the Campus Photos by Friday."
+        },
+        {
+          "speaker": "Hadi",
+          "text": "Editor ne bola \"Match Story cancel kar do\"."
+        },
+        {
+          "speaker": "Amir",
+          "text": "Keep the Match Story."
+        },
+        {
+          "speaker": "Taha",
+          "text": "Cancel the Arts Review."
+        },
+        {
+          "speaker": "Aqsa",
+          "text": "Friday wla kaam Budh tak krdo."
+        },
+        {
+          "speaker": "Hadi",
+          "text": "Campus Photos ab Hadi ke paas hain."
+        },
+        {
+          "speaker": "Amir",
+          "text": "Match Story Monday nahi, Thursday. Amir submit karega."
+        },
+        {
+          "speaker": "Aqsa",
+          "text": "Front page ready hai!"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "title": "Short film shoot",
+      "area": "Media",
+      "lang": "RU",
+      "hint": "Follow the only remaining assignment after two items leave the board.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Mariam",
+        "Dawood",
+        "Fatima",
+        "Samar"
+      ],
+      "messages": [
+        {
+          "speaker": "Mariam",
+          "text": "Cast List Dawood ke zimmay hai, Peer tak."
+        },
+        {
+          "speaker": "Dawood",
+          "text": "Costume Plan Fatima ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Samar",
+          "text": "Location Map Samar ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Mariam",
+          "text": "Cast List aur Costume Plan dono cancel kar do."
+        },
+        {
+          "speaker": "Fatima",
+          "text": "Baqi wala kaam Jumma tak kar do."
+        },
+        {
+          "speaker": "Dawood",
+          "text": "Location Map ab Mariam ke paas hai."
+        },
+        {
+          "speaker": "Samar",
+          "text": "Gari gate par hai."
+        },
+        {
+          "speaker": "Mariam",
+          "text": "Sab aa jao."
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "title": "Photo exhibition",
+      "area": "Media",
+      "lang": "EN",
+      "hint": "Two titles share the word Gallery. The photographer corrects a decision by naming the full title.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Clarification",
+        "Ambiguity",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Aisha",
+        "Kate",
+        "Raza"
+      ],
+      "messages": [
+        {
+          "speaker": "Aisha",
+          "text": "Kate will prepare the Gallery Map by Wednesday."
+        },
+        {
+          "speaker": "Kate",
+          "text": "Raza will prepare the Gallery Guide by Tuesday."
+        },
+        {
+          "speaker": "Raza",
+          "text": "Aisha will prepare the Entry Banner by Friday."
+        },
+        {
+          "speaker": "Aisha",
+          "text": "Cancel that one."
+        },
+        {
+          "speaker": "Aisha",
+          "text": "I meant the Gallery Guide."
+        },
+        {
+          "speaker": "Kate",
+          "text": "Move the Gallery Map to Saturday."
+        },
+        {
+          "speaker": "Aisha",
+          "text": "Please do not cancel the Entry Banner."
+        },
+        {
+          "speaker": "Raza",
+          "text": "The lights are on."
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "title": "Neighbourhood garden",
+      "area": "Community",
+      "lang": "RU",
+      "hint": "A gardener corrects a task using the current day after two people swap responsibilities.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Ziya",
+        "Saman",
+        "Waqas",
+        "Fariha"
+      ],
+      "messages": [
+        {
+          "speaker": "Ziya",
+          "text": "Plant List Saman ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Saman",
+          "text": "Water Schedule Waqas ke zimmay hai, Peer tak."
+        },
+        {
+          "speaker": "Waqas",
+          "text": "Seed Budget Fariha ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Fariha",
+          "text": "Water Schedule ab Saman ke paas hai."
+        },
+        {
+          "speaker": "Saman",
+          "text": "Plant List ab Waqas ke paas hai."
+        },
+        {
+          "speaker": "Ziya",
+          "text": "Peer wala kaam Jumeraat tak kar do."
+        },
+        {
+          "speaker": "Fariha",
+          "text": "Pauday kahan rakhne hain?"
+        },
+        {
+          "speaker": "Waqas",
+          "text": "Gate ke paas."
+        },
+        {
+          "speaker": "Ziya",
+          "text": "Seed Budget cancel mat karna."
+        }
+      ]
+    },
+    {
+      "id": "cleanup",
+      "title": "Park cleanup",
+      "area": "Community",
+      "lang": "EN",
+      "hint": "A vague instruction at the end of the chat stays open. Decide what to ask the volunteers.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Ambiguity",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Mia",
+        "Yasin",
+        "Dina"
+      ],
+      "messages": [
+        {
+          "speaker": "Mia",
+          "text": "Yasin will prepare the Safety Brief by Friday."
+        },
+        {
+          "speaker": "Yasin",
+          "text": "Dina will prepare the Team Map by Friday."
+        },
+        {
+          "speaker": "Dina",
+          "text": "We have enough gloves."
+        },
+        {
+          "speaker": "Mia",
+          "text": "Move the Friday task to Monday."
+        },
+        {
+          "speaker": "Yasin",
+          "text": "Both have the same deadline."
+        },
+        {
+          "speaker": "Mia",
+          "text": "Let me check."
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Water kiosk rota",
+      "area": "Community",
+      "lang": "MX",
+      "hint": "A participant cancels a personal trip, then volunteers for an unassigned delivery.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Unassigned task",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Hassan",
+        "Yumna",
+        "Aariz"
+      ],
+      "messages": [
+        {
+          "speaker": "Hassan",
+          "text": "Tanker Schedule Yumna ke zimmay hai, Monday tak."
+        },
+        {
+          "speaker": "Yumna",
+          "text": "Supply List bhi Friday ko due hai."
+        },
+        {
+          "speaker": "Aariz",
+          "text": "My train was cancelled."
+        },
+        {
+          "speaker": "Aariz",
+          "text": "The Friday task is mine."
+        },
+        {
+          "speaker": "Hassan",
+          "text": "Tanker Schedule cancel mat karna."
+        },
+        {
+          "speaker": "Yumna",
+          "text": "Monday wala kaam Budh tak kar do."
+        },
+        {
+          "speaker": "Aariz",
+          "text": "Kiosk ke paas shade bhi hai."
+        },
+        {
+          "speaker": "Hassan",
+          "text": "Excellent."
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "title": "Online store sale",
+      "area": "Business",
+      "lang": "EN",
+      "hint": "An ambiguous request is deliberately left open for a classroom discussion.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Ambiguity",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Iman",
+        "Sam",
+        "Jo",
+        "Mae"
+      ],
+      "messages": [
+        {
+          "speaker": "Iman",
+          "text": "Sam will prepare the Price Banner by Friday."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Jo will prepare the Product Photos by Thursday."
+        },
+        {
+          "speaker": "Jo",
+          "text": "Mae will prepare the Shipping Table by Monday."
+        },
+        {
+          "speaker": "Mae",
+          "text": "Can we move the Price Banner to Saturday?"
+        },
+        {
+          "speaker": "Iman",
+          "text": "Keep the Price Banner."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Move the Shipping Table to Tuesday."
+        },
+        {
+          "speaker": "Jo",
+          "text": "The new courier has arrived."
+        },
+        {
+          "speaker": "Iman",
+          "text": "Cancel that one."
+        }
+      ]
+    },
+    {
+      "id": "tailor",
+      "title": "Clothing orders",
+      "area": "Business",
+      "lang": "MX",
+      "hint": "A customer changes a design deadline and a colleague takes over the fittings in one message.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Multiple actions",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Hina",
+        "Uzair",
+        "Maliha",
+        "Iqra"
+      ],
+      "messages": [
+        {
+          "speaker": "Hina",
+          "text": "Design Sketch Uzair ke zimmay hai, Mangal tak."
+        },
+        {
+          "speaker": "Uzair",
+          "text": "Size Chart Maliha ke zimmay hai, Saturday tak."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Iqra will prepare the Fitting Plan by Friday."
+        },
+        {
+          "speaker": "Iqra",
+          "text": "Colour sample aa gaya hai."
+        },
+        {
+          "speaker": "Maliha",
+          "text": "Move the Design Sketch to Thursday and Uzair will take over the Fitting Plan."
+        },
+        {
+          "speaker": "Uzair",
+          "text": "Size Chart cancel mat karna."
+        },
+        {
+          "speaker": "Hina",
+          "text": "Friday wala kaam Sunday tak kar do."
+        },
+        {
+          "speaker": "Iqra",
+          "text": "New Fitting Plan ka link mil gaya?"
+        },
+        {
+          "speaker": "Maliha",
+          "text": "Haan."
+        }
+      ]
+    },
+    {
+      "id": "billing",
+      "title": "Freelance invoices",
+      "area": "Business",
+      "lang": "EN",
+      "hint": "A single pronoun becomes safe once the obsolete invoice is cancelled.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Neil",
+        "Noor",
+        "Samira"
+      ],
+      "messages": [
+        {
+          "speaker": "Neil",
+          "text": "Noor will prepare the Client Invoice by Friday."
+        },
+        {
+          "speaker": "Noor",
+          "text": "Samira will prepare the Deposit Receipt by Monday."
+        },
+        {
+          "speaker": "Samira",
+          "text": "The client wants a digital copy."
+        },
+        {
+          "speaker": "Neil",
+          "text": "Cancel the Client Invoice."
+        },
+        {
+          "speaker": "Noor",
+          "text": "Move its deadline to Wednesday."
+        },
+        {
+          "speaker": "Neil",
+          "text": "Give Samira's task to Noor."
+        },
+        {
+          "speaker": "Noor",
+          "text": "I have the payment reference."
+        },
+        {
+          "speaker": "Samira",
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather station visit",
+      "area": "Fieldwork",
+      "lang": "MX",
+      "hint": "A weather forecast contains a weekday. Decide whether it changes any deadline.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Umar",
+        "Aleena",
+        "Hasan"
+      ],
+      "messages": [
+        {
+          "speaker": "Umar",
+          "text": "Aleena will prepare the Temperature Log by Monday."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Rain Chart Hasan ke zimmay hai, Budh tak."
+        },
+        {
+          "speaker": "Aleena",
+          "text": "Rain on Monday?"
+        },
+        {
+          "speaker": "Hasan",
+          "text": "The weather looks better on Friday."
+        },
+        {
+          "speaker": "Umar",
+          "text": "Move the Rain Chart to Thursday."
+        },
+        {
+          "speaker": "Hasan",
+          "text": "Monday wla kaam Sunday tak krdo."
+        },
+        {
+          "speaker": "Umar",
+          "text": "Rain Chart ab Aleena ke paas hai."
+        },
+        {
+          "speaker": "Aleena",
+          "text": "Kal station par milte hain."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Bird count",
+      "area": "Fieldwork",
+      "lang": "RU",
+      "hint": "Two field notes begin with the same word. Follow the full titles through an ownership change.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Ambiguity",
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Sami",
+        "Nida",
+        "Moiz"
+      ],
+      "messages": [
+        {
+          "speaker": "Sami",
+          "text": "Bird Count Nida ke zimmay hai, Jumma tak."
+        },
+        {
+          "speaker": "Nida",
+          "text": "Bird Photos Moiz ke zimmay hain, Itwar tak."
+        },
+        {
+          "speaker": "Moiz",
+          "text": "Camera ki battery khatam ho gai hai."
+        },
+        {
+          "speaker": "Sami",
+          "text": "Bird Photos ab Sami ke paas hain."
+        },
+        {
+          "speaker": "Nida",
+          "text": "Jumma wala kaam Budh tak kar do."
+        },
+        {
+          "speaker": "Moiz",
+          "text": "Bird Count cancel kar dein?"
+        },
+        {
+          "speaker": "Sami",
+          "text": "Bird Count cancel mat karna."
+        },
+        {
+          "speaker": "Nida",
+          "text": "Aaj das parinday aur nazar aaye."
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Mountain trip planning",
+      "area": "Fieldwork",
+      "lang": "MX",
+      "hint": "A cancelled train ride and a direct cancellation occur in separate messages.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Kashif",
+        "Hira",
+        "Samad",
+        "Areeba"
+      ],
+      "messages": [
+        {
+          "speaker": "Kashif",
+          "text": "Samad will prepare the Packing List by Tuesday."
+        },
+        {
+          "speaker": "Hira",
+          "text": "Bus Route Hira ke zimmay hai, Thursday tak."
+        },
+        {
+          "speaker": "Samad",
+          "text": "Areeba will prepare the Room Plan by Friday."
+        },
+        {
+          "speaker": "Areeba",
+          "text": "My train was cancelled."
+        },
+        {
+          "speaker": "Kashif",
+          "text": "Bus Route cancel kar do."
+        },
+        {
+          "speaker": "Hira",
+          "text": "Packing List ab Kashif ke paas hai."
+        },
+        {
+          "speaker": "Samad",
+          "text": "Move the Room Plan to Sunday."
+        },
+        {
+          "speaker": "Areeba",
+          "text": "Tuesday wala kaam Saturday tak kar do."
+        },
+        {
+          "speaker": "Hira",
+          "text": "Sab se upar jackets rakhna."
+        },
+        {
+          "speaker": "Kashif",
+          "text": "Done!"
+        }
+      ]
+    },
+    {
+      "id": "finals",
+      "title": "Badminton finals",
+      "area": "Sports",
+      "lang": "EN",
+      "hint": "Compare a suggestion, a direct cancellation and a speaker claiming the only Friday task.",
+      "peer": null,
+      "tasks": 2,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Sara",
+        "Imran",
+        "Zoe"
+      ],
+      "messages": [
+        {
+          "speaker": "Sara",
+          "text": "Imran will prepare the Match Draw by Friday."
+        },
+        {
+          "speaker": "Imran",
+          "text": "Zoe will prepare the Court Signs by Tuesday."
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Maybe cancel the Match Draw."
+        },
+        {
+          "speaker": "Sara",
+          "text": "The Friday item is mine now."
+        },
+        {
+          "speaker": "Zoe",
+          "text": "Move the Court Signs to Wednesday."
+        },
+        {
+          "speaker": "Imran",
+          "text": "Cancel the Court Signs."
+        },
+        {
+          "speaker": "Zoe",
+          "text": "The referee just arrived."
+        }
+      ]
+    },
+    {
+      "id": "race",
+      "title": "Charity fun run",
+      "area": "Sports",
+      "lang": "RU",
+      "hint": "An initial omission leaves the route owner empty until someone takes responsibility.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Unassigned task",
+        "Handoff",
+        "Date change",
+        "No change"
+      ],
+      "roster": [
+        "Rabia",
+        "Zahir",
+        "Noman",
+        "Dua"
+      ],
+      "messages": [
+        {
+          "speaker": "Rabia",
+          "text": "Race Bibs Zahir ke zimmay hain, Mangal tak."
+        },
+        {
+          "speaker": "Zahir",
+          "text": "Route Map bhi Jumma ko due hai."
+        },
+        {
+          "speaker": "Dua",
+          "text": "Water List Dua ke zimmay hai, Jumeraat tak."
+        },
+        {
+          "speaker": "Noman",
+          "text": "Route Map main karunga."
+        },
+        {
+          "speaker": "Rabia",
+          "text": "Mangal wala kaam Peer tak kar do."
+        },
+        {
+          "speaker": "Zahir",
+          "text": "Race Bibs cancel mat karna."
+        },
+        {
+          "speaker": "Dua",
+          "text": "Water List ab Rabia ke paas hai."
+        },
+        {
+          "speaker": "Rabia",
+          "text": "Route Map ki tareekh Itwar tak kar do."
+        },
+        {
+          "speaker": "Noman",
+          "text": "Jee bilkul!"
+        }
+      ]
+    },
+    {
+      "id": "chess",
+      "title": "Chess tournament",
+      "area": "Sports",
+      "lang": "MX",
+      "hint": "A clear cancellation follows two short messages that should leave the tournament unchanged.",
+      "peer": null,
+      "tasks": 3,
+      "skills": [
+        "Handoff",
+        "Date change",
+        "Cancellation",
+        "No change"
+      ],
+      "roster": [
+        "Amina",
+        "Ali",
+        "Mahnoor",
+        "Ehsan"
+      ],
+      "messages": [
+        {
+          "speaker": "Amina",
+          "text": "Player Draw Ali ke zimmay hai, Monday tak."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Mahnoor will prepare the Clock Roster by Tuesday."
+        },
+        {
+          "speaker": "Mahnoor",
+          "text": "Prize List Ehsan ke zimmay hai, Thursday tak."
+        },
+        {
+          "speaker": "Ehsan",
+          "text": "Should we cancel the Player Draw?"
+        },
+        {
+          "speaker": "Amina",
+          "text": "No changes to the Player Draw."
+        },
+        {
+          "speaker": "Mahnoor",
+          "text": "Clock Roster cancel kar do."
+        },
+        {
+          "speaker": "Ehsan",
+          "text": "Move the Prize List to Saturday."
+        },
+        {
+          "speaker": "Amina",
+          "text": "Player Draw ab Amina ke paas hai."
+        },
+        {
+          "speaker": "Ali",
+          "text": "Round one shuru ho gaya hai."
+        }
+      ]
+    }
+  ]
+}
