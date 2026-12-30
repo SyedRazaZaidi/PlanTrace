@@ -1,0 +1,16 @@
+{
+  "project/candidate.py": "ac831f4b0ddfe8581591575733ab1bf65c1c0b738ce82c93a1272832207b3f6c",
+  "project/context08.py": "19e19d53952c7b06f6785c13391c13846471b8ef13efb937eac928d253f2b47f",
+  "project/engine.py": "317721cf4543b52f547831ab884146821ea0b16672282989e0b6f02a1ad7b2ad",
+  "project/guarded.py": "4b464b3c611db6b509b1dc77636cdb58877c6e09722cbcd955de0993287f2497",
+  "project/intelligence.py": "a2a9fca0388a0a75eebeaffe37e592e98327e14540eaafb5f83500d756f2bbce",
+  "project/language.py": "4036b0939965d20005c34062701ca8d09a5f8893aab839ff8f60e421b4ef0c4f",
+  "project/refined.py": "75c53f4e360a6fdf52068ab5ccdae78f7e6d39620f720241a99a50c071910be5",
+  "project/resolve.py": "0a06493fa60ef6206132eb4eb4125ef29e9e61bfbe0e2228b5c71dbe3488efd8",
+  "project/revised.py": "7894549c891f06e7ce4331d635aa61839b1ec8168c5e6ba4d9411600f6a33b8d",
+  "project/spans07.py": "7adab315c069b50340ad819c08af55504e97ec294ac7fe089f260d270d0b4b8b",
+  "project/tracker.py": "5ce70b590fa909c877584c99a61f3ed9c1710045f25c351bf643b0a109026d85",
+  "results/linker.json": "c40e0a3d1d87c07fb0f1a73e2efda57b796328e7bf3d69e3c0d0390b66fb9517",
+  "resources/previous.json.gz": "ea6da56bea3d602a3a424724efcea5e35bc6540dd2b1010da55d566ce180e94b",
+  "results/span07.json": "de18b15c1d8171bc69b2b69d6f9713867423a5a3da6d810a86a7dcf30822d089"
+}
