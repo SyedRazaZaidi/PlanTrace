@@ -8,7 +8,12 @@ ROOT=Path(__file__).resolve().parent
 D=ROOT/'data08'
 LABELS=['keep','ask','drop1','drop2','give1','give2','move1','move2']
 DECK=json.loads((D/'deck.json').read_text(encoding='utf8'))
-TOKEN='PT08-'+hashlib.sha256((D/'deck.json').read_bytes()).hexdigest()[:16]
+PILOT_IDS=json.loads((D/'pilot.json').read_text(encoding='utf8'))
+PILOT=[x for x in DECK if x['id'] in PILOT_IDS]
+assert len(PILOT)==len(PILOT_IDS)==len(set(PILOT_IDS))==12
+assert len({x['family'] for x in PILOT})==12
+assert Counter(x['lang'] for x in PILOT)=={'English':6,'Roman Urdu':6}
+TOKEN='PT08-12-'+hashlib.sha256((D/'deck.json').read_bytes()+(D/'pilot.json').read_bytes()).hexdigest()[:16]
 def verify():
     for line in (D/'LOCK.txt').read_text().splitlines():
         digest,path=line.split('  ')

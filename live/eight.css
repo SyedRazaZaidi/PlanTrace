@@ -62,3 +62,13 @@
 @media(max-width:365px){.intro8 .btn{font-size:11px}}
 
 .intro8 .btn{min-height:43px;vertical-align:middle}.tog8 button:focus-visible,.tabs8 button:focus-visible{outline:2px solid #9186dc}
+
+#formTop8{box-shadow:0 3px 9px #072b2b13}
+#field8 .upper8>.set7 {flex-wrap:wrap}
+#field8 .upper8 #zip8{border-color:var(--line)}
+#field8 #reviewStats8 .stats7{margin-top:18px}
+#field8 #agreement8 .set7{margin-top:15px}
+@media(max-width:730px){#field8 .upper8>.set7{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}
+#field8 .upper8 #formTop8{grid-column:1/-1;font-size:14px;min-height:42px}
+#field8 .upper8>.set7 .btn{padding:9px 5px}}
+@media(max-width:370px){#field8 .upper8>.set7 #zip8 svg{display:none}#field8 .upper8>.set7 .btn{font-size:11px}}

@@ -39,12 +39,13 @@ def files(output):
     valid={'/insights.js':ROOT/'live/insights.js','/icons.js':ROOT/'live/icons.js','/dataset.js':ROOT/'live/dataset.js','/PlanTrace-Replay.html':ROOT/'PlanTrace-Replay.html','/05':ROOT/'PlanTrace-05-Reader.html','/review':ROOT/'PlanTrace-Review.html','/':ROOT/'live/index.html','/style.css':ROOT/'live/style.css','/app.js':ROOT/'live/app.js','/dm.woff2':ROOT/'live/dm.woff2','/results.json':ROOT/'live/results.json','/04':ROOT/'PlanTrace-04-Reader.html','/01':ROOT/'earlier/PlanTrace.html','/02':ROOT/'earlier/PlanTrace-Model-Lab.html'}
     for source in (ROOT,ROOT/'notebooks',output):
         for path in source.iterdir():
-            if path.is_file() and path.name in ["PlanTrace-08.zip","08_PlanTrace.ipynb","PlanTrace-08-Data.zip","PlanTrace-08-Run.zip","PlanTrace-07.zip","PlanTrace-07-Run.zip","07_PlanTrace.ipynb","PlanTrace-07-Data.zip","06_PlanTrace.ipynb","PlanTrace-Portfolio.zip","PlanTrace-05-Kit.zip","PlanTrace-05-Data.zip","PlanTrace-Review.html","05_PlanTrace_Evaluation_and_Review.ipynb","04_PlanTrace_Model_Optimization.ipynb","PlanTrace-04-Data.zip","PlanTrace-04-Kit.zip","01_Data_Preprocessing_and_EDA.ipynb","02_Machine_Learning_and_Model_Training.ipynb","03_End_to_End_PlanTrace.ipynb","PlanTrace-Chat-v1.0.0.zip","PlanTrace-Extended.zip","PlanTrace-Notebook-Kit.zip","PlanTrace-Project.zip","PlanTrace-Report.pdf","PlanTrace-Roman-Urdu.zip","PlanTrace-Training-Kit.zip"]:valid['/'+path.name]=path
+            if path.is_file() and path.name in ["PlanTrace-Review-12.zip","PlanTrace-08-Pilot.zip","08_PlanTrace.ipynb","PlanTrace-08-Data.zip","PlanTrace-08-Run.zip","PlanTrace-07.zip","PlanTrace-07-Run.zip","07_PlanTrace.ipynb","PlanTrace-07-Data.zip","06_PlanTrace.ipynb","PlanTrace-Portfolio.zip","PlanTrace-05-Kit.zip","PlanTrace-05-Data.zip","PlanTrace-Review.html","05_PlanTrace_Evaluation_and_Review.ipynb","04_PlanTrace_Model_Optimization.ipynb","PlanTrace-04-Data.zip","PlanTrace-04-Kit.zip","01_Data_Preprocessing_and_EDA.ipynb","02_Machine_Learning_and_Model_Training.ipynb","03_End_to_End_PlanTrace.ipynb","PlanTrace-Chat-v1.0.0.zip","PlanTrace-Extended.zip","PlanTrace-Notebook-Kit.zip","PlanTrace-Project.zip","PlanTrace-Report.pdf","PlanTrace-Roman-Urdu.zip","PlanTrace-Training-Kit.zip"]:valid['/'+path.name]=path
     valid.update({'/07':ROOT/'PlanTrace-07-Reader.html','/06':ROOT/'PlanTrace-06.html',
         '/Review-06.html':ROOT/'Review-06.html','/seven.css':ROOT/'live/seven.css','/seven.js':ROOT/'live/seven.js',
         '/metrics07.json':ROOT/'results/final07/metrics.json','/cases07.json':ROOT/'results/final07/predictions.json',
         '/decisions07.csv':ROOT/'results/final07/decisions.csv'})
-    valid.update({'/08':ROOT/'PlanTrace-08-Reader.html','/Review-08.html':ROOT/'Review-08.html',
+    valid.update({'/08':ROOT/'PlanTrace-08-Reader.html','/Review-08.html':ROOT/'Review-08-12.html',
+        '/Review-08-12.html':ROOT/'Review-08-12.html','/pilot08.json':ROOT/'data08/pilot.json',
         '/eight.js':ROOT/'live/eight.js','/eight.css':ROOT/'live/eight.css',
         '/report08.json':ROOT/'results/08/report.json','/chats08.json':ROOT/'results/08/chats.json',
         '/external08.csv':ROOT/'results/08/external.csv','/controls08.csv':ROOT/'results/08/controls.csv',
@@ -73,7 +74,7 @@ class Handler(BaseHTTPRequestHandler):
             body=body.replace("['PlanTrace 05','latest','State']","['PlanTrace 05','latest','State'],['PlanTrace 07+','plus','State']")
             return self.send_bytes(body.encode(),'text/html; charset=utf-8')
         fmt=mimetypes.guess_type(path.name)[0] or 'application/octet-stream'
-        self.send_bytes(path.read_bytes(),fmt,path.name if path.suffix in ('.zip','.ipynb','.csv') or key in ('/Review-08.html','/PlanTrace-Review.html','/PlanTrace-Replay.html') else None)
+        self.send_bytes(path.read_bytes(),fmt,path.name if path.suffix in ('.zip','.ipynb','.csv') or key in ('/Review-08-12.html','/Review-08.html','/PlanTrace-Review.html','/PlanTrace-Replay.html') else None)
     def do_POST(self):
         if self.path!='/predict':return self.send_error(404)
         try:

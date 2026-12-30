@@ -6,10 +6,14 @@ Extract the ZIP completely. Use Python 3.10 or newer. On Windows double-click **
 
 For a presentation without Python, open **PlanTrace-08-Reader.html**. It includes the saved results and charts. The original **PlanTrace-Replay.html** shows the earlier stage 05 examples.
 
-## Collect genuine human judgments first
+## Collect the 12-chat pilot first
 
-1. Recruit two independent volunteers who read English and Roman Urdu. Give them **only Review-08.html**, unopened as a file attachment. Do this before showing the app, answer key, notebook or the classroom challenge.
-2. Each reviewer opens the HTML file in a browser, chooses an anonymous alias and works independently through 48 short fictional chats. The order depends on the alias. Save draft and Resume draft work locally. Reviewers can stop at any time.
+In Studio 08 select **Download review form** at the top. Share that one file with both volunteers. If your messenger blocks HTML, **Human review → Form ZIP** contains just the form. Ask the reader to extract it before opening it. Use a full browser, not the messenger preview.
+
+The pilot takes one example from each of the 12 original boards. Its 12 chats have 24 judgments when two people participate. The 48-chat scripted benchmark and the practice game remain unchanged. Do not combine earlier long-form responses with the short study. The new import checks the study ID and requires every answer.
+
+1. Recruit two independent volunteers who read English and Roman Urdu. Give them **only Review-08-12.html**, unopened as a file attachment. Do this before showing the app, answer key, notebook or the classroom challenge.
+2. Each reviewer opens the HTML file in a browser, chooses an anonymous alias and works independently through 12 short fictional chats (six English and six Roman Urdu, about 3–5 minutes). The order depends on the alias. Save draft and Resume draft work locally. Reviewers can stop at any time.
 3. Each reviewer privately returns a completed JSON export. Keep names, private chats, individual files and any identifying information out of shared materials. A different alias is a basic file check. It cannot prove the reviews are independent.
 4. Select **Studio 08 → Human review**. Select both files together. The browser calculates agreement on the action and target, action alone, Cohen’s kappa and the count of uncertain items. Click Export summary. No upload to a third-party service is required.
 5. Record these statistics before discussing disagreements. Compare each model with the labels on which both readers agreed. Report that denominator. Ask a third reader to settle unresolved items independently if a final key is required. The model never supplies the deciding vote.

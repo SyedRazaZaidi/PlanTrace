@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>PlanTrace · Independent review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f3;color:#143a33;font:16px/1.5 system-ui,sans-serif}main{max-width:840px;margin:24px auto;padding:16px}
+header,article{border-radius:20px;padding:clamp(17px,3vw,29px);margin-bottom:15px}header{color:white;background:radial-gradient(circle at 100% 0,#236c56,transparent 60%),#0d3631}
+small{font-weight:700;letter-spacing:1px}header small{color:#cdf995}h1,h2,p{margin:8px 0;line-height:1.28}h1{font-size:clamp(24px,5vw,35px);letter-spacing:-1px}h2{font-size:20px}p{line-height:1.54;font-size:15px}article{border:1px solid #d8e5de;background:white}
+button,.file,input{font:600 14px system-ui;cursor:pointer;background:#eff5f2;color:#165443;border:1px solid #dce7e1;padding:12px 16px;border-radius:11px;text-align:left}
+button:disabled{opacity:.45;cursor:default}.main,button[aria-pressed=true]{background:#09634e;color:white;border-color:#09634e}
+button:hover:enabled,.file:hover{box-shadow:0 0 0 2px #70cba7}input{background:white;max-width:100%}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+blockquote{margin:10px 0 15px 0;border-left:4px solid #89c8ac;padding:13px 15px;background:#edf6f0;border-radius:0 12px 12px 0}
+blockquote p{margin:3px 0}blockquote p:last-child{margin-top:12px;font-weight:640}progress{accent-color:#127b59;width:100%;height:10px}
+#status{font-size:14px;color:#955027}summary{cursor:pointer;font-weight:bold}
+@media(max-width:500px){main{margin:0 auto;padding:10px}.grid{grid-template-columns:1fr}button{padding:11px 13px}}
+body{background:radial-gradient(ellipse at 10% 0,#dbefe2,transparent 55%),#f3f7f5;min-height:100vh}header{background:radial-gradient(circle at 95% 10%,#246e55,transparent 55%),#103b34;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;right:-100px;top:-108px;width:265px;height:265px;border-radius:50%;border:1px solid #bdf3a734;box-shadow:0 0 0 22px #bdf3a710,0 0 0 46px #bdf3a70c;pointer-events:none}h1{letter-spacing:-1.15px}article{box-shadow:0 4px 24px #17362b06}
+ol{padding-left:22px;margin:14px 0 17px}li{padding-left:6px;margin-bottom:10px;font-size:15px}li::marker{font-weight:750;color:#08735e}
+.privacy,.hint{font-size:13px;color:#4a645d}.privacy{background:#eef5f0;border-radius:11px;padding:11px 14px}
+.started header h1,.started header p{display:none}.started header{padding:15px 22px}.started main{margin-top:0}
+#pos{scroll-margin-top:10px}.file{display:inline-block}#next,#finish{margin-left:auto}#finish{background:#d0fa87;color:#153d2b;border-color:#b1d77d}
+#status{font-weight:550;overflow-wrap:anywhere}*{box-sizing:border-box}button:focus-visible,.file:focus-visible,input:focus-visible{outline:3px solid #7d75d7;outline-offset:3px}
+button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #0b765d}#alias{cursor:text}
+@media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:6px}#choices button{font-size:13px;min-height:47px;padding:9px 8px;overflow-wrap:anywhere}#high,#low,#prev,#next,#draft{padding:11px 10px}#finish,#alias{width:100%}#finish{text-align:center}article{padding:14px}header{padding:19px}#work .row{gap:7px}#work h2{font-size:18px}#history{padding:9px 11px}#history p{font-size:14px}.started header{padding:12px 16px}.started header small{font-size:11px}#work .hint{font-size:12px}#work #pos{font-size:11px}}
+</style></head><body><main>
+<header><small>PLANTRACE　/　BLIND REVIEW　·　08</small><h1>What should the team change?</h1><p>12 short chats · 6 English + 6 Roman Urdu · About 3–5 minutes</p></header>
+<article id="start">
+<h2>Three steps to finish</h2>
+<ol>
+<li>Read each chat on your own. Treat the first two messages as the starting tasks.</li>
+<li>Choose what the final message means and how confident you feel. You can go back or save a draft.</li>
+<li>After all 12 chats, select <b>Export completed review</b>. Send the downloaded JSON file privately to the project team.</li>
+</ol>
+<p>Use an invented alias, such as a nickname and a number. Avoid your real name. Please work independently, without model answers or help from another person.</p>
+<p class="privacy">Participation is voluntary. Starting means you consent to the use of your submitted decisions and confidence ratings in this class study. Nothing is uploaded automatically. You can stop at any time.</p>
+<div class="row"><input id="alias" placeholder="Anonymous alias" aria-label="Anonymous alias" maxlength="24" autocomplete="off"><button class="main" id="begin">Start review</button><label class="file" tabindex="0" role="button">Resume draft<input id="resume" type="file" accept=".json" hidden></label></div></article>
+<article hidden id="work"><small id="pos"></small><progress aria-label="Completed decisions" id="progress" value="0" max="12"></progress><blockquote id="history"></blockquote>
+<h2>What should happen next?</h2><p class="hint">If the target of a requested change is unclear, choose “Ask for clarification”. For background news or questions without an edit, choose “Keep both unchanged”.</p><div id="choices" class="grid"></div>
+<div class="row"><b>Confidence</b><button id="high">Confident</button><button id="low">Unsure</button></div>
+<div class="row"><button id="prev">Back</button><button id="next" class="main">Next chat →</button><button id="draft">Save draft</button><button id="finish" class="main">Export completed review</button></div>
+</article><p role="status" id="status"></p><details><summary>How to interpret each answer</summary><p>Each chat starts from scratch. The speaker who says “me” or “mujhe” refers to themself. Treat the two first messages as the starting tasks. If the date or owner changes, choose the relevant task, even if you disagree with its original assignment. Record your own best judgment and choose Unsure when appropriate.</p></details></main>
+<script>
+const deck=[{"id": "a75932e45", "messages": ["Rida · Ali will submit the sound check by Tuesday.", "Rida · Sara will prepare the slide design by Thursday.", "Omar · Move that one to Saturday."], "titles": ["sound check", "slide design"]}, {"id": "2f45fb667", "messages": ["Rida · Ali will submit the visitor register by Saturday.", "Rida · Sara will prepare the sponsor invoice by Tuesday.", "Omar · Cancel the one we talked about."], "titles": ["visitor register", "sponsor invoice"]}, {"id": "5706fe494", "messages": ["Rida · Ali trip summary Sunday tak submit karega.", "Rida · Sara safety guide Monday tak submit karegi.", "Omar · Itwaar ki shuttle cancel hogayi."], "titles": ["trip summary", "safety guide"]}, {"id": "cee481399", "messages": ["Rida · Ali kit inventory Wednesday tak submit karega.", "Rida · Sara poster copy Saturday tak submit karegi.", "Omar · Hafta ki class cancel hui."], "titles": ["kit inventory", "poster copy"]}, {"id": "3c023239a", "messages": ["Rida · Ali room map Friday tak submit karega.", "Rida · Sara ticket design Friday tak submit karegi.", "Omar · Jumma wala kaam hata do."], "titles": ["room map", "ticket design"]}, {"id": "425f1998c", "messages": ["Rida · Ali cover letter Monday tak submit karega.", "Rida · Sara meeting agenda Thursday tak submit karegi.", "Omar · Meeting agenda hata do."], "titles": ["cover letter", "meeting agenda"]}, {"id": "f2dee8faf", "messages": ["Rida · Ali guest list Saturday tak submit karega.", "Rida · Sara lunch order Wednesday tak submit karegi.", "Omar · Lunch order Rida ko de do."], "titles": ["guest list", "lunch order"]}, {"id": "3a73dd3b8", "messages": ["Rida · Ali will submit the lab outline by Monday.", "Rida · Sara will prepare the consent form by Friday.", "Omar · Move the lab outline to Wednesday."], "titles": ["lab outline", "consent form"]}, {"id": "bd817cd0f", "messages": ["Rida · Ali will submit the badge artwork by Wednesday.", "Rida · Sara will prepare the review sheet by Wednesday.", "Omar · Remove the badge artwork."], "titles": ["badge artwork", "review sheet"]}, {"id": "37e60db19", "messages": ["Rida · Ali will submit the travel budget by Friday.", "Rida · Sara will prepare the photo release by Sunday.", "Omar · Sunday game called off."], "titles": ["travel budget", "photo release"]}, {"id": "3aff6e6cc", "messages": ["Rida · Ali decor plan Thursday tak submit karega.", "Rida · Sara sound budget Sunday tak submit karegi.", "Omar · Sound budget ko Tuesday pe shift kar do."], "titles": ["decor plan", "sound budget"]}, {"id": "8d103e9f6", "messages": ["Rida · Ali will submit the venue shortlist by Monday.", "Rida · Sara will prepare the funding plan by Friday.", "Omar · Give the venue shortlist to Rida."], "titles": ["venue shortlist", "funding plan"]}],study="PT08-12-b6b8256552de99fe",get=id=>document.getElementById(id),say=t=>get('status').textContent=t;
+const codes=['keep','ask','drop1','drop2','move1','move2','give1','give2'];
+let alias='',order=[],index=0,answers={};
+function begin(a,d=null){
+ if(typeof a!=='string'||!/^[a-zA-Z0-9_-]{2,24}$/.test(a))throw Error('Use 2 to 24 letters, digits, underscores or dashes.');
+ let hash=s=>{let h=5381;for(let c of s)h=(Math.imul(h,33)^c.charCodeAt(0))>>>0;return h};
+ const ids=new Set(deck.map(x=>x.id));let restored={};
+ if(d){
+ if(d.complete!==false||d.study!==study||!Array.isArray(d.answers))throw Error('Use a saved draft from this review.');
+ for(let v of d.answers){if(!v||!ids.has(v.id)||restored[v.id]||('choice' in v&&!codes.includes(v.choice))||('confidence' in v&&!['high','low'].includes(v.confidence)))throw Error('Invalid draft.');restored[v.id]=v}
+ }
+ document.body.classList.add('started');alias=a;answers=restored;order=deck.slice().sort((x,y)=>hash(a+x.id)-hash(a+y.id));index=Math.max(0,order.findIndex(x=>!valid(x)));
+ get('start').hidden=true;get('work').hidden=false;render();
+}
+const valid=x=>codes.includes(answers[x.id]?.choice)&&['low','high'].includes(answers[x.id]?.confidence);
+function render(){
+ const x=order[index],a=answers[x.id]||{id:x.id};answers[x.id]=a;
+ let n=order.filter(valid).length;get('status').style.color=valid(x)?'#086653':'#576d65';get('progress').value=n;get('pos').textContent='CHAT '+(index+1)+' / '+order.length+'    •    '+n+' COMPLETE';
+ get('history').replaceChildren(...x.messages.map(t=>{let p=document.createElement('p');p.textContent=t;return p}));
+ let [u,v]=x.titles;
+ let titles=['Keep both unchanged','Ask for clarification','Cancel '+u,'Cancel '+v,'Change the date of '+u,'Change the date of '+v,'Change the owner of '+u,'Change the owner of '+v];
+ get('choices').replaceChildren(...codes.map((key,i)=>{let b=document.createElement('button');b.textContent=titles[i];b.setAttribute('aria-pressed',key===a.choice);b.onclick=()=>{a.choice=key;render()};return b}));
+ for(let opt of ['high','low']){get(opt).setAttribute('aria-pressed',opt===a.confidence);get(opt).onclick=()=>{a.confidence=opt;render()}}
+ get('finish').hidden=n!==order.length;get('next').hidden=index===order.length-1;get('prev').disabled=!index;get('next').disabled=!valid(x)||index===order.length-1;get('finish').disabled=n!==order.length;
+ say(n===order.length?'All 12 complete. Export your completed review and send the JSON file privately.':valid(x)?'Answer recorded for this session. Choose Next chat to continue.':a.choice?'Choose your confidence to continue.':a.confidence?'Select an action to continue.':'Select an action and your confidence to continue.');
+}
+function save(complete){
+ if(complete&&!order.every(valid))return;
+ const a=document.createElement('a'),data={study,alias,complete,answers:Object.values(answers)};
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));a.download='PT08-12-'+(complete?'review-':'draft-')+alias+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);say(complete?'Review exported. Send '+a.download+' privately to the project team. Thank you!':'Draft saved. To continue, open this form again and choose Resume draft.');
+}
+document.querySelector('.file').onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();get('resume').click()}};
+get('alias').onkeydown=e=>{if(e.key==='Enter')get('begin').click()};
+get('begin').onclick=()=>{try{begin(get('alias').value.trim())}catch(e){say(e.message)}};
+get('resume').onchange=async e=>{try{let d=JSON.parse(await e.target.files[0].text());begin(d.alias,d)}catch{say('Choose a valid draft from this study.')}};
+get('prev').onclick=()=>{index--;render()};get('next').onclick=()=>{index++;render();get('pos').scrollIntoView({block:'start'})};
+get('draft').onclick=()=>save(false);get('finish').onclick=()=>save(true)
+</script></body></html>

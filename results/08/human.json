@@ -1,3 +1,5 @@
 {
-  "status": "pending"
+  "status": "pending",
+  "pilot_chats": 12,
+  "required_reviewers": 2
 }

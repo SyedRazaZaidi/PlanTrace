@@ -1,8 +1,8 @@
 # PlanTrace 08 · Bilingual task tracking
 
-[Start the demo](START_HERE.md) · [Notebook 08](notebooks/08_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-08-Data.zip) · [Saved experiment](notebooks/PlanTrace-08-Run.zip) · [Review form](Review-08.html)
+[Start the demo](START_HERE.md) · [Notebook 08](notebooks/08_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-08-Data.zip) · [Saved experiment](notebooks/PlanTrace-08-Run.zip) · [Review form](Review-08-12.html)
 
-PlanTrace turns a Roman Urdu and English group chat into a live task board. Studio 08 shows what happens when a news update and a task share a date. Explore mistakes, compare tracker decisions and judge a six-message practice round. The review form is a separate offline activity.
+PlanTrace turns a Roman Urdu and English group chat into a live task board. Studio 08 shows what happens when a news update and a task share a date. Explore mistakes, compare tracker decisions and judge a six-message practice round. For the human pilot, give both reviewers the same [12-chat form](Review-08-12.html) or [form-only ZIP](PlanTrace-Review-12.zip). Each person reviews the final message of 12 conversations independently, then exports a JSON file. Load both completed JSON files in **Studio 08 → Human review**. Only this short version works with the updated importer. The automated challenge still scores all 48 examples.
 
 On Windows, extract the ZIP and launch **Start PlanTrace 08.bat**. On other systems run `python3 serve.py` and visit http://127.0.0.1:8014/. The live app requires Python 3.10 or newer. Open [the saved study](PlanTrace-08-Reader.html) to read it offline.
 
@@ -16,7 +16,7 @@ On Windows, extract the ZIP and launch **Start PlanTrace 08.bat**. On other syst
 | Background probes | 9 edits in 1,419 messages | Two scripted boards, proxy labels only |
 | Earlier regression chats | 887 → 888 of 888 | Includes the concert error used for development |
 | New authored challenge | 43 → 48 of 48 | 12 starting boards, 24 chats per language |
-| Independent human review | Pending | Requires two real, complete submissions |
+| Independent human review | Pending | 12 chats · two independent readers · six chats per language |
 
 Never pool these different measures into one score. The external classifications do not measure final task board accuracy. [Study notes and source credits](docs/08/SOURCES.md) cover filtering, licensing and limitations. [Notebook 07](README-07.md) records the earlier milestone.
 

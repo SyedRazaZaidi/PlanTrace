@@ -6,18 +6,21 @@ const demo8=[['Keep both tasks','The concert is unrelated. A shared date alone i
 function replay8(){
  version='eight';method='State';launch('',toList([['Zara','Javeria will submit the rehearsal plan by Saturday.'],['Zara','Fahad will prepare the wardrobe sketch by Sunday.'],['Anas',dialogue8[v8.sample]]]),['Zara','Javeria','Fahad','Anas'],'A Sunday mix-up')
 }
-function sync08(){if($('zip8'))hide('zip8',!available.includes('/PlanTrace-08.zip'));if($('backup8'))hide('backup8',!available.includes('/backups'))}
+function sync08(){if($('zip8'))hide('zip8',!available.includes('/PlanTrace-08-Pilot.zip'));if($('backup8'))hide('backup8',!available.includes('/backups'))}
 async function render08(){
  if(!v8.result){
   html('field8','<div class="card7">Opening the evaluation…</div>');
   try{
    const fetch8=async url=>{const res=await fetch(url);if(!res.ok)throw Error();return url.endsWith('txt')?res.text():res.json()};
-   [v8.result,v8.deck,v8.token]=await Promise.all(['/report08.json','/chats08.json','/study08.txt'].map(fetch8))
+   const [report,deck,token,ids]=await Promise.all(['/report08.json','/chats08.json','/study08.txt','/pilot08.json'].map(fetch8));
+   const pilot=deck.filter(x=>ids.includes(x.id));
+   if(pilot.length!==12||new Set(ids).size!==12||!token.startsWith('PT08-12-'))throw Error('Study mismatch');
+   Object.assign(v8,{result:report,deck,token,pilot})
   }catch{
     html('field8',btn('reload8','restart','Retry loading results'));$('reload8').onclick=render08;return
   }
  }
- html('field8','<div class="top7 upper8"><div><div class="tag7">AIDC 3063 &nbsp; / &nbsp; PLANTRACE &nbsp; / &nbsp; 08</div><h1>Validation studio</h1></div><div class="set7"><a href="/08" target="_blank" rel="noopener" class="btn soft">'+ico('book',17)+'Notebook 08 '+ico('rise',14)+'</a><a id="zip8" class="btn primary" href="/PlanTrace-08.zip" download>'+ico('download',16)+'Download project 08</a></div></div>'+
+ html('field8','<div class="top7 upper8"><div><div class="tag7">AIDC 3063 &nbsp; / &nbsp; PLANTRACE &nbsp; / &nbsp; 08</div><h1>Validation studio</h1></div><div class="set7"><a id="formTop8" class="btn primary" download href="/Review-08-12.html">'+ico('download',16)+'Download review form</a><a href="/08" target="_blank" rel="noopener" class="btn soft">'+ico('book',17)+'Notebook 08 '+ico('rise',14)+'</a><a id="zip8" class="btn soft" href="/PlanTrace-08-Pilot.zip" download>'+ico('download',16)+'Download project 08</a></div></div>'+
  '<div class="scene8"><div class="mesh8">'+mesh()+'</div><div class="intro8"><div class="micro8"><i></i> INTERACTIVE DEMO</div><h2>One date.<br><em>Two meanings.</em></h2><p>Should a cancelled concert take a task off the board? Pick a message to see how the tracker uses the date.</p><button class="btn lime" id="replay8">'+ico('play',15)+'Open live replay</button><button class="btn more8" id="guided8">Guided demo '+ico('arrow',15)+'</button></div>'+
  '<div class="stage8"><div class="tog8">'+['News','Instruction','Ambiguous'].map((t,i)=>'<button data-scene8="'+i+'">'+t+'</button>').join('')+'</div><div id="motion8" aria-live="polite"></div></div></div>'+
  '<div class="switch8"><div class="tabs8">'+[['results','stats','Evidence'],['play','star','Challenge'],['human','users','Human review']].map(([id,icon,l])=>'<button data-page8="'+id+'">'+ico(icon,17)+l+'</button>').join('')+'</div><button class="textBtn" id="history8">Compare earlier models '+ico('arrow',16)+'</button></div>'+
@@ -90,10 +93,10 @@ function play8(){
 function reviewPair8(docs){
  if(docs.length!==2)throw Error('Select two different completed exports.');
  const [a,b]=docs.map(d=>{
-  if(d?.study!==v8.token||d.complete!==true||typeof d.alias!=='string'||!/^[a-zA-Z0-9_-]{2,24}$/.test(d.alias)||!Array.isArray(d.answers)||d.answers.length!==v8.deck.length)throw Error('Use completed exports for this 48-chat study.');
+  if(d?.study!==v8.token||d.complete!==true||typeof d.alias!=='string'||!/^[a-zA-Z0-9_-]{2,24}$/.test(d.alias)||!Array.isArray(d.answers)||d.answers.length!==v8.pilot.length)throw Error('Use two completed 12-chat exports. Older 48-chat files and drafts cannot be used.');
   const values=new Map();
   for(let v of d.answers){
-   if(!v||typeof v.choice!=='string'||!Object.hasOwn(actions8(v8.deck[0]),v.choice)||!['high','low'].includes(v.confidence)||values.has(v.id)||!v8.deck.some(x=>x.id===v.id))throw Error('Invalid or repeated item in the review.');
+   if(!v||typeof v.choice!=='string'||!Object.hasOwn(actions8(v8.pilot[0]),v.choice)||!['high','low'].includes(v.confidence)||values.has(v.id)||!v8.pilot.some(x=>x.id===v.id))throw Error('Invalid or repeated item in the review.');
    values.set(v.id,v)
   }return {name:d.alias.toLowerCase(),values}
  });
@@ -104,7 +107,7 @@ function reviewPair8(docs){
   const expected=Object.keys(left).reduce((s,c)=>s+left[c]*(right[c]||0),0)/rows.length**2;
   return expected===1?null:(same/rows.length-expected)/(1-expected)
  };
- let rows=v8.deck.map(x=>({id:x.id,lang:x.lang,a:a.values.get(x.id).choice,b:b.values.get(x.id).choice,low:[a,b].some(doc=>doc.values.get(x.id).confidence==='low'),old:x.old.action,new:x.new.action}));
+ let rows=v8.pilot.map(x=>({id:x.id,lang:x.lang,a:a.values.get(x.id).choice,b:b.values.get(x.id).choice,low:[a,b].some(doc=>doc.values.get(x.id).confidence==='low'),old:x.old.action,new:x.new.action}));
  return Object.fromEntries(['Both','English','Roman Urdu'].map(label=>{
   const group=rows.filter(t=>label==='Both'||label===t.lang),common=group.filter(t=>t.a===t.b);
   return [label,{n:group.length,agreed:common.length,exact:agree(group,false),action:agree(group,true),low:group.filter(t=>t.low).length,
@@ -112,16 +115,16 @@ function reviewPair8(docs){
  }))
 }
 function reviews8(){
- html('body8','<div class="pair7"><article class="card7"><div class="tag7">BLIND REVIEW &nbsp; / &nbsp; STEP 1</div><h2>Two readers, one set of chats</h2><p>Give two independent English and Roman Urdu readers only the offline form. Keep the demo, practice game and model predictions hidden until both finish.</p><ol class="list8"><li>Use distinct anonymous aliases and work separately.</li><li>Judge 48 short chats. Choose the action, target and confidence. Drafts can be saved locally.</li><li>Return each completed JSON file privately. Compare judgments before discussing differences.</li></ol><a class="btn primary" href="/Review-08.html" download>'+ico('download',16)+'Download blind form</a></article>'+
- '<article class="card7"><div class="tag7">REVIEWER AGREEMENT &nbsp; / &nbsp; STEP 2</div><h2>Compare completed reviews</h2><p>The files stay in your browser. We check the study ID, all 48 answers and distinct aliases. Verify independence with both readers.</p><label class="drop8">'+ico('folder',32)+'<b>Select two completed JSON files</b><input type="file" multiple id="reviews8" accept=".json"><span>Local comparison only</span></label><div id="reviewInfo8" role="status"></div></article></div><div id="agreement8"></div>');
+ html('body8','<div class="pair7"><article class="card7"><div class="tag7">BLIND REVIEW &nbsp; / &nbsp; STEP 1</div><h2>12 chats for each reviewer</h2><p>Give both readers the same offline form. Each person judges six English chats and six Roman Urdu chats. Allow about 3–5 minutes per person.</p><ol class="list8"><li>Use distinct anonymous aliases and work separately.</li><li>Judge each final message without seeing the answers or comparing notes. Select an action and confidence.</li><li>Select Export completed review. Return the JSON file privately.</li></ol><div class="set7"><a class="btn primary" href="/Review-08-12.html" download>'+ico('download',16)+'Download review form</a><a class="btn soft" href="/PlanTrace-Review-12.zip" download>Form ZIP ↓</a></div><p class="small7">Send only the form to friends. The ZIP contains the same HTML file for messaging apps that block HTML.</p></article>'+
+ '<article class="card7"><div class="tag7">REVIEWER AGREEMENT &nbsp; / &nbsp; STEP 2</div><h2>Compare completed reviews</h2><p>The files stay in your browser. We check the study ID, all 12 answers per person and distinct aliases. Verify independence with both readers.</p><label class="drop8">'+ico('folder',32)+'<b>Select two completed JSON files</b><input type="file" multiple id="reviews8" accept=".json"><span>Local comparison only</span></label><div id="reviewInfo8" role="status"></div></article></div><div id="agreement8"></div>');
  const draw=()=>{
- if(!v8.human){html('reviewInfo8','<div class="caption8">Pending · No pair loaded. No agreement score yet.</div>');html('agreement8','');return}
+ if(!v8.human){html('reviewInfo8','<div class="caption8">Pending · Two completed responses are needed. The 48-chat automated benchmark stays separate.</div>');html('agreement8','');return}
  html('reviewInfo8','<div class="caption8">Two complete responses loaded.</div>');
- html('agreement8','<article class="card7"><div class="top7"><h2>Independent judgments</h2><select id="hrLang8" aria-label="Reviewer subset">'+opts({'Both':'Both languages','English':'English','Roman Urdu':'Roman Urdu'},'Both')+'</select></div><div id="reviewStats8"></div><div class="set7">'+btn('saveAnalysis8','download','Export summary')+btn('clearReview8','x','Clear results')+'</div></article>');
+ html('agreement8','<article class="card7"><div class="top7"><h2>Pilot agreement</h2><select id="hrLang8" aria-label="Reviewer subset">'+opts({'Both':'Both languages','English':'English','Roman Urdu':'Roman Urdu'},'Both')+'</select></div><p>12 distinct conversations · 24 judgments · Each language has six items. One disagreement changes overall agreement by 8.3 percentage points. Interpret κ with caution.</p><div id="reviewStats8"></div><div class="set7">'+btn('saveAnalysis8','download','Export summary')+btn('clearReview8','x','Clear results')+'</div></article>');
  $('hrLang8').onchange=()=>{
  const r=v8.human[$('hrLang8').value],fmt=t=>t===null?'Undefined':t.toFixed(3);
  html('reviewStats8','<div class="stats7">'+[[r.agreed+' / '+r.n,'Agreed labels'],[fmt(r.exact),'Cohen’s κ · action + target'],[fmt(r.action),'Cohen’s κ · action only'],[r.low,'At least one uncertain reader']].map(([a,b])=>'<div><b>'+a+'</b>'+b+'</div>').join('')+'</div><p>'+(r.agreed?'Among '+r.agreed+' agreed cases, 07+ matched '+r.old+' and 08 matched '+r.new+'.':'No shared judgments to compare.')+' This checks actions and targets. Review dates and owners separately. Kappa accounts for expected agreement by chance.</p><details><summary>'+r.disputed.length+' disagreements to adjudicate</summary>'+r.disputed.map(k=>{let x=v8.deck.find(x=>x.id===k);return '<div class="speakers7"><small>'+k+'</small>'+messages8(x)+'</div>'}).join('')+'</details>')};
- $('hrLang8').onchange();$('saveAnalysis8').onclick=()=>download('PlanTrace-08-agreement.json',JSON.stringify(v8.human,null,2));$('clearReview8').onclick=()=>{v8.human=null;reviews8()}
+ $('hrLang8').onchange();$('saveAnalysis8').onclick=()=>download('PlanTrace-08-12-agreement.json',JSON.stringify({study:v8.token,distinctChats:12,reviewers:2,summary:v8.human},null,2));$('clearReview8').onclick=()=>{v8.human=null;reviews8()}
  };
  draw();
  $('reviews8').onchange=async e=>{

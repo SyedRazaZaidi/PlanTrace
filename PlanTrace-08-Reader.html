@@ -10,12 +10,12 @@ img,.out{max-width:100%;display:block;margin:16px auto}img{width:100%}table{min-
 @media print{header,nav,details{display:none}.out,img{break-inside:avoid}h2,h3{break-after:avoid}main,body{margin:0;border:0;padding:0;background:white}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style></head><body><header><div><b>PlanTrace　/　Notebook 08</b><span id="actions"></span><button onclick="window.print()">Print</button></div></header>
 <script>
-document.getElementById('actions').outerHTML=location.protocol==='file:'?'<a href="notebooks/08_PlanTrace.ipynb" download>Notebook ↓</a><a href="notebooks/PlanTrace-08-Data.zip" download>Inputs ↓</a>':'<a href="/08_PlanTrace.ipynb" download>Notebook ↓</a><a href="/PlanTrace-08-Data.zip" download>Inputs ↓</a><a href="/">Studio 08</a>';
+document.getElementById('actions').outerHTML=location.protocol==='file:'?'<a href="Review-08-12.html" download>12-chat form ↓</a><a href="notebooks/08_PlanTrace.ipynb" download>Notebook ↓</a><a href="notebooks/PlanTrace-08-Data.zip" download>Inputs ↓</a>':'<a href="/Review-08-12.html" download>12-chat form ↓</a><a href="/08_PlanTrace.ipynb" download>Notebook ↓</a><a href="/PlanTrace-08-Data.zip" download>Inputs ↓</a><a href="/">Studio 08</a>';
 </script><nav><a href="#sec01">Setup</a><a href="#sec02">Replay</a><a href="#sec03">External</a><a href="#sec04">Background</a><a href="#sec05">Board tests</a><a href="#sec06">Review</a><a href="#sec07">Viva</a></nav><main><h1 >PlanTrace 08 · Can a tracker tell news from instructions?</h1>
 <p><strong>AIDC 3063 · Natural Language Processing · English and Roman Urdu</strong></p>
 <p>A concert gets cancelled on Sunday. A task happens to be due the same day. Should the tracker cancel the task? This notebook tests whether context prevents that mistake and asks where the evidence still falls short.</p>
 <p><strong>Run in Colab</strong> · Open a fresh CPU runtime. Choose Run all and upload PlanTrace-08-Data.zip unchanged. The matching ZIP contains all model code, test data and credits. Use only the verified project archive. No external model downloads or API keys are required.</p>
-<p><strong>Human evaluation</strong> · Section 06 starts in pending mode. Use two independently completed review files only after the reviewers have submitted their answers. Keep the notebook and dashboard hidden from reviewers until then.</p>
+<p><strong>Human evaluation</strong> · Section 06 uses a 12-chat pilot with six examples per language and starts in pending mode. Use two independently completed review files only after the reviewers have submitted their answers. Keep the notebook and dashboard hidden from reviewers until then.</p>
 <h2 id="sec01">01   /   Verified inputs</h2>
 <details><summary>01 · Verify the experiment and set up the workspace　·　View code</summary><pre>#@title 01 · Verify the experiment and set up the workspace
 import hashlib, io, json, sys, tempfile, zipfile, csv, os
@@ -32,7 +32,7 @@ if not archive:
     raw = next((v for k,v in uploaded.items() if k.lower().endswith(&#x27;.zip&#x27;)),b&#x27;&#x27;)
 else:
     raw = archive.read_bytes()
-assert hashlib.sha256(raw).hexdigest() == &#x27;59f8a0af0b44d89c5f4ed43e979ee26865c0ed3d2df86ac674f7eeaa0f27ec74&#x27;, &#x27;Choose the matching, unmodified PlanTrace-08-Data.zip.&#x27;
+assert hashlib.sha256(raw).hexdigest() == &#x27;e825d963240785c155b4a412cd48989cabce4e0a59a00a7770b1944a7eeed461&#x27;, &#x27;Choose the matching, unmodified PlanTrace-08-Data.zip.&#x27;
 ROOT=Path(tempfile.mkdtemp(prefix=&#x27;pt07-&#x27;))
 OUT=ROOT/&#x27;outputs&#x27;
 OUT.mkdir()
@@ -192,15 +192,22 @@ summary=dict(components=parts,new_chats=new,earlier=prior,controls=controls)
      <div style="font-weight:bold;color:#cefa87;letter-spacing:2px;font-size:11px">PAIRED COMPARISON</div>
      <div style="font-size:29px;letter-spacing:-1px;line-height:1.15;font-weight:700;margin:14px 0 9px">+10.42 percentage points</div>
      <div style="color:#d9f6ed;line-height:1.55;font-size:15px;max-width:730px">Resampling entire families 10,000 times gives a 95% interval of +4.2 to +16.7 points. This describes 12 authored task lists. It cannot remove template bias.</div></div></div>
-<h2 id="sec06">06   /   Blind human evaluation</h2>
-<p><strong>Before showing the dashboard</strong> give only Review-08.html to two independent English and Roman Urdu readers. Ask them to use distinct anonymous aliases, work separately and avoid the answer key. Participation is voluntary. Both judge the same 48 messages. They select the action and target, then rate confidence. They may save a draft locally.</p>
+<h2 id="sec06">06   /   Blind human evaluation · 12-chat pilot</h2>
+<p><strong>Study design</strong> · The automated benchmark in Section 05 still covers 48 conversations. Both reviewers see the same 12 selected conversations, one from each starting board. Six are in English and six in Roman Urdu. The selection covers all five action types in both languages. It uses scenario labels and family IDs, independently of the tracker predictions. Each reviewer supplies 12 judgments. The pair gives 24 judgments on 12 distinct chats.</p>
+<p><strong>Collect answers</strong> · Give each independent bilingual volunteer only Review-08-12.html. That file also appears in the Colab data ZIP. Keep model answers, practice games and the dashboard hidden until both finish. Use different anonymous aliases and have everyone work separately. Each person chooses the action and target, rates confidence and selects Export completed review. They may save a draft locally. Use only completed 12-chat JSON files from this version.</p>
+<p><strong>Small-sample limit</strong> · Treat this as a pilot. A single disagreement changes overall agreement by 8.3 percentage points. Each language has only six items. Report counts alongside κ. The subset overlaps the scripted benchmark and supplies no new independent chats.</p>
 <p><strong>After collection</strong> enable the switch below and upload both completed JSON exports. We measure exact agreement on eight action and target combinations, agreement on the five action categories and Cohen’s κ before discussion. Kappa equals observed agreement minus expected agreement, divided by one minus expected agreement. It is undefined if the expected agreement is one.</p>
 <p><strong>Model agreement</strong> compares each version only with jointly agreed labels. It measures the chosen action and target. It does not check a proposed owner or date. Disagreements and low-confidence cases stay visible for independent adjudication. The model never breaks a tie. Matching aliases or incomplete submissions are rejected. Distinct aliases alone do not prove independence.</p>
 <details><summary>Human evaluation · leave disabled until two real responses are ready　·　View code</summary><pre>#@title Human evaluation · leave disabled until two real responses are ready
 use_review_files = False #@param {type:&quot;boolean&quot;}
 human=None
+assert len(pt.PILOT)==12 and len(pt.DECK)==48
+table([&#x27;Sample&#x27;,&#x27;English&#x27;,&#x27;Roman Urdu&#x27;,&#x27;Total&#x27;],[
+    [&#x27;Human review · distinct chats&#x27;,6,6,12],
+    [&#x27;Planned judgments · two readers&#x27;,12,12,24],
+    [&#x27;Automated benchmark · unchanged&#x27;,24,24,48]])
 if use_review_files:
-    if &#x27;google.colab&#x27; in sys.modules:
+    if &#x27;google.colab&#x27; in sys.modules or os.environ.get(&#x27;COLAB_RELEASE_TAG&#x27;):
         from google.colab import files
         responses=[json.loads(v) for v in files.upload().values()]
     else:
@@ -211,13 +218,17 @@ if use_review_files:
     table([&#x27;Group&#x27;,&#x27;Agreed&#x27;,&#x27;Exact κ&#x27;,&#x27;Action κ&#x27;,&#x27;Low confidence&#x27;,&#x27;07+ matches&#x27;,&#x27;08 matches&#x27;],
         [[k,f&quot;{v[&#x27;agreed&#x27;]} / {v[&#x27;exact&#x27;][&#x27;n&#x27;]}&quot;,fmt(v[&#x27;exact&#x27;][&#x27;kappa&#x27;]),fmt(v[&#x27;action&#x27;][&#x27;kappa&#x27;]),
         v[&#x27;low_confidence&#x27;],v[&#x27;matches&#x27;][&#x27;old&#x27;],v[&#x27;matches&#x27;][&#x27;new&#x27;]] for k,v in human.items()])
-    print(&#x27;Adjudicate independently before discussion:&#x27;,human[&#x27;Both&#x27;][&#x27;disagreements&#x27;])
+    full=human[&#x27;Both&#x27;]
+    card(&#x27;BLIND PILOT    /    12 CHATS&#x27;,f&quot;{full[&#x27;agreed&#x27;]} of 12 decisions match&quot;,
+         f&quot;Raw agreement {full[&#x27;exact&#x27;][&#x27;rate&#x27;]:.1%}. The two model columns count matches only across the {full[&#x27;agreed&#x27;]} shared decisions. Each language has six items.&quot;)
+    print(&#x27;Items for independent adjudication:&#x27;,full[&#x27;disagreements&#x27;])
 else:
-    card(&#x27;PENDING    /    TWO REVIEWERS REQUIRED&#x27;,&#x27;No human scores have been recorded.&#x27;,&#x27;The scripted answer key is separate from reviewer agreement. Import two completed responses to calculate agreement. Keep individual files private.&#x27;)</pre></details>
+    card(&#x27;PENDING    /    TWO REVIEWERS REQUIRED&#x27;,&#x27;No human scores have been recorded.&#x27;,&#x27;Waiting for two completed 12-chat reviews. Keep individual files private. Using the supplied form and importing real exports will populate the agreement table.&#x27;)</pre></details>
+<div class="out"><div style="overflow:auto;margin:14px 0"><table style="background:#fff;color:#193c36;font:14px Arial,sans-serif;width:100%;border-collapse:collapse;text-align:left"><tr style="background:#124a40;color:white;font-weight:600"><td style="padding:11px 14px;text-align:left;line-height:1.45">Sample</td><td style="padding:11px 14px;text-align:left;line-height:1.45">English</td><td style="padding:11px 14px;text-align:left;line-height:1.45">Roman Urdu</td><td style="padding:11px 14px;text-align:left;line-height:1.45">Total</td></tr><tr style="background:#eef6f1"><td style="padding:11px 14px;text-align:left;line-height:1.45">Human review · distinct chats</td><td style="padding:11px 14px;text-align:left;line-height:1.45">6</td><td style="padding:11px 14px;text-align:left;line-height:1.45">6</td><td style="padding:11px 14px;text-align:left;line-height:1.45">12</td></tr><tr style="background:#fff"><td style="padding:11px 14px;text-align:left;line-height:1.45">Planned judgments · two readers</td><td style="padding:11px 14px;text-align:left;line-height:1.45">12</td><td style="padding:11px 14px;text-align:left;line-height:1.45">12</td><td style="padding:11px 14px;text-align:left;line-height:1.45">24</td></tr><tr style="background:#eef6f1"><td style="padding:11px 14px;text-align:left;line-height:1.45">Automated benchmark · unchanged</td><td style="padding:11px 14px;text-align:left;line-height:1.45">24</td><td style="padding:11px 14px;text-align:left;line-height:1.45">24</td><td style="padding:11px 14px;text-align:left;line-height:1.45">48</td></tr></table></div></div>
 <div class="out"><div style="background:linear-gradient(105deg,#0b322d,#135849);padding:26px 30px;border-radius:19px;color:white;font-family:Arial,sans-serif">
      <div style="font-weight:bold;color:#cefa87;letter-spacing:2px;font-size:11px">PENDING    /    TWO REVIEWERS REQUIRED</div>
      <div style="font-size:29px;letter-spacing:-1px;line-height:1.15;font-weight:700;margin:14px 0 9px">No human scores have been recorded.</div>
-     <div style="color:#d9f6ed;line-height:1.55;font-size:15px;max-width:730px">The scripted answer key is separate from reviewer agreement. Import two completed responses to calculate agreement. Keep individual files private.</div></div></div>
+     <div style="color:#d9f6ed;line-height:1.55;font-size:15px;max-width:730px">Waiting for two completed 12-chat reviews. Keep individual files private. Using the supplied form and importing real exports will populate the agreement table.</div></div></div>
 <h2 id="sec07">07   /   What the evidence supports</h2>
 <p>The context check prevented the concert error and cut some unnecessary review prompts. Automatic edits still occurred on the background test. The event classifier and command classifier answer different questions from the tracker. A strong component score cannot be used as task-board accuracy.</p>
 <p><strong>Limitations</strong> · Short test boards, restricted romanization coverage, scripted contexts and different source domains limit generalization. There are no independent human labels in the distributed run. A stronger follow-up would use consented, de-identified chats collected after freezing the release. Keep entire groups out of training.</p>
@@ -225,7 +236,7 @@ else:
 <p><strong>Export</strong> · The ZIP includes predictions, charts, environment information and aggregate results only. Keep reviewer files and private notes outside the submission archive.</p>
 <details><summary>Save the run locally　·　View code</summary><pre>#@title Save the run locally
 download_run = False #@param {type:&quot;boolean&quot;}
-(OUT/&#x27;human.json&#x27;).write_text(json.dumps(human if human else {&#x27;status&#x27;:&#x27;pending&#x27;},indent=2))
+(OUT/&#x27;human.json&#x27;).write_text(json.dumps(human if human else {&#x27;status&#x27;:&#x27;pending&#x27;,&#x27;pilot_chats&#x27;:12,&#x27;required_reviewers&#x27;:2},indent=2))
 (OUT/&#x27;run.json&#x27;).write_text(json.dumps(dict(python=sys.version.split()[0],sklearn=sklearn.__version__,numpy=np.__version__,input_sha256=hashlib.sha256(raw).hexdigest()),indent=2))
 target=Path(&#x27;PlanTrace-08-Run.zip&#x27;)
 with zipfile.ZipFile(target,&#x27;w&#x27;,zipfile.ZIP_DEFLATED) as z:
