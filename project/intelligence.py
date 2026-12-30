@@ -130,7 +130,7 @@ def done09(raw,live):
     if len(hits)==1:return ('COMPLETE',None,hits[0],'Completion with matching title')
     if hits or obj in ('it','that','task','that one'):return ('COMPLETE',None,None,'Which task was completed?')
 
-def replay(model,chat,method='State',normalize=True,decisions=None,ranker=True,phrases=True,typos=True,follow=True):
+def replay(model,chat,method='State',normalize=True,decisions=None,ranker=True,phrases=True,typos=True,follow=True,policy=None):
     start=time.perf_counter()
     base,linker=model;roster=list(chat['speakers'].values())
     board={};events=[];history=[];pending=None
@@ -152,6 +152,16 @@ def replay(model,chat,method='State',normalize=True,decisions=None,ranker=True,p
         done=done09(text,active) if phrases and not response else None
         if done:explicit=done
         fast=phrase09(original,roster,speaker,typos) if phrases and not explicit and not response else None
+        recovered=override=None
+        if policy and method=='State' and not (response or explicit):
+            if phrases:
+                recovered=policy.assignment(original,roster,speaker,typos)
+                fast=recovered or fast
+            if not fast:
+                extra=policy.directive(original,active,roster,speaker)
+                if extra:
+                    explicit=extra[:4]
+                    if len(extra)>4:override=extra[4]
         msg=norm(original)
         if phrases and not explicit and not fast and not response and not re.search(r'[?;]|\.\s+\w',original):
             if hit(msg,('not','never','nahi','mat','cannot')) and hit(msg,('submit','send','prepare','share','complete','finish','done','upload')) and not hit(msg,('but','instead','magar','rather','lekin','actually')):
@@ -208,9 +218,10 @@ def replay(model,chat,method='State',normalize=True,decisions=None,ranker=True,p
             extra_read=None
             if response:
                 carry=pending;op=carry['op'];rule=True;forced=response;reason='Explicit reply'
-            elif fast and (op!='CREATE' or not title or not day or fast[2] in ('TOMORROW','TODAY') or fast[3]!=norm(original)):
+            elif fast and (recovered or op!='CREATE' or not title or not day or fast[2] in ('TOMORROW','TODAY') or fast[3]!=norm(original)):
                 title,owner,day,extra_read=fast;names=[owner];op='CREATE';reason='Named assignment and stated deadline'
             elif explicit and explicit[0]=='SET_DEADLINE' and not day:day=REL.get(msg.split()[-1])
+            if override:day=override
             ref={'turn_id':turn['turn_id'],'span':[offset[a],offset[b]]}
             literal=original[offset[a]:offset[b]]
             ev=dict(**ref,raw=literal,op=op,classifier=pred,score=round(values[pred],5),reason=reason,
@@ -230,6 +241,28 @@ def replay(model,chat,method='State',normalize=True,decisions=None,ranker=True,p
                 identifier=f'T{len(board)+1:02}'
                 person=names[-1] if names else speaker if hit(s,SELF) else owner
                 val=dict(title=title,owner=person,deadline=day)
+                duplicate=policy.repeat(live,title,person,day) if policy else None
+                if duplicate:
+                    kind,existing=duplicate
+                    ev.update(value=val,related=existing,flag=kind)
+                    if kind=='repeat':
+                        ev.update(reason='Repeated assignment · task already on the board')
+                        continue
+                    picked=decisions.get(eventid)
+                    if picked not in ('keep','replace','separate'):
+                        ev.update(resolution='UNRESOLVED',reason='Same title with a different owner or deadline')
+                        continue
+                    ev.update(human=True)
+                    if picked=='keep':
+                        ev.update(reason='Original assignment kept')
+                        continue
+                    if picked=='replace':
+                        ev.update(resolution='RESOLVED',target_task_id=existing,op='REVISE',reason='Revised by reviewer',previous={existing:{f:live[existing][f] for f in val}})
+                        for field,v in val.items():
+                            if v is not None:
+                                board[existing][field]=v
+                                board[existing]['evidence'][field]=ref
+                        continue
                 board[identifier]=dict(task_id=identifier,**val,status='ACTIVE',creation=literal,creator=speaker,
                       evidence={k:ref for k,v in {**val,'status':'ACTIVE'}.items() if v is not None})
                 ev.update(value=val,target_task_id=identifier,resolution='RESOLVED')
