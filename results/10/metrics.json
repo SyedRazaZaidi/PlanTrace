@@ -1,0 +1,187 @@
+{
+  "Development": {
+    "total": 360,
+    "prior": 335,
+    "current": 360,
+    "post": 360,
+    "groups": {
+      "Spelling": {
+        "total": 144,
+        "prior": 120,
+        "current": 144,
+        "post": 144
+      },
+      "What-if": {
+        "total": 72,
+        "prior": 71,
+        "current": 72,
+        "post": 72
+      },
+      "Dialogue": {
+        "total": 144,
+        "prior": 144,
+        "current": 144,
+        "post": 144
+      }
+    }
+  },
+  "Transfer": {
+    "total": 32,
+    "prior": 20,
+    "current": 29,
+    "post": 32,
+    "groups": {
+      "English": {
+        "total": 16,
+        "prior": 9,
+        "current": 15,
+        "post": 16
+      },
+      "Roman Urdu": {
+        "total": 16,
+        "prior": 11,
+        "current": 14,
+        "post": 16
+      }
+    }
+  },
+  "Challenge": {
+    "total": 48,
+    "prior": 48,
+    "current": 48,
+    "post": 48,
+    "groups": {
+      "English": {
+        "total": 24,
+        "prior": 24,
+        "current": 24,
+        "post": 24
+      },
+      "Roman Urdu": {
+        "total": 24,
+        "prior": 24,
+        "current": 24,
+        "post": 24
+      }
+    }
+  },
+  "Legacy": {
+    "total": 888,
+    "prior": 888,
+    "current": 888,
+    "post": 888,
+    "groups": {
+      "varied": {
+        "total": 48,
+        "prior": 48,
+        "current": 48,
+        "post": 48
+      },
+      "spelling": {
+        "total": 288,
+        "prior": 288,
+        "current": 288,
+        "post": 288
+      },
+      "fresh": {
+        "total": 96,
+        "prior": 96,
+        "current": 96,
+        "post": 96
+      },
+      "stress": {
+        "total": 36,
+        "prior": 36,
+        "current": 36,
+        "post": 36
+      },
+      "check": {
+        "total": 84,
+        "prior": 84,
+        "current": 84,
+        "post": 84
+      },
+      "en": {
+        "total": 144,
+        "prior": 144,
+        "current": 144,
+        "post": 144
+      },
+      "roman_urdu": {
+        "total": 144,
+        "prior": 144,
+        "current": 144,
+        "post": 144
+      },
+      "followup": {
+        "total": 48,
+        "prior": 48,
+        "current": 48,
+        "post": 48
+      }
+    }
+  },
+  "comparison": {
+    "Recency": {
+      "pairs": 6,
+      "valid": 84,
+      "boards": 47,
+      "asked": 0,
+      "edits": 18
+    },
+    "Text": {
+      "pairs": 8,
+      "valid": 84,
+      "boards": 55,
+      "asked": 14,
+      "edits": 4
+    },
+    "Qwen": {
+      "pairs": 0,
+      "valid": 15,
+      "boards": 0,
+      "asked": 1,
+      "edits": 1
+    },
+    "PlanTrace": {
+      "pairs": 18,
+      "valid": 84,
+      "boards": 84,
+      "asked": 18,
+      "edits": 0
+    }
+  },
+  "pilot": {
+    "exact": {
+      "n": 12,
+      "agree": 8,
+      "rate": 0.6666666666666666,
+      "kappa": 0.616
+    },
+    "action": {
+      "n": 12,
+      "agree": 8,
+      "rate": 0.6666666666666666,
+      "kappa": 0.5714285714285714
+    },
+    "agreed": 8,
+    "disagreements": [
+      "a75932e45",
+      "2f45fb667",
+      "5706fe494",
+      "cee481399"
+    ],
+    "low_confidence": 4,
+    "matches": {
+      "old": 7,
+      "new": 7
+    }
+  },
+  "paired": {
+    "both": 14,
+    "n": 16,
+    "delta": 28.125,
+    "lower": 9.375,
+    "upper": 50
+  }
+}
