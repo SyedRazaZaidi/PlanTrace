@@ -1,33 +1,40 @@
-# PlanTrace 07+  ·  Classroom walkthrough
+# PlanTrace 08 · Validation studio
 
-Use Python 3.10 or newer. Extract the whole ZIP to one folder. On Windows double-click **Start PlanTrace 07.bat**. On macOS or Linux open a terminal in this folder, run `python3 serve.py` and open http://127.0.0.1:8014/. Keep that terminal open during the demo. No network connection or extra packages are needed to run the local app.
+## Run the app
 
-If Python is unavailable, open **PlanTrace-07-Reader.html** to show the executed study, or **PlanTrace-Replay.html** to present the earlier version 05 walkthrough. The two files work offline. A live 07+ prediction needs the Python server.
+Extract the ZIP completely. Use Python 3.10 or newer. On Windows double-click **Start PlanTrace 08.bat**. On macOS or Linux open a terminal in this folder and run `python3 serve.py`. Visit http://127.0.0.1:8014/ and keep the terminal open. The app uses the standard library and runs offline.
 
-## A two-minute presentation
+For a presentation without Python, open **PlanTrace-08-Reader.html**. It includes the saved results and charts. The original **PlanTrace-Replay.html** shows the earlier stage 05 examples.
 
-1. **Model lab** · “PlanTrace turns a group chat into a task list. It tracks the task, the owner and the deadline, even when the conversation changes languages.”
-2. **Try a live chat** · Point out the two task names, survey and budget. Show that Fri and Mon have been expanded without changing the original evidence. Read “Woh wala kaam hata do” aloud. It means “Remove that task.” Two tasks fit, so the tracker asks. Select Budget, then Undo all choices.
-3. **Compare** · The left side shows 07+. Compare with 05 using the same messages. Explain how a classifier learned which words name the deliverable. Open Details to see the supporting phrase. A model score is a ranking signal, not a calibrated probability of correctness.
-4. **Model lab → Follow-up** · “We compared the two versions on the same 48 scripted conversations. Version 07 passed 32 and 07+ passed 47. We checked both the final board and whether it should have asked for help.”
-5. **Case explorer → 07+ errors** · Replay “Sunday concert cancelled.” The tracker cancels the wrong item because it shares the date. Reject this edit and show both tasks active. “My correction fixes the example in this session. Our reported score still counts the error.”
-6. **Notebook 07** · Show the title F1 heatmap, paired comparison and error analysis. Explain that the new chats cover only 12 starting boards. Independent evaluation on consented real chats is still pending.
+## Collect genuine human judgments first
 
-## Questions to prepare for
+1. Recruit two independent volunteers who read English and Roman Urdu. Give them **only Review-08.html**, unopened as a file attachment. Do this before showing the app, answer key, notebook or the classroom challenge.
+2. Each reviewer opens the HTML file in a browser, chooses an anonymous alias and works independently through 48 short fictional chats. The order depends on the alias. Save draft and Resume draft work locally. Reviewers can stop at any time.
+3. Each reviewer privately returns a completed JSON export. Keep names, private chats, individual files and any identifying information out of shared materials. A different alias is a basic file check. It cannot prove the reviews are independent.
+4. Select **Studio 08 → Human review**. Select both files together. The browser calculates agreement on the action and target, action alone, Cohen’s kappa and the count of uncertain items. Click Export summary. No upload to a third-party service is required.
+5. Record these statistics before discussing disagreements. Compare each model with the labels on which both readers agreed. Report that denominator. Ask a third reader to settle unresolved items independently if a final key is required. The model never supplies the deciding vote.
+6. To compute the same measures in Notebook 08, enable **use_review_files** in Section 06 and run that cell with the two completed exports, then export the new run. Sending private answers to Colab requires reviewer permission. For local analysis, put copies named review_A.json and review_B.json beside the notebook, run locally, then keep those files outside the submission.
 
-**Is it machine learning?** Yes. The pipeline uses the earlier operation classifier and task linker, then a new logistic model for title candidates. Normalization, negation and reference rules support the learned models. Report the parts separately.
+The distributed notebook reports **pending**. The scripted key is a teaching reference. No reviewer results have been fabricated.
 
-**What prevents leakage?** Training and development chats have disjoint family IDs. The fit checks overlapping positive training and development examples. We froze 07 before the varied tests, then used the errors to develop 07+. The last 48 chats came after 07+ was frozen. They use similar templates and the same authorship process, which limits generalization.
+## Two-minute demo
 
-**Why does 05 score zero on the follow-up?** This test begins with unfamiliar lowercase titles. Missing an initial task makes the whole board fail, even when a later decision is correct. Show Varied chats to give context.
+- **0–25 seconds** · “A concert and a task share Sunday. A date match should not be enough to cancel a task.” Switch between News, Instruction and Ambiguous. Use Open live replay for the actual tracker.
+- **25–45 seconds** · Open Chat lab. Demonstrate the ambiguous cancellation. Pick a task, then undo the choice. Use Compare to see the same conversation in 07+.
+- **45–75 seconds** · Open Evidence and choose Roman Urdu event detection, then English action type. Pick one off-diagonal cell and explain the error. The classifiers answer different questions from the full tracker.
+- **75–100 seconds** · Show the context comparison. “Both versions made nine edits on the 1,419 proxy checks. Review requests fell from 91 to 81.” Use Try preview mode and submit the prefilled draft. Show how a person can reject it before it changes the board.
+- **100–120 seconds** · Play a Challenge round with the class. Show the human study result only after real responses arrive. Challenge scores are for practice only.
 
-**What should happen next?** Evaluate the frozen tracker with two independent reviewers on new, consented and anonymized chats. Include paraphrases, time expressions and unrelated cancellations. Measure agreement before resolving disagreements.
+## Defend the experiment
 
-## Reproduce the results
+**Which parts were trained?** Version 08 adds a context check to 07+ while preserving its weights. Section 03 evaluates the existing event classifier and trains a separate three-class action probe. That probe never controls the live task board.
 
-- Open **notebooks/07_PlanTrace.ipynb** in a fresh Colab CPU runtime. Choose Run all and upload **notebooks/PlanTrace-07-Data.zip** unchanged at the first prompt. The notebook scores the frozen release after checking a new fit. Its contents can be inspected by extracting the data archive separately.
-- The release was tested with Python 3.12, scikit-learn 1.8.0, NumPy 2.3.5 and Matplotlib 3.10.8. Colab package versions may differ. The initial cell verifies the input ZIP before loading code.
-- **notebooks/PlanTrace-07-Run.zip** contains saved figures, predictions and the run record. **results/final07/** contains the web comparison. Timing varies across runs.
-- To re-score locally with Python only, run `python final07.py`. This refreshes **results/final07/**. To validate the app, run `python -m unittest discover -s tests -v`.
-- **Guided demo**, the quiz and **Earlier results** preserve the earlier teaching material. **Model lab** and the default **Chat lab** use 07+. The historical stage 06 demo remains available under **Project files**.
-- Source data, labels and controlled benchmark chats were packaged for academic use. See **docs/DATA_SOURCES.md**. Never share private chats or reviewer answers.
+**Why are the external results separate?** LORU-ED labels events. MASSIVE labels assistant intents. CLINC150 provides information requests. None of these collections records the expected state of a PlanTrace task board.
+
+**What remains difficult?** The context check still lets some unrelated messages through. Earlier examples and the new bilingual deck are scripted. Real-world end-to-end assessment needs consented, de-identified chats from unseen groups with independently verified labels.
+
+## Reproduce the work
+
+Open **notebooks/08_PlanTrace.ipynb** in a fresh Colab CPU runtime. Run all and supply **notebooks/PlanTrace-08-Data.zip** at the first prompt. Do not extract or rename that archive for Colab. The saved experiment used Python 3.12, scikit-learn 1.8, Matplotlib 3.10 and NumPy 2.3.5. The live app is independent of those training packages.
+
+The archive **notebooks/PlanTrace-08-Run.zip** contains the result tables, predictions, environment and charts. **docs/08/SOURCES.md** records the data licenses, source details and exclusions. The earlier slides and notes in **Presentation/** are historical material. The current evidence is in Studio 08 and Notebook 08.

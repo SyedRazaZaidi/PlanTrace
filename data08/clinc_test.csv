@@ -1,0 +1,271 @@
+id,text,intent
+0,how would you say fly in italian,translate
+1,what's the spanish word for pasta,translate
+2,how would they say butter in zambia,translate
+3,how do you say fast in spanish,translate
+4,what's the word for trees in norway,translate
+5,how does one say wonderful in german,translate
+6,how do they say tacos in mexico,translate
+7,how would one say cruiser in china,translate
+8,what's the french word you use for potato,translate
+9,what would the word for grass be in finland,translate
+10,how do you say please in french,translate
+11,how would i say nice to meet you if i were russian,translate
+12,what is the right way to say excuse me in spanish,translate
+13,how do i say i'm sorry in chinese,translate
+14,how would i say thank you if i were mexican,translate
+15,how would i say what is your name if i were french,translate
+16,how would i say i must be going now if i were german,translate
+17,how do i say bathroom in italian,translate
+18,how might i say hello if i were scottish,translate
+19,i must know how to say thank you in german,translate
+20,how would i say i love you if i were german,translate
+21,how would i say how are you today if i were mexican,translate
+22,how would i say where is the bathroom if i were korean,translate
+23,how would i say i need directions if i were french,translate
+24,how would i say i am lost if i were japanese,translate
+25,english to spanish for dog,translate
+26,what is dog in spanish,translate
+27,how do you say dog in spanish,translate
+28,dog in spanish,translate
+29,what's the spanish word for dog,translate
+90,define antebellum,definition
+91,define discontent,definition
+92,what is the meaning of incandescent,definition
+93,what does confrontation mean,definition
+94,what does serendipity mean,definition
+95,what's the definition of luminescent,definition
+96,what is the definiton of auspicious,definition
+97,what does circuitous mean,definition
+98,what's the definition of unencumbered,definition
+99,what does adulation mean,definition
+100,what does assiduous mean,definition
+101,what does amicable mean,definition
+102,what's the definition of remunerative,definition
+103,what does anachronistic mean,definition
+104,what's the definition of idiosyncratic,definition
+105,what does yolo mean,definition
+106,can you tell me the meaning of fluctuate,definition
+107,what does the word polynomial mean,definition
+108,what does ferrari mean,definition
+109,what is the meaning of the word girn,definition
+110,what does mature mean,definition
+111,i'd like to know what bitcoin means,definition
+112,"i heard some woman say she was going to yerd me, what's that mean",definition
+113,can you tell me what obsolescence means,definition
+114,please explain the word catastrophic to me,definition
+115,what's the meaning of naff,definition
+116,can you tell me what dendrofilous means,definition
+117,what does peer-to-peer actually mean,definition
+118,define epicurean,definition
+119,what does epicurean mean,definition
+420,i need you to tell me what time it is in new york now,time
+421,"what time is it in adelaide, australia right now",time
+422,is it after noon,time
+423,is it six o clock yet,time
+424,please give me the time in tanzania at this moment,time
+425,can you tell me the current time in jamaica,time
+426,"tell me the time in san francisco, please",time
+427,"what time is it right now in adelaide, australia",time
+428,what time is it in the eastern timezone,time
+429,what time is it in the mountain timezone,time
+430,what time is it in the greenwich timezone,time
+431,what time is it in the central timezone,time
+432,tell me what the time is in dallas,time
+433,what is the current time in dallas,time
+434,can you tell me what time it is in dallas,time
+435,what time is it in dallas,time
+436,tell time for another city: dallas,time
+437,what time is it right now at home,time
+438,what’s the time in new york,time
+439,tell me the time in california,time
+440,tell me the time in las vegas,time
+441,what is the time is central time zone,time
+442,what is the time in the usa,time
+443,what is the time in est,time
+444,whats the exact time,time
+445,what is the current time,time
+446,what's the current time,time
+447,what time is it in california,time
+448,please give me the time,time
+449,the time is what,time
+480,what's the status of by delta flight,flight_status
+481,what's the status of my virgin airlines flight,flight_status
+482,what's the status of my jetblue flight,flight_status
+483,what's the status of my southwest flight,flight_status
+484,what's the status of my american airlines flight,flight_status
+485,what's the news with my delta flight,flight_status
+486,where is my delta flight,flight_status
+487,what can you tell me about flight dl123,flight_status
+488,where is flight dl123,flight_status
+489,has flight dl123 left,flight_status
+490,is flight dl123 going to arrive on time,flight_status
+491,is my spirit flight running on time,flight_status
+492,what's the status for my delta flight this afternoon,flight_status
+493,give me the status on my united airlines flight,flight_status
+494,what's up with my american airline flight will it be on time,flight_status
+495,tell me what the status is for my aa flight,flight_status
+496,i need for you to get me the status of my american airlines flight,flight_status
+497,tell me the status of my american airlines flight,flight_status
+498,i need to know the status of my american airlines flight,flight_status
+499,would you let me know the status of my american airlines flight,flight_status
+500,let me know the status of my american airlines flight,flight_status
+501,has flight dl123 landed,flight_status
+502,"is my flight, dl123 on time",flight_status
+503,how far out is flight dl123,flight_status
+504,is flight dl123 delayed,flight_status
+505,what time is boarding scheduled,flight_status
+506,when is boarding scheduled,flight_status
+507,what time is boarding for my flight,flight_status
+508,when is boarding scheduled for my flight,flight_status
+509,when is my flight scheduled to board,flight_status
+900,which way do we go and how long will it take to get to the sears tower in chicago,distance
+901,"so, does it take long to get to dodger stadium in anaheim",distance
+902,how many minutes will it take to get to the empire state building in manhattan,distance
+903,what's the mileage to get the the taj mahal in atlantic city,distance
+904,does it take long to get to yankee stadium in the bronx,distance
+905,how much time is left until we get there,distance
+906,what's the time to destination going via bus to omaha,distance
+907,how far from our destination are we,distance
+908,how many minutes am i from texaco,distance
+909,how long will i be on the bus if i rid it to seattle,distance
+910,is it going to be much longer until i reach the bank,distance
+911,am i close to arriving at the post office,distance
+912,what's the estimated travel time to get to dc via bus,distance
+913,when will i arrive at hy-vee,distance
+914,how long does it take to get to el paso on a bus,distance
+915,how long will it take me to get to walmart,distance
+916,what's the average time to boston when riding a bus,distance
+917,when will the bus get me to vermont,distance
+918,how long will i be on the bus to new orleans,distance
+919,how long is a bus ride to staples,distance
+920,how long does it take to get downtown by bus,distance
+921,what time will i get to the beach taking the bus,distance
+922,how far am i from orlando,distance
+923,give me an eta on when i will arrive at my destination,distance
+924,tell me how much longer i will have to drive to reach the destination,distance
+925,when will i get to orlando,distance
+926,how much farther is orlando from my location,distance
+927,do i have a ways to go or am i close to getting to penn station,distance
+928,please give me the approximate amount of time i will need to go from jfk international airport to penn station,distance
+929,can you tell me about what time i should be arriving at the airport,distance
+960,what's the timezone for britain,timezone
+961,i need the time zone for la,timezone
+962,i would like to know the timezone for britain,timezone
+963,i need la's time zone,timezone
+964,i need to know britain's timezone,timezone
+965,what timezone is britain in,timezone
+966,can you tell me britain's timezone,timezone
+967,what is the la's time zone,timezone
+968,can you tell me the time zone for la,timezone
+969,what is texas's timezone,timezone
+970,tell me the timezone for california,timezone
+971,what timezone would missouri be in,timezone
+972,what timezone do they use in arizona,timezone
+973,is new york in mountain timezone,timezone
+974,what is the timezone for la,timezone
+975,what is the timezone for new york,timezone
+976,what is the timezone for san francisco,timezone
+977,what is the timezone for paris,timezone
+978,what is the timezone for houston,timezone
+979,denver's timezone is what,timezone
+980,does denver reside in the eastern timezones,timezone
+981,which timezone is denver located,timezone
+982,"denver's timezone is a mystery, i wonder where its located",timezone
+983,in which time zone does denver reside,timezone
+984,what's the timezone in valencia,timezone
+985,what's the timezone now in hiram,timezone
+986,timezone in salt lake city,timezone
+987,timezone currently in mobile,timezone
+988,what time is it in phoenix,timezone
+989,can you give me the timezone for the country,timezone
+1770,date please,date
+1771,what is the current day,date
+1772,which day is it now,date
+1773,what's the name of the day today,date
+1774,what is the day now,date
+1775,what day are we in,date
+1776,tell me what tomorrow's date is,date
+1777,please tell me what the date is tomorrow,date
+1778,let me know what tomorrow's date is,date
+1779,let me know the date tomorrow,date
+1780,i need to know tomorrow's date,date
+1781,please tell me what today is,date
+1782,"tell me the date, please",date
+1783,tell me the date 5 days from now,date
+1784,tell me what the date will be in 5 days,date
+1785,what is the date in 5 days,date
+1786,"in 5 days from today, what will the date be",date
+1787,what would the date be 5 days from today,date
+1788,what day it today,date
+1789,what will tomorrow be on the calendar,date
+1790,what date will it be tomorrow,date
+1791,what date is it tomorrow,date
+1792,what is the date of tomorrow,date
+1793,what's tomorrow's date,date
+1794,what's the date today,date
+1795,give me today's date,date
+1796,tell me today's date,date
+1797,what's the date,date
+1798,today is which day of the week,date
+1799,today is what day of the week,date
+3240,what is the weather,weather
+3241,current weather,weather
+3242,tell me the weather,weather
+3243,what's the weather like today,weather
+3244,what is the weather like,weather
+3245,show me what the weather is like,weather
+3246,let's take a look at the weather,weather
+3247,how is the weather looking in seattle,weather
+3248,how's the weather in seattle,weather
+3249,what is the state of the weather in seattle,weather
+3250,what is the weather forecast looking like for seattle,weather
+3251,what are the weather conditions like in seattle,weather
+3252,what is the weather doing now,weather
+3253,what kind of weather can i expect now,weather
+3254,tell me what the weather is looking like,weather
+3255,how is the weather,weather
+3256,can you tell me the weather forecast,weather
+3257,could you tell me what the weather is in austin,weather
+3258,what is the weather doing in austin,weather
+3259,what about the weather in austin,weather
+3260,how is the weather in austin,weather
+3261,what is happening with the weather in austin,weather
+3262,how is that weather,weather
+3263,how does the weather feel,weather
+3264,need to know the weather now,weather
+3265,give weather update now,weather
+3266,want to know the weather,weather
+3267,tell me the weather for today,weather
+3268,what is the current weather like,weather
+3269,las vegas weather today,weather
+4410,i need to know traffic patterns heading to the george washington bridge from manhattan,traffic
+4411,"can you give me a traffic update for driving routes nearest ocean city, new jersey from philadelphia",traffic
+4412,"what will traffic be like nearest the george washington bridge, new york",traffic
+4413,"what traffic can i expect on the way to the newark, new jersey from philadelphia",traffic
+4414,can you tell me the traffic situation from philadelphia to the new jersey turnpike,traffic
+4415,"how is the traffic normally driving into downtown washington, dc, from baltimore at 4:00 pm",traffic
+4416,how is traffic nearest the ben franklin bridge philadelphia heading to the new jersey turnpike,traffic
+4417,i need to know what traffic is going to be like at 3:00 pm on the new jersey turnpike heading into camden from north jersey,traffic
+4418,"what kind of traffic can i expect driving to newark, new jersey on i-95 from philadelphia at noon",traffic
+4419,"i need to know what traffic looks like nearest the smithsonian institute in washington, dc for the next hour",traffic
+4420,please tell me how traffic from the new jersey turnpike into the lincoln tunnel looks currently,traffic
+4421,is there traffic on i-95 north to new york from philadelphia,traffic
+4422,"can you tell me what the traffic is usually like at 7:00 pm from philadelphia to ocean city, new jersey",traffic
+4423,will there be heavy traffic near downtown philadelphia from lincoln drive in the next two hours,traffic
+4424,what does post rush hour traffic generally look like heading into the lincoln tunnel in manhattan from new jersey,traffic
+4425,is traffic good or bad at 9:00 on the way to detroit,traffic
+4426,what kind of traffic is there at 9:00 on the route to detroit,traffic
+4427,how is the traffic at 9:00 on the way to detroit,traffic
+4428,what kind of traffic can i expect at 9:00 on the route to detroit,traffic
+4429,how bad is traffic at 9:00 going to detroit,traffic
+4430,is there traffic right now on my route to work,traffic
+4431,"going to work, will there be traffic",traffic
+4432,is there traffic on my work route,traffic
+4433,is there traffic expected,traffic
+4434,"on my way to work, is there traffic",traffic
+4435,on the way to work is there traffic,traffic
+4436,is there traffic on the way to work,traffic
+4437,will i encounter traffic,traffic
+4438,is there traffic on the way,traffic
+4439,whats the traffic for the drive to the nearest restaurant,traffic

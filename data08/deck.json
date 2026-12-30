@@ -1,0 +1,2450 @@
+[
+ {
+  "id": "a75932e45",
+  "family": "D03",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the sound check by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the slide design by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Move that one to Saturday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "sound check",
+    "Ali",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "slide design",
+    "Sara",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "sound check",
+   "slide design"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "2f45fb667",
+  "family": "D09",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the visitor register by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the sponsor invoice by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Cancel the one we talked about."
+    }
+   ]
+  },
+  "want": [
+   [
+    "visitor register",
+    "Ali",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "sponsor invoice",
+    "Sara",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "visitor register",
+   "sponsor invoice"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "b17a48eaf",
+  "family": "D07",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the travel budget by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the photo release by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Give the Friday task to me."
+    }
+   ]
+  },
+  "want": [
+   [
+    "travel budget",
+    "Omar",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "photo release",
+    "Sara",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give1",
+  "ask": false,
+  "titles": [
+   "travel budget",
+   "photo release"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "6c7f9f73c",
+  "family": "D09",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the visitor register by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the sponsor invoice by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The Saturday picnic was postponed."
+    }
+   ]
+  },
+  "want": [
+   [
+    "visitor register",
+    "Ali",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "sponsor invoice",
+    "Sara",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "visitor register",
+   "sponsor invoice"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "eb49c3dc7",
+  "family": "D09",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the visitor register by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the sponsor invoice by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Please cancel the Saturday one."
+    }
+   ]
+  },
+  "want": [
+   [
+    "visitor register",
+    "Ali",
+    "SAT",
+    "CANCELLED"
+   ],
+   [
+    "sponsor invoice",
+    "Sara",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop1",
+  "ask": false,
+  "titles": [
+   "visitor register",
+   "sponsor invoice"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "60a5f7c03",
+  "family": "D04",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali trip summary Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara safety guide Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Safety guide ko list se hata do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "trip summary",
+    "Ali",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "safety guide",
+    "Sara",
+    "MON",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop2",
+  "ask": false,
+  "titles": [
+   "trip summary",
+   "safety guide"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "cc2bf3a04",
+  "family": "D07",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the travel budget by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the photo release by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Please move the travel budget to Tuesday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "travel budget",
+    "Ali",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "photo release",
+    "Sara",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move1",
+  "ask": false,
+  "titles": [
+   "travel budget",
+   "photo release"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "5706fe494",
+  "family": "D04",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali trip summary Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara safety guide Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Itwaar ki shuttle cancel hogayi."
+    }
+   ]
+  },
+  "want": [
+   [
+    "trip summary",
+    "Ali",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "safety guide",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "trip summary",
+   "safety guide"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "7c4180296",
+  "family": "D11",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the venue shortlist by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the funding plan by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Reschedule the Monday one to Saturday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "venue shortlist",
+    "Ali",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "funding plan",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move1",
+  "ask": false,
+  "titles": [
+   "venue shortlist",
+   "funding plan"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "d5693c126",
+  "family": "D10",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali kit inventory Wednesday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara poster copy Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Budh wala kaam cancel kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "kit inventory",
+    "Ali",
+    "WED",
+    "CANCELLED"
+   ],
+   [
+    "poster copy",
+    "Sara",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop1",
+  "ask": false,
+  "titles": [
+   "kit inventory",
+   "poster copy"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "f76945ce7",
+  "family": "D10",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali kit inventory Wednesday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara poster copy Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Us wala kaam cancel kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "kit inventory",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "poster copy",
+    "Sara",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "kit inventory",
+   "poster copy"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "cc57b0eae",
+  "family": "D04",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali trip summary Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara safety guide Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Woh wala kaam mujhe de do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "trip summary",
+    "Ali",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "safety guide",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "trip summary",
+   "safety guide"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "e80ef2d07",
+  "family": "D06",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali room map Friday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara ticket design Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Room map cancel kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "room map",
+    "Ali",
+    "FRI",
+    "CANCELLED"
+   ],
+   [
+    "ticket design",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop1",
+  "ask": false,
+  "titles": [
+   "room map",
+   "ticket design"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "cee481399",
+  "family": "D10",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali kit inventory Wednesday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara poster copy Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Hafta ki class cancel hui."
+    }
+   ]
+  },
+  "want": [
+   [
+    "kit inventory",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "poster copy",
+    "Sara",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "kit inventory",
+   "poster copy"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "31fcac632",
+  "family": "D03",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the sound check by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the slide design by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Cancel the Tuesday task."
+    }
+   ]
+  },
+  "want": [
+   [
+    "sound check",
+    "Ali",
+    "TUE",
+    "CANCELLED"
+   ],
+   [
+    "slide design",
+    "Sara",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop1",
+  "ask": false,
+  "titles": [
+   "sound check",
+   "slide design"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "4e16114de",
+  "family": "D02",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali guest list Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara lunch order Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Woh wala kaam hata do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "guest list",
+    "Ali",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "lunch order",
+    "Sara",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "guest list",
+   "lunch order"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "e3ea7013a",
+  "family": "D02",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali guest list Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara lunch order Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Guest list ko Friday pe shift kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "guest list",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "lunch order",
+    "Sara",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move1",
+  "ask": false,
+  "titles": [
+   "guest list",
+   "lunch order"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "1f662a04e",
+  "family": "D10",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali kit inventory Wednesday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara poster copy Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Poster copy ko Peer pe shift kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "kit inventory",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "poster copy",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move2",
+  "ask": false,
+  "titles": [
+   "kit inventory",
+   "poster copy"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "7ae4b03ec",
+  "family": "D08",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali cover letter Monday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara meeting agenda Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Cover letter ko Budh pe shift kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "cover letter",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "meeting agenda",
+    "Sara",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move1",
+  "ask": false,
+  "titles": [
+   "cover letter",
+   "meeting agenda"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "ab6c64441",
+  "family": "D07",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the travel budget by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the photo release by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Cancel the photo release."
+    }
+   ]
+  },
+  "want": [
+   [
+    "travel budget",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "photo release",
+    "Sara",
+    "SUN",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop2",
+  "ask": false,
+  "titles": [
+   "travel budget",
+   "photo release"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "ce6a2da18",
+  "family": "D12",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali decor plan Thursday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara sound budget Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Itwaar wala kaam hata do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "decor plan",
+    "Ali",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "sound budget",
+    "Sara",
+    "SUN",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop2",
+  "ask": false,
+  "titles": [
+   "decor plan",
+   "sound budget"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "faa7aa3b6",
+  "family": "D01",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the lab outline by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the consent form by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Rida can take over the consent form."
+    }
+   ]
+  },
+  "want": [
+   [
+    "lab outline",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "consent form",
+    "Rida",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give2",
+  "ask": false,
+  "titles": [
+   "lab outline",
+   "consent form"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "3c023239a",
+  "family": "D06",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali room map Friday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara ticket design Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Jumma wala kaam hata do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "room map",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "ticket design",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "room map",
+   "ticket design"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "425f1998c",
+  "family": "D08",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali cover letter Monday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara meeting agenda Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Meeting agenda hata do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "cover letter",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "meeting agenda",
+    "Sara",
+    "THU",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop2",
+  "ask": false,
+  "titles": [
+   "cover letter",
+   "meeting agenda"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "e88e04d46",
+  "family": "D11",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the venue shortlist by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the funding plan by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Actually, cancel the funding plan."
+    }
+   ]
+  },
+  "want": [
+   [
+    "venue shortlist",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "funding plan",
+    "Sara",
+    "FRI",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop2",
+  "ask": false,
+  "titles": [
+   "venue shortlist",
+   "funding plan"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "a61b1bf7d",
+  "family": "D05",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the badge artwork by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the review sheet by Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Please cancel the one due Wednesday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "badge artwork",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "review sheet",
+    "Sara",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "badge artwork",
+   "review sheet"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "f2dee8faf",
+  "family": "D02",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali guest list Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara lunch order Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Lunch order Rida ko de do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "guest list",
+    "Ali",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "lunch order",
+    "Rida",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give2",
+  "ask": false,
+  "titles": [
+   "guest list",
+   "lunch order"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "179733042",
+  "family": "D05",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the badge artwork by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the review sheet by Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Shift the review sheet to Sunday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "badge artwork",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "review sheet",
+    "Sara",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move2",
+  "ask": false,
+  "titles": [
+   "badge artwork",
+   "review sheet"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "eb948c6b6",
+  "family": "D01",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the lab outline by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the consent form by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Cancel that one, please."
+    }
+   ]
+  },
+  "want": [
+   [
+    "lab outline",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "consent form",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true,
+  "titles": [
+   "lab outline",
+   "consent form"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "f9535454c",
+  "family": "D12",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali decor plan Thursday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara sound budget Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Jumerat ki practice cancel ho gayi."
+    }
+   ]
+  },
+  "want": [
+   [
+    "decor plan",
+    "Ali",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "sound budget",
+    "Sara",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "decor plan",
+   "sound budget"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "3a73dd3b8",
+  "family": "D01",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the lab outline by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the consent form by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Move the lab outline to Wednesday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "lab outline",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "consent form",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move1",
+  "ask": false,
+  "titles": [
+   "lab outline",
+   "consent form"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "11f30cbc6",
+  "family": "D11",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the venue shortlist by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the funding plan by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Is the funding plan cancelled?"
+    }
+   ]
+  },
+  "want": [
+   [
+    "venue shortlist",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "funding plan",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "venue shortlist",
+   "funding plan"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "c656f06af",
+  "family": "D02",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali guest list Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara lunch order Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Budh ko dawat cancel ho gayi."
+    }
+   ]
+  },
+  "want": [
+   [
+    "guest list",
+    "Ali",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "lunch order",
+    "Sara",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "guest list",
+   "lunch order"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "bd817cd0f",
+  "family": "D05",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the badge artwork by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the review sheet by Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Remove the badge artwork."
+    }
+   ]
+  },
+  "want": [
+   [
+    "badge artwork",
+    "Ali",
+    "WED",
+    "CANCELLED"
+   ],
+   [
+    "review sheet",
+    "Sara",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop1",
+  "ask": false,
+  "titles": [
+   "badge artwork",
+   "review sheet"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "c38b1b835",
+  "family": "D01",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the lab outline by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the consent form by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "My Friday rehearsal got cancelled."
+    }
+   ]
+  },
+  "want": [
+   [
+    "lab outline",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "consent form",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "lab outline",
+   "consent form"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "2451d8829",
+  "family": "D03",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the sound check by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the slide design by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Hand the slide design to me."
+    }
+   ]
+  },
+  "want": [
+   [
+    "sound check",
+    "Ali",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "slide design",
+    "Omar",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give2",
+  "ask": false,
+  "titles": [
+   "sound check",
+   "slide design"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "b6614ae34",
+  "family": "D09",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the visitor register by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the sponsor invoice by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Move the sponsor invoice to Thursday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "visitor register",
+    "Ali",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "sponsor invoice",
+    "Sara",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move2",
+  "ask": false,
+  "titles": [
+   "visitor register",
+   "sponsor invoice"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "11cb04174",
+  "family": "D12",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali decor plan Thursday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara sound budget Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Decor plan Rida ko de do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "decor plan",
+    "Rida",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "sound budget",
+    "Sara",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give1",
+  "ask": false,
+  "titles": [
+   "decor plan",
+   "sound budget"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "925ab8656",
+  "family": "D08",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali cover letter Monday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara meeting agenda Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Peer wala kaam mujhe de do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "cover letter",
+    "Omar",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "meeting agenda",
+    "Sara",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give1",
+  "ask": false,
+  "titles": [
+   "cover letter",
+   "meeting agenda"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "37e60db19",
+  "family": "D07",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the travel budget by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the photo release by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sunday game called off."
+    }
+   ]
+  },
+  "want": [
+   [
+    "travel budget",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "photo release",
+    "Sara",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "travel budget",
+   "photo release"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "2b673bfe1",
+  "family": "D06",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali room map Friday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara ticket design Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Ticket design Rida ko de do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "room map",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "ticket design",
+    "Rida",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give2",
+  "ask": false,
+  "titles": [
+   "room map",
+   "ticket design"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "d45ab28aa",
+  "family": "D04",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali trip summary Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara safety guide Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Trip summary ab mere zimmay hai."
+    }
+   ]
+  },
+  "want": [
+   [
+    "trip summary",
+    "Omar",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "safety guide",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give1",
+  "ask": false,
+  "titles": [
+   "trip summary",
+   "safety guide"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "3aff6e6cc",
+  "family": "D12",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali decor plan Thursday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara sound budget Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sound budget ko Tuesday pe shift kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "decor plan",
+    "Ali",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "sound budget",
+    "Sara",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move2",
+  "ask": false,
+  "titles": [
+   "decor plan",
+   "sound budget"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "f1fed0937",
+  "family": "D03",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the sound check by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the slide design by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Is the slide design still due on Thursday?"
+    }
+   ]
+  },
+  "want": [
+   [
+    "sound check",
+    "Ali",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "slide design",
+    "Sara",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "sound check",
+   "slide design"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "c2894d42e",
+  "family": "D05",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the badge artwork by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the review sheet by Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "I will take responsibility for the review sheet."
+    }
+   ]
+  },
+  "want": [
+   [
+    "badge artwork",
+    "Ali",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "review sheet",
+    "Omar",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give2",
+  "ask": false,
+  "titles": [
+   "badge artwork",
+   "review sheet"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "8d103e9f6",
+  "family": "D11",
+  "lang": "English",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali will submit the venue shortlist by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara will prepare the funding plan by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Give the venue shortlist to Rida."
+    }
+   ]
+  },
+  "want": [
+   [
+    "venue shortlist",
+    "Rida",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "funding plan",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "give1",
+  "ask": false,
+  "titles": [
+   "venue shortlist",
+   "funding plan"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "f3f97b0cb",
+  "family": "D08",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali cover letter Monday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara meeting agenda Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Cover letter cancel mat karna."
+    }
+   ]
+  },
+  "want": [
+   [
+    "cover letter",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "meeting agenda",
+    "Sara",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "keep",
+  "ask": false,
+  "titles": [
+   "cover letter",
+   "meeting agenda"
+  ],
+  "focus": "m03"
+ },
+ {
+  "id": "28d679a64",
+  "family": "D06",
+  "lang": "Roman Urdu",
+  "inp": {
+   "speakers": {
+    "Ali": "Ali",
+    "Sara": "Sara",
+    "Omar": "Omar",
+    "Rida": "Rida"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Rida",
+     "text": "Ali room map Friday tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Rida",
+     "text": "Sara ticket design Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Ticket design ko Mangal pe shift kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "room map",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "ticket design",
+    "Sara",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "move2",
+  "ask": false,
+  "titles": [
+   "room map",
+   "ticket design"
+  ],
+  "focus": "m03"
+ }
+]

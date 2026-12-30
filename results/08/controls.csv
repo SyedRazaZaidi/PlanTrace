@@ -1,0 +1,1420 @@
+test,id,board,old_edit,old_ask,old_quiet,new_edit,new_ask,new_quiet
+CLINC information,0,0,0,0,1,0,0,1
+CLINC information,1,1,0,0,1,0,0,1
+CLINC information,2,0,0,0,1,0,0,1
+CLINC information,3,1,0,0,1,0,0,1
+CLINC information,4,0,0,0,1,0,0,1
+CLINC information,5,1,0,0,1,0,0,1
+CLINC information,6,0,0,0,1,0,0,1
+CLINC information,7,1,0,0,1,0,0,1
+CLINC information,8,0,0,0,1,0,0,1
+CLINC information,9,1,0,0,1,0,0,1
+CLINC information,10,0,0,0,1,0,0,1
+CLINC information,11,1,0,0,1,0,0,1
+CLINC information,12,0,0,0,1,0,0,1
+CLINC information,13,1,0,0,1,0,0,1
+CLINC information,14,0,0,0,1,0,0,1
+CLINC information,15,1,0,0,1,0,0,1
+CLINC information,16,0,0,0,1,0,0,1
+CLINC information,17,1,0,0,1,0,0,1
+CLINC information,18,0,0,0,1,0,0,1
+CLINC information,19,1,0,0,1,0,0,1
+CLINC information,20,0,0,0,1,0,0,1
+CLINC information,21,1,0,0,1,0,0,1
+CLINC information,22,0,0,0,1,0,0,1
+CLINC information,23,1,0,0,1,0,0,1
+CLINC information,24,0,0,0,1,0,0,1
+CLINC information,25,1,0,0,1,0,0,1
+CLINC information,26,0,0,0,1,0,0,1
+CLINC information,27,1,0,0,1,0,0,1
+CLINC information,28,0,0,0,1,0,0,1
+CLINC information,29,1,0,0,1,0,0,1
+CLINC information,90,0,0,0,1,0,0,1
+CLINC information,91,1,0,0,1,0,0,1
+CLINC information,92,0,0,0,1,0,0,1
+CLINC information,93,1,0,0,1,0,0,1
+CLINC information,94,0,0,0,1,0,0,1
+CLINC information,95,1,0,0,1,0,0,1
+CLINC information,96,0,0,0,1,0,0,1
+CLINC information,97,1,0,0,1,0,0,1
+CLINC information,98,0,0,0,1,0,0,1
+CLINC information,99,1,0,0,1,0,0,1
+CLINC information,100,0,0,0,1,0,0,1
+CLINC information,101,1,0,0,1,0,0,1
+CLINC information,102,0,0,0,1,0,0,1
+CLINC information,103,1,0,0,1,0,0,1
+CLINC information,104,0,0,0,1,0,0,1
+CLINC information,105,1,0,0,1,0,0,1
+CLINC information,106,0,0,0,1,0,0,1
+CLINC information,107,1,0,0,1,0,0,1
+CLINC information,108,0,0,0,1,0,0,1
+CLINC information,109,1,0,0,1,0,0,1
+CLINC information,110,0,0,0,1,0,0,1
+CLINC information,111,1,0,0,1,0,0,1
+CLINC information,112,0,0,0,1,0,0,1
+CLINC information,113,1,0,0,1,0,0,1
+CLINC information,114,0,0,1,0,0,1,0
+CLINC information,115,1,0,0,1,0,0,1
+CLINC information,116,0,0,0,1,0,0,1
+CLINC information,117,1,0,1,0,0,0,1
+CLINC information,118,0,0,0,1,0,0,1
+CLINC information,119,1,0,0,1,0,0,1
+CLINC information,420,0,0,0,1,0,0,1
+CLINC information,421,1,0,0,1,0,0,1
+CLINC information,422,0,0,0,1,0,0,1
+CLINC information,423,1,0,0,1,0,0,1
+CLINC information,424,0,0,1,0,0,1,0
+CLINC information,425,1,0,0,1,0,0,1
+CLINC information,426,0,0,0,1,0,0,1
+CLINC information,427,1,0,0,1,0,0,1
+CLINC information,428,0,0,0,1,0,0,1
+CLINC information,429,1,0,0,1,0,0,1
+CLINC information,430,0,0,0,1,0,0,1
+CLINC information,431,1,0,0,1,0,0,1
+CLINC information,432,0,0,0,1,0,0,1
+CLINC information,433,1,0,0,1,0,0,1
+CLINC information,434,0,0,0,1,0,0,1
+CLINC information,435,1,0,0,1,0,0,1
+CLINC information,436,0,0,0,1,0,0,1
+CLINC information,437,1,0,0,1,0,0,1
+CLINC information,438,0,0,0,1,0,0,1
+CLINC information,439,1,0,0,1,0,0,1
+CLINC information,440,0,0,0,1,0,0,1
+CLINC information,441,1,0,0,1,0,0,1
+CLINC information,442,0,0,0,1,0,0,1
+CLINC information,443,1,0,0,1,0,0,1
+CLINC information,444,0,0,0,1,0,0,1
+CLINC information,445,1,0,0,1,0,0,1
+CLINC information,446,0,0,0,1,0,0,1
+CLINC information,447,1,0,0,1,0,0,1
+CLINC information,448,0,0,1,0,0,1,0
+CLINC information,449,1,0,0,1,0,0,1
+CLINC information,480,0,0,0,1,0,0,1
+CLINC information,481,1,0,0,1,0,0,1
+CLINC information,482,0,0,0,1,0,0,1
+CLINC information,483,1,0,0,1,0,0,1
+CLINC information,484,0,0,0,1,0,0,1
+CLINC information,485,1,0,0,1,0,0,1
+CLINC information,486,0,0,0,1,0,0,1
+CLINC information,487,1,0,0,1,0,0,1
+CLINC information,488,0,0,0,1,0,0,1
+CLINC information,489,1,0,0,1,0,0,1
+CLINC information,490,0,0,0,1,0,0,1
+CLINC information,491,1,0,0,1,0,0,1
+CLINC information,492,0,0,0,1,0,0,1
+CLINC information,493,1,0,1,0,0,1,0
+CLINC information,494,0,0,0,1,0,0,1
+CLINC information,495,1,0,0,1,0,0,1
+CLINC information,496,0,0,0,1,0,0,1
+CLINC information,497,1,0,0,1,0,0,1
+CLINC information,498,0,0,0,1,0,0,1
+CLINC information,499,1,0,0,1,0,0,1
+CLINC information,500,0,0,0,1,0,0,1
+CLINC information,501,1,0,0,1,0,0,1
+CLINC information,502,0,0,0,1,0,0,1
+CLINC information,503,1,0,0,1,0,0,1
+CLINC information,504,0,0,0,1,0,0,1
+CLINC information,505,1,0,0,1,0,0,1
+CLINC information,506,0,0,0,1,0,0,1
+CLINC information,507,1,0,0,1,0,0,1
+CLINC information,508,0,0,0,1,0,0,1
+CLINC information,509,1,0,0,1,0,0,1
+CLINC information,900,0,0,0,1,0,0,1
+CLINC information,901,1,0,0,1,0,0,1
+CLINC information,902,0,0,0,1,0,0,1
+CLINC information,903,1,0,0,1,0,0,1
+CLINC information,904,0,0,0,1,0,0,1
+CLINC information,905,1,0,0,1,0,0,1
+CLINC information,906,0,0,0,1,0,0,1
+CLINC information,907,1,0,0,1,0,0,1
+CLINC information,908,0,0,0,1,0,0,1
+CLINC information,909,1,0,0,1,0,0,1
+CLINC information,910,0,0,0,1,0,0,1
+CLINC information,911,1,0,0,1,0,0,1
+CLINC information,912,0,0,0,1,0,0,1
+CLINC information,913,1,0,0,1,0,0,1
+CLINC information,914,0,0,0,1,0,0,1
+CLINC information,915,1,0,0,1,0,0,1
+CLINC information,916,0,0,0,1,0,0,1
+CLINC information,917,1,0,0,1,0,0,1
+CLINC information,918,0,0,0,1,0,0,1
+CLINC information,919,1,0,0,1,0,0,1
+CLINC information,920,0,0,0,1,0,0,1
+CLINC information,921,1,0,0,1,0,0,1
+CLINC information,922,0,0,0,1,0,0,1
+CLINC information,923,1,0,1,0,0,1,0
+CLINC information,924,0,0,0,1,0,0,1
+CLINC information,925,1,0,0,1,0,0,1
+CLINC information,926,0,0,0,1,0,0,1
+CLINC information,927,1,0,0,1,0,0,1
+CLINC information,928,0,0,1,0,0,1,0
+CLINC information,929,1,0,0,1,0,0,1
+CLINC information,960,0,0,0,1,0,0,1
+CLINC information,961,1,0,0,1,0,0,1
+CLINC information,962,0,0,0,1,0,0,1
+CLINC information,963,1,0,0,1,0,0,1
+CLINC information,964,0,0,0,1,0,0,1
+CLINC information,965,1,0,0,1,0,0,1
+CLINC information,966,0,0,0,1,0,0,1
+CLINC information,967,1,0,0,1,0,0,1
+CLINC information,968,0,0,0,1,0,0,1
+CLINC information,969,1,0,0,1,0,0,1
+CLINC information,970,0,0,0,1,0,0,1
+CLINC information,971,1,0,0,1,0,0,1
+CLINC information,972,0,0,0,1,0,0,1
+CLINC information,973,1,0,0,1,0,0,1
+CLINC information,974,0,0,0,1,0,0,1
+CLINC information,975,1,0,0,1,0,0,1
+CLINC information,976,0,0,0,1,0,0,1
+CLINC information,977,1,0,0,1,0,0,1
+CLINC information,978,0,0,0,1,0,0,1
+CLINC information,979,1,0,0,1,0,0,1
+CLINC information,980,0,0,0,1,0,0,1
+CLINC information,981,1,0,0,1,0,0,1
+CLINC information,982,0,0,0,1,0,0,1
+CLINC information,983,1,0,0,1,0,0,1
+CLINC information,984,0,0,0,1,0,0,1
+CLINC information,985,1,0,0,1,0,0,1
+CLINC information,986,0,0,0,1,0,0,1
+CLINC information,987,1,0,0,1,0,0,1
+CLINC information,988,0,0,0,1,0,0,1
+CLINC information,989,1,0,1,0,0,1,0
+CLINC information,1770,0,0,0,1,0,0,1
+CLINC information,1771,1,0,0,1,0,0,1
+CLINC information,1772,0,0,0,1,0,0,1
+CLINC information,1773,1,0,0,1,0,0,1
+CLINC information,1774,0,0,0,1,0,0,1
+CLINC information,1775,1,0,0,1,0,0,1
+CLINC information,1776,0,0,1,0,0,1,0
+CLINC information,1777,1,0,1,0,0,1,0
+CLINC information,1778,0,0,1,0,0,1,0
+CLINC information,1779,1,0,1,0,0,1,0
+CLINC information,1780,0,0,1,0,0,1,0
+CLINC information,1781,1,0,0,1,0,0,1
+CLINC information,1782,0,0,0,1,0,0,1
+CLINC information,1783,1,0,1,0,0,1,0
+CLINC information,1784,0,0,0,1,0,0,1
+CLINC information,1785,1,0,0,1,0,0,1
+CLINC information,1786,0,0,0,1,0,0,1
+CLINC information,1787,1,0,0,1,0,0,1
+CLINC information,1788,0,0,0,1,0,0,1
+CLINC information,1789,1,0,0,1,0,0,1
+CLINC information,1790,0,0,0,1,0,0,1
+CLINC information,1791,1,0,0,1,0,0,1
+CLINC information,1792,0,0,0,1,0,0,1
+CLINC information,1793,1,0,0,1,0,0,1
+CLINC information,1794,0,0,0,1,0,0,1
+CLINC information,1795,1,0,1,0,0,1,0
+CLINC information,1796,0,0,0,1,0,0,1
+CLINC information,1797,1,0,0,1,0,0,1
+CLINC information,1798,0,0,0,1,0,0,1
+CLINC information,1799,1,0,0,1,0,0,1
+CLINC information,3240,0,0,0,1,0,0,1
+CLINC information,3241,1,0,0,1,0,0,1
+CLINC information,3242,0,0,0,1,0,0,1
+CLINC information,3243,1,0,0,1,0,0,1
+CLINC information,3244,0,0,0,1,0,0,1
+CLINC information,3245,1,0,0,1,0,0,1
+CLINC information,3246,0,0,0,1,0,0,1
+CLINC information,3247,1,0,0,1,0,0,1
+CLINC information,3248,0,0,0,1,0,0,1
+CLINC information,3249,1,0,0,1,0,0,1
+CLINC information,3250,0,0,0,1,0,0,1
+CLINC information,3251,1,0,0,1,0,0,1
+CLINC information,3252,0,0,0,1,0,0,1
+CLINC information,3253,1,0,0,1,0,0,1
+CLINC information,3254,0,0,0,1,0,0,1
+CLINC information,3255,1,0,0,1,0,0,1
+CLINC information,3256,0,0,0,1,0,0,1
+CLINC information,3257,1,0,0,1,0,0,1
+CLINC information,3258,0,0,0,1,0,0,1
+CLINC information,3259,1,0,0,1,0,0,1
+CLINC information,3260,0,0,0,1,0,0,1
+CLINC information,3261,1,0,0,1,0,0,1
+CLINC information,3262,0,0,0,1,0,0,1
+CLINC information,3263,1,0,0,1,0,0,1
+CLINC information,3264,0,0,0,1,0,0,1
+CLINC information,3265,1,0,0,1,0,0,1
+CLINC information,3266,0,0,0,1,0,0,1
+CLINC information,3267,1,0,0,1,0,0,1
+CLINC information,3268,0,0,0,1,0,0,1
+CLINC information,3269,1,0,0,1,0,0,1
+CLINC information,4410,0,0,0,1,0,0,1
+CLINC information,4411,1,0,1,0,0,1,0
+CLINC information,4412,0,0,0,1,0,0,1
+CLINC information,4413,1,0,0,1,0,0,1
+CLINC information,4414,0,0,0,1,0,0,1
+CLINC information,4415,1,0,0,1,0,0,1
+CLINC information,4416,0,0,0,1,0,0,1
+CLINC information,4417,1,0,0,1,0,0,1
+CLINC information,4418,0,0,0,1,0,0,1
+CLINC information,4419,1,0,0,1,0,0,1
+CLINC information,4420,0,0,0,1,0,0,1
+CLINC information,4421,1,0,0,1,0,0,1
+CLINC information,4422,0,0,0,1,0,0,1
+CLINC information,4423,1,0,0,1,0,0,1
+CLINC information,4424,0,0,0,1,0,0,1
+CLINC information,4425,1,0,0,1,0,0,1
+CLINC information,4426,0,0,0,1,0,0,1
+CLINC information,4427,1,0,0,1,0,0,1
+CLINC information,4428,0,0,0,1,0,0,1
+CLINC information,4429,1,0,0,1,0,0,1
+CLINC information,4430,0,0,0,1,0,0,1
+CLINC information,4431,1,0,0,1,0,0,1
+CLINC information,4432,0,0,0,1,0,0,1
+CLINC information,4433,1,0,0,1,0,0,1
+CLINC information,4434,0,0,0,1,0,0,1
+CLINC information,4435,1,0,0,1,0,0,1
+CLINC information,4436,0,0,0,1,0,0,1
+CLINC information,4437,1,0,0,1,0,0,1
+CLINC information,4438,0,0,0,1,0,0,1
+CLINC information,4439,1,0,0,1,0,0,1
+LORU non-events,40,0,0,0,1,0,0,1
+LORU non-events,57,1,0,0,1,0,0,1
+LORU non-events,64,0,0,0,1,0,0,1
+LORU non-events,71,1,0,0,1,0,0,1
+LORU non-events,81,0,0,0,1,0,0,1
+LORU non-events,85,1,0,1,0,0,1,0
+LORU non-events,91,0,0,0,1,0,0,1
+LORU non-events,92,1,0,0,1,0,0,1
+LORU non-events,93,0,0,0,1,0,0,1
+LORU non-events,103,1,0,0,1,0,0,1
+LORU non-events,107,0,0,0,1,0,0,1
+LORU non-events,109,1,0,0,1,0,0,1
+LORU non-events,116,0,1,0,0,1,0,0
+LORU non-events,128,1,0,0,1,0,0,1
+LORU non-events,131,0,0,0,1,0,0,1
+LORU non-events,144,1,0,0,1,0,0,1
+LORU non-events,147,0,0,0,1,0,0,1
+LORU non-events,149,1,0,0,1,0,0,1
+LORU non-events,151,0,0,0,1,0,0,1
+LORU non-events,166,1,0,0,1,0,0,1
+LORU non-events,170,0,0,0,1,0,0,1
+LORU non-events,179,1,0,0,1,0,0,1
+LORU non-events,182,0,0,0,1,0,0,1
+LORU non-events,192,1,0,0,1,0,0,1
+LORU non-events,196,0,0,0,1,0,0,1
+LORU non-events,224,1,0,0,1,0,0,1
+LORU non-events,233,0,0,0,1,0,0,1
+LORU non-events,275,1,0,0,1,0,0,1
+LORU non-events,276,0,0,0,1,0,0,1
+LORU non-events,294,1,0,0,1,0,0,1
+LORU non-events,323,0,0,0,1,0,0,1
+LORU non-events,325,1,0,0,1,0,0,1
+LORU non-events,331,0,0,0,1,0,0,1
+LORU non-events,342,1,0,0,1,0,0,1
+LORU non-events,351,0,0,0,1,0,0,1
+LORU non-events,353,1,0,0,1,0,0,1
+LORU non-events,367,0,0,0,1,0,0,1
+LORU non-events,368,1,0,0,1,0,0,1
+LORU non-events,373,0,0,0,1,0,0,1
+LORU non-events,385,1,0,0,1,0,0,1
+LORU non-events,388,0,0,0,1,0,0,1
+LORU non-events,407,1,0,0,1,0,0,1
+LORU non-events,417,0,0,0,1,0,0,1
+LORU non-events,430,1,0,0,1,0,0,1
+LORU non-events,467,0,0,0,1,0,0,1
+LORU non-events,478,1,0,0,1,0,0,1
+LORU non-events,488,0,0,0,1,0,0,1
+LORU non-events,489,1,0,0,1,0,0,1
+LORU non-events,493,0,0,0,1,0,0,1
+LORU non-events,501,1,0,0,1,0,0,1
+LORU non-events,503,0,0,0,1,0,0,1
+LORU non-events,514,1,0,0,1,0,0,1
+LORU non-events,518,0,0,0,1,0,0,1
+LORU non-events,536,1,0,0,1,0,0,1
+LORU non-events,542,0,0,0,1,0,0,1
+LORU non-events,560,1,0,0,1,0,0,1
+LORU non-events,583,0,0,0,1,0,0,1
+LORU non-events,586,1,0,0,1,0,0,1
+LORU non-events,593,0,0,0,1,0,0,1
+LORU non-events,617,1,0,0,1,0,0,1
+LORU non-events,624,0,0,0,1,0,0,1
+LORU non-events,625,1,0,0,1,0,0,1
+LORU non-events,644,0,0,0,1,0,0,1
+LORU non-events,653,1,0,0,1,0,0,1
+LORU non-events,657,0,0,0,1,0,0,1
+LORU non-events,661,1,0,0,1,0,0,1
+LORU non-events,663,0,0,0,1,0,0,1
+LORU non-events,677,1,0,0,1,0,0,1
+LORU non-events,685,0,0,0,1,0,0,1
+LORU non-events,697,1,0,0,1,0,0,1
+LORU non-events,698,0,0,0,1,0,0,1
+LORU non-events,716,1,0,0,1,0,0,1
+LORU non-events,721,0,0,0,1,0,0,1
+LORU non-events,729,1,0,0,1,0,0,1
+LORU non-events,743,0,0,0,1,0,0,1
+LORU non-events,749,1,0,0,1,0,0,1
+LORU non-events,763,0,0,0,1,0,0,1
+LORU non-events,766,1,0,0,1,0,0,1
+LORU non-events,772,0,0,0,1,0,0,1
+LORU non-events,793,1,0,0,1,0,0,1
+LORU non-events,803,0,0,0,1,0,0,1
+LORU non-events,811,1,0,0,1,0,0,1
+LORU non-events,814,0,0,0,1,0,0,1
+LORU non-events,829,1,0,0,1,0,0,1
+LORU non-events,845,0,0,0,1,0,0,1
+LORU non-events,848,1,0,0,1,0,0,1
+LORU non-events,861,0,0,0,1,0,0,1
+LORU non-events,870,1,0,0,1,0,0,1
+LORU non-events,881,0,0,0,1,0,0,1
+LORU non-events,886,1,0,0,1,0,0,1
+LORU non-events,890,0,0,0,1,0,0,1
+LORU non-events,891,1,0,0,1,0,0,1
+LORU non-events,896,0,0,0,1,0,0,1
+LORU non-events,904,1,0,0,1,0,0,1
+LORU non-events,905,0,0,0,1,0,0,1
+LORU non-events,907,1,0,0,1,0,0,1
+LORU non-events,908,0,0,0,1,0,0,1
+LORU non-events,911,1,0,0,1,0,0,1
+LORU non-events,921,0,0,0,1,0,0,1
+LORU non-events,926,1,0,0,1,0,0,1
+LORU non-events,931,0,0,0,1,0,0,1
+LORU non-events,934,1,0,0,1,0,0,1
+LORU non-events,957,0,0,0,1,0,0,1
+LORU non-events,961,1,0,0,1,0,0,1
+LORU non-events,964,0,0,0,1,0,0,1
+LORU non-events,976,1,0,0,1,0,0,1
+LORU non-events,984,0,0,0,1,0,0,1
+LORU non-events,987,1,0,0,1,0,0,1
+LORU non-events,1011,0,0,0,1,0,0,1
+LORU non-events,1018,1,0,0,1,0,0,1
+LORU non-events,1026,0,0,0,1,0,0,1
+LORU non-events,1032,1,0,0,1,0,0,1
+LORU non-events,1037,0,0,0,1,0,0,1
+LORU non-events,1063,1,0,0,1,0,0,1
+LORU non-events,1070,0,0,0,1,0,0,1
+LORU non-events,1073,1,0,0,1,0,0,1
+LORU non-events,1096,0,0,0,1,0,0,1
+LORU non-events,1100,1,0,0,1,0,0,1
+LORU non-events,1104,0,0,0,1,0,0,1
+LORU non-events,1105,1,0,0,1,0,0,1
+LORU non-events,1110,0,0,0,1,0,0,1
+LORU non-events,1113,1,0,0,1,0,0,1
+LORU non-events,1135,0,0,0,1,0,0,1
+LORU non-events,1136,1,0,0,1,0,0,1
+LORU non-events,1145,0,0,0,1,0,0,1
+LORU non-events,1146,1,0,0,1,0,0,1
+LORU non-events,1156,0,0,0,1,0,0,1
+LORU non-events,1164,1,0,0,1,0,0,1
+LORU non-events,1167,0,0,0,1,0,0,1
+LORU non-events,1178,1,0,0,1,0,0,1
+LORU non-events,1179,0,0,0,1,0,0,1
+LORU non-events,1207,1,0,0,1,0,0,1
+LORU non-events,1208,0,0,0,1,0,0,1
+LORU non-events,1210,1,0,0,1,0,0,1
+LORU non-events,1218,0,0,0,1,0,0,1
+LORU non-events,1221,1,0,0,1,0,0,1
+LORU non-events,1228,0,0,0,1,0,0,1
+LORU non-events,1231,1,0,0,1,0,0,1
+LORU non-events,1239,0,0,0,1,0,0,1
+LORU non-events,1245,1,0,0,1,0,0,1
+LORU non-events,1256,0,0,0,1,0,0,1
+LORU non-events,1262,1,0,0,1,0,0,1
+LORU non-events,1264,0,0,1,0,0,1,0
+LORU non-events,1271,1,0,0,1,0,0,1
+LORU non-events,1272,0,0,0,1,0,0,1
+LORU non-events,1277,1,0,1,0,0,1,0
+LORU non-events,1281,0,0,0,1,0,0,1
+LORU non-events,1319,1,0,0,1,0,0,1
+LORU non-events,1329,0,0,0,1,0,0,1
+LORU non-events,1333,1,0,0,1,0,0,1
+LORU non-events,1334,0,0,0,1,0,0,1
+LORU non-events,1335,1,0,0,1,0,0,1
+LORU non-events,1353,0,0,0,1,0,0,1
+LORU non-events,1357,1,0,0,1,0,0,1
+LORU non-events,1362,0,0,0,1,0,0,1
+LORU non-events,1376,1,0,0,1,0,0,1
+LORU non-events,1387,0,0,1,0,0,1,0
+LORU non-events,1404,1,0,1,0,0,1,0
+LORU non-events,1406,0,0,0,1,0,0,1
+LORU non-events,1412,1,0,0,1,0,0,1
+LORU non-events,1414,0,0,0,1,0,0,1
+LORU non-events,1415,1,0,0,1,0,0,1
+LORU non-events,1418,0,0,0,1,0,0,1
+LORU non-events,1428,1,0,0,1,0,0,1
+LORU non-events,1430,0,0,0,1,0,0,1
+LORU non-events,1440,1,0,0,1,0,0,1
+LORU non-events,1452,0,0,0,1,0,0,1
+LORU non-events,1465,1,0,0,1,0,0,1
+LORU non-events,1474,0,0,0,1,0,0,1
+LORU non-events,1482,1,0,0,1,0,0,1
+LORU non-events,1484,0,0,1,0,0,1,0
+LORU non-events,1494,1,0,0,1,0,0,1
+LORU non-events,1495,0,0,0,1,0,0,1
+LORU non-events,1510,1,0,0,1,0,0,1
+LORU non-events,1534,0,0,0,1,0,0,1
+LORU non-events,1536,1,0,0,1,0,0,1
+LORU non-events,1539,0,0,0,1,0,0,1
+LORU non-events,1544,1,0,0,1,0,0,1
+LORU non-events,1549,0,0,0,1,0,0,1
+LORU non-events,1555,1,0,0,1,0,0,1
+LORU non-events,1564,0,0,0,1,0,0,1
+LORU non-events,1569,1,0,0,1,0,0,1
+LORU non-events,1575,0,0,0,1,0,0,1
+LORU non-events,1591,1,0,0,1,0,0,1
+LORU non-events,1593,0,0,0,1,0,0,1
+LORU non-events,1598,1,0,0,1,0,0,1
+LORU non-events,1613,0,0,0,1,0,0,1
+LORU non-events,1621,1,0,0,1,0,0,1
+LORU non-events,1623,0,0,0,1,0,0,1
+LORU non-events,1649,1,0,0,1,0,0,1
+LORU non-events,1651,0,0,0,1,0,0,1
+LORU non-events,1685,1,0,0,1,0,0,1
+LORU non-events,1693,0,0,0,1,0,0,1
+LORU non-events,1716,1,0,0,1,0,0,1
+LORU non-events,1717,0,0,0,1,0,0,1
+LORU non-events,1719,1,0,0,1,0,0,1
+LORU non-events,1728,0,0,1,0,0,1,0
+LORU non-events,1729,1,0,0,1,0,0,1
+LORU non-events,1731,0,0,0,1,0,0,1
+LORU non-events,1772,1,0,0,1,0,0,1
+LORU non-events,1783,0,0,0,1,0,0,1
+LORU non-events,1790,1,0,0,1,0,0,1
+LORU non-events,1792,0,0,0,1,0,0,1
+LORU non-events,1802,1,0,0,1,0,0,1
+LORU non-events,1804,0,0,0,1,0,0,1
+LORU non-events,1813,1,0,0,1,0,0,1
+LORU non-events,1821,0,1,0,0,1,0,0
+LORU non-events,1856,1,0,0,1,0,0,1
+LORU non-events,1858,0,0,0,1,0,0,1
+LORU non-events,1866,1,1,0,0,1,0,0
+LORU non-events,1891,0,0,0,1,0,0,1
+LORU non-events,1892,1,0,0,1,0,0,1
+LORU non-events,1900,0,0,0,1,0,0,1
+LORU non-events,1913,1,0,0,1,0,0,1
+LORU non-events,1920,0,0,0,1,0,0,1
+LORU non-events,1927,1,0,0,1,0,0,1
+LORU non-events,1928,0,0,0,1,0,0,1
+LORU non-events,1935,1,0,0,1,0,0,1
+LORU non-events,1939,0,0,0,1,0,0,1
+LORU non-events,1940,1,0,0,1,0,0,1
+LORU non-events,1948,0,0,0,1,0,0,1
+LORU non-events,1949,1,0,0,1,0,0,1
+LORU non-events,1952,0,0,0,1,0,0,1
+LORU non-events,1961,1,0,0,1,0,0,1
+LORU non-events,1962,0,0,0,1,0,0,1
+LORU non-events,1963,1,0,0,1,0,0,1
+LORU non-events,1980,0,0,0,1,0,0,1
+LORU non-events,1982,1,0,0,1,0,0,1
+LORU non-events,1986,0,0,0,1,0,0,1
+LORU non-events,1992,1,0,0,1,0,0,1
+LORU non-events,2003,0,0,0,1,0,0,1
+LORU non-events,2019,1,0,0,1,0,0,1
+LORU non-events,2023,0,0,0,1,0,0,1
+LORU non-events,2033,1,0,0,1,0,0,1
+LORU non-events,2037,0,0,0,1,0,0,1
+LORU non-events,2045,1,0,0,1,0,0,1
+LORU non-events,2065,0,0,1,0,0,1,0
+LORU non-events,2069,1,0,0,1,0,0,1
+LORU non-events,2084,0,0,0,1,0,0,1
+LORU non-events,2126,1,0,0,1,0,0,1
+LORU non-events,2147,0,0,0,1,0,0,1
+LORU non-events,2150,1,0,0,1,0,0,1
+LORU non-events,2176,0,0,0,1,0,0,1
+LORU non-events,2177,1,0,0,1,0,0,1
+LORU non-events,2178,0,0,0,1,0,0,1
+LORU non-events,2185,1,0,0,1,0,0,1
+LORU non-events,2196,0,0,0,1,0,0,1
+LORU non-events,2201,1,0,1,0,0,1,0
+LORU non-events,2248,0,0,0,1,0,0,1
+LORU non-events,2258,1,0,0,1,0,0,1
+LORU non-events,2266,0,0,0,1,0,0,1
+LORU non-events,2272,1,0,0,1,0,0,1
+LORU non-events,2278,0,0,0,1,0,0,1
+LORU non-events,2284,1,0,0,1,0,0,1
+LORU non-events,2296,0,0,0,1,0,0,1
+LORU non-events,2297,1,0,0,1,0,0,1
+LORU non-events,2322,0,0,0,1,0,0,1
+LORU non-events,2327,1,0,0,1,0,0,1
+LORU non-events,2331,0,0,0,1,0,0,1
+LORU non-events,2342,1,0,0,1,0,0,1
+LORU non-events,2377,0,0,0,1,0,0,1
+LORU non-events,2389,1,0,1,0,0,1,0
+LORU non-events,2392,0,0,0,1,0,0,1
+LORU non-events,2428,1,0,0,1,0,0,1
+LORU non-events,2429,0,0,0,1,0,0,1
+LORU non-events,2435,1,0,0,1,0,0,1
+LORU non-events,2440,0,0,0,1,0,0,1
+LORU non-events,2468,1,0,0,1,0,0,1
+LORU non-events,2478,0,0,0,1,0,0,1
+LORU non-events,2509,1,0,0,1,0,0,1
+LORU non-events,2515,0,0,0,1,0,0,1
+LORU non-events,2522,1,0,0,1,0,0,1
+LORU non-events,2540,0,0,0,1,0,0,1
+LORU non-events,2543,1,0,0,1,0,0,1
+LORU non-events,2579,0,0,0,1,0,0,1
+LORU non-events,2600,1,0,0,1,0,0,1
+LORU non-events,2604,0,0,0,1,0,0,1
+LORU non-events,2615,1,0,0,1,0,0,1
+LORU non-events,2652,0,0,0,1,0,0,1
+LORU non-events,2653,1,0,0,1,0,0,1
+LORU non-events,2662,0,0,0,1,0,0,1
+LORU non-events,2676,1,0,0,1,0,0,1
+LORU non-events,2688,0,0,0,1,0,0,1
+LORU non-events,2692,1,0,0,1,0,0,1
+LORU non-events,2712,0,0,0,1,0,0,1
+LORU non-events,2714,1,0,0,1,0,0,1
+LORU non-events,2724,0,0,0,1,0,0,1
+LORU non-events,2726,1,0,0,1,0,0,1
+LORU non-events,2729,0,0,0,1,0,0,1
+LORU non-events,2735,1,0,0,1,0,0,1
+LORU non-events,2769,0,0,0,1,0,0,1
+LORU non-events,2771,1,0,0,1,0,0,1
+LORU non-events,2781,0,0,0,1,0,0,1
+LORU non-events,2784,1,0,0,1,0,0,1
+LORU non-events,2792,0,0,0,1,0,0,1
+LORU non-events,2796,1,0,0,1,0,0,1
+LORU non-events,2810,0,0,1,0,0,1,0
+LORU non-events,2812,1,0,0,1,0,0,1
+LORU non-events,2822,0,0,0,1,0,0,1
+LORU non-events,2826,1,0,0,1,0,0,1
+LORU non-events,2827,0,0,0,1,0,0,1
+LORU non-events,2835,1,0,0,1,0,0,1
+LORU non-events,2839,0,0,0,1,0,0,1
+LORU non-events,2845,1,0,0,1,0,0,1
+LORU non-events,2860,0,0,0,1,0,0,1
+LORU non-events,2865,1,0,0,1,0,0,1
+LORU non-events,2868,0,0,0,1,0,0,1
+LORU non-events,2877,1,0,0,1,0,0,1
+LORU non-events,2880,0,0,0,1,0,0,1
+LORU non-events,2882,1,0,0,1,0,0,1
+LORU non-events,2901,0,0,0,1,0,0,1
+LORU non-events,2903,1,0,0,1,0,0,1
+LORU non-events,2908,0,0,0,1,0,0,1
+LORU non-events,2936,1,0,0,1,0,0,1
+LORU non-events,2948,0,0,0,1,0,0,1
+LORU non-events,2968,1,0,0,1,0,0,1
+LORU non-events,2969,0,0,0,1,0,0,1
+LORU non-events,2970,1,0,0,1,0,0,1
+LORU non-events,2979,0,0,0,1,0,0,1
+LORU non-events,2985,1,0,0,1,0,0,1
+LORU non-events,2989,0,0,0,1,0,0,1
+LORU non-events,2997,1,0,0,1,0,0,1
+LORU non-events,2998,0,0,0,1,0,0,1
+LORU non-events,3005,1,0,0,1,0,0,1
+LORU non-events,3009,0,0,0,1,0,0,1
+LORU non-events,3016,1,0,0,1,0,0,1
+LORU non-events,3035,0,0,0,1,0,0,1
+LORU non-events,3043,1,1,0,0,1,0,0
+LORU non-events,3051,0,0,0,1,0,0,1
+LORU non-events,3055,1,0,0,1,0,0,1
+LORU non-events,3059,0,0,0,1,0,0,1
+LORU non-events,3062,1,0,0,1,0,0,1
+LORU non-events,3073,0,0,0,1,0,0,1
+LORU non-events,3080,1,0,0,1,0,0,1
+LORU non-events,3081,0,0,0,1,0,0,1
+LORU non-events,3085,1,0,0,1,0,0,1
+LORU non-events,3090,0,0,0,1,0,0,1
+LORU non-events,3093,1,0,0,1,0,0,1
+LORU non-events,3104,0,0,0,1,0,0,1
+LORU non-events,3117,1,0,0,1,0,0,1
+LORU non-events,3118,0,0,0,1,0,0,1
+LORU non-events,3129,1,0,0,1,0,0,1
+LORU non-events,3132,0,0,0,1,0,0,1
+LORU non-events,3138,1,0,0,1,0,0,1
+LORU non-events,3141,0,0,0,1,0,0,1
+LORU non-events,3148,1,0,0,1,0,0,1
+LORU non-events,3152,0,0,0,1,0,0,1
+LORU non-events,3163,1,0,0,1,0,0,1
+LORU non-events,3166,0,0,0,1,0,0,1
+LORU non-events,3168,1,0,0,1,0,0,1
+LORU non-events,3175,0,0,0,1,0,0,1
+LORU non-events,3178,1,0,0,1,0,0,1
+LORU non-events,3179,0,0,0,1,0,0,1
+LORU non-events,3189,1,0,0,1,0,0,1
+LORU non-events,3194,0,0,0,1,0,0,1
+LORU non-events,3200,1,0,0,1,0,0,1
+LORU non-events,3216,0,0,0,1,0,0,1
+LORU non-events,3228,1,0,0,1,0,0,1
+LORU non-events,3232,0,0,0,1,0,0,1
+LORU non-events,3254,1,0,0,1,0,0,1
+LORU non-events,3259,0,0,0,1,0,0,1
+LORU non-events,3271,1,0,0,1,0,0,1
+LORU non-events,3288,0,0,0,1,0,0,1
+LORU non-events,3292,1,0,0,1,0,0,1
+LORU non-events,3301,0,0,0,1,0,0,1
+LORU non-events,3308,1,0,0,1,0,0,1
+LORU non-events,3318,0,0,0,1,0,0,1
+LORU non-events,3322,1,0,0,1,0,0,1
+LORU non-events,3334,0,0,0,1,0,0,1
+LORU non-events,3342,1,0,0,1,0,0,1
+LORU non-events,3354,0,0,0,1,0,0,1
+LORU non-events,3363,1,0,0,1,0,0,1
+LORU non-events,3364,0,0,0,1,0,0,1
+LORU non-events,3366,1,0,0,1,0,0,1
+LORU non-events,3368,0,0,0,1,0,0,1
+LORU non-events,3405,1,0,0,1,0,0,1
+LORU non-events,3408,0,0,0,1,0,0,1
+LORU non-events,3412,1,0,0,1,0,0,1
+LORU non-events,3417,0,0,0,1,0,0,1
+LORU non-events,3428,1,0,0,1,0,0,1
+LORU non-events,3447,0,0,0,1,0,0,1
+LORU non-events,3449,1,0,0,1,0,0,1
+LORU non-events,3454,0,0,0,1,0,0,1
+LORU non-events,3463,1,0,0,1,0,0,1
+LORU non-events,3464,0,0,0,1,0,0,1
+LORU non-events,3467,1,0,0,1,0,0,1
+LORU non-events,3480,0,0,0,1,0,0,1
+LORU non-events,3499,1,0,0,1,0,0,1
+LORU non-events,3500,0,0,0,1,0,0,1
+LORU non-events,3535,1,0,0,1,0,0,1
+LORU non-events,3540,0,0,0,1,0,0,1
+LORU non-events,3565,1,0,0,1,0,0,1
+LORU non-events,3571,0,0,0,1,0,0,1
+LORU non-events,3582,1,0,0,1,0,0,1
+LORU non-events,3613,0,0,0,1,0,0,1
+LORU non-events,3625,1,1,0,0,1,0,0
+LORU non-events,3630,0,0,0,1,0,0,1
+LORU non-events,3675,1,0,0,1,0,0,1
+LORU non-events,3685,0,0,0,1,0,0,1
+LORU non-events,3686,1,0,0,1,0,0,1
+LORU non-events,3705,0,0,0,1,0,0,1
+LORU non-events,3706,1,0,0,1,0,0,1
+LORU non-events,3709,0,0,0,1,0,0,1
+LORU non-events,3749,1,0,0,1,0,0,1
+LORU non-events,3756,0,0,0,1,0,0,1
+LORU non-events,3772,1,0,0,1,0,0,1
+LORU non-events,3780,0,0,0,1,0,0,1
+LORU non-events,3789,1,0,0,1,0,0,1
+LORU non-events,3790,0,0,0,1,0,0,1
+LORU non-events,3795,1,0,0,1,0,0,1
+LORU non-events,3799,0,0,0,1,0,0,1
+LORU non-events,3815,1,0,0,1,0,0,1
+LORU non-events,3827,0,0,0,1,0,0,1
+LORU non-events,3834,1,0,0,1,0,0,1
+LORU non-events,3836,0,0,0,1,0,0,1
+LORU non-events,3844,1,0,0,1,0,0,1
+LORU non-events,3859,0,0,0,1,0,0,1
+LORU non-events,3868,1,0,0,1,0,0,1
+LORU non-events,3874,0,0,0,1,0,0,1
+LORU non-events,3887,1,0,0,1,0,0,1
+LORU non-events,3890,0,0,0,1,0,0,1
+LORU non-events,3891,1,0,0,1,0,0,1
+LORU non-events,3896,0,0,0,1,0,0,1
+LORU non-events,3917,1,0,0,1,0,0,1
+LORU non-events,3923,0,0,0,1,0,0,1
+LORU non-events,3945,1,0,0,1,0,0,1
+LORU non-events,3965,0,0,0,1,0,0,1
+LORU non-events,3975,1,0,0,1,0,0,1
+LORU non-events,3989,0,0,0,1,0,0,1
+LORU non-events,3990,1,0,0,1,0,0,1
+LORU non-events,3994,0,0,0,1,0,0,1
+LORU non-events,4006,1,0,0,1,0,0,1
+LORU non-events,4013,0,0,0,1,0,0,1
+LORU non-events,4034,1,0,0,1,0,0,1
+LORU non-events,4037,0,0,0,1,0,0,1
+LORU non-events,4040,1,0,0,1,0,0,1
+LORU non-events,4045,0,0,0,1,0,0,1
+LORU non-events,4049,1,0,0,1,0,0,1
+LORU non-events,4062,0,0,0,1,0,0,1
+LORU non-events,4066,1,0,0,1,0,0,1
+LORU non-events,4074,0,0,0,1,0,0,1
+LORU non-events,4080,1,0,0,1,0,0,1
+LORU non-events,4092,0,0,0,1,0,0,1
+LORU non-events,4100,1,0,0,1,0,0,1
+LORU non-events,4103,0,0,0,1,0,0,1
+LORU non-events,4111,1,0,1,0,0,1,0
+LORU non-events,4119,0,0,0,1,0,0,1
+LORU non-events,4142,1,0,0,1,0,0,1
+LORU non-events,4165,0,0,1,0,0,1,0
+LORU non-events,4185,1,0,0,1,0,0,1
+LORU non-events,4197,0,0,0,1,0,0,1
+LORU non-events,4213,1,0,0,1,0,0,1
+LORU non-events,4221,0,0,0,1,0,0,1
+LORU non-events,4226,1,0,0,1,0,0,1
+LORU non-events,4231,0,0,0,1,0,0,1
+LORU non-events,4242,1,0,0,1,0,0,1
+LORU non-events,4250,0,0,0,1,0,0,1
+LORU non-events,4271,1,0,0,1,0,0,1
+LORU non-events,4273,0,0,0,1,0,0,1
+LORU non-events,4286,1,0,0,1,0,0,1
+LORU non-events,4288,0,0,0,1,0,0,1
+LORU non-events,4297,1,0,0,1,0,0,1
+LORU non-events,4302,0,0,0,1,0,0,1
+LORU non-events,4323,1,0,0,1,0,0,1
+LORU non-events,4326,0,0,0,1,0,0,1
+LORU non-events,4343,1,0,0,1,0,0,1
+LORU non-events,4352,0,0,0,1,0,0,1
+LORU non-events,4363,1,0,0,1,0,0,1
+LORU non-events,4370,0,0,0,1,0,0,1
+LORU non-events,4376,1,0,0,1,0,0,1
+LORU non-events,4390,0,0,0,1,0,0,1
+LORU non-events,4440,1,0,1,0,0,1,0
+LORU non-events,4444,0,0,0,1,0,0,1
+LORU non-events,4447,1,0,0,1,0,0,1
+LORU non-events,4451,0,0,1,0,0,1,0
+LORU non-events,4478,1,0,0,1,0,0,1
+LORU non-events,4482,0,0,0,1,0,0,1
+LORU non-events,4484,1,0,0,1,0,0,1
+LORU non-events,4493,0,0,0,1,0,0,1
+LORU non-events,4506,1,0,0,1,0,0,1
+LORU non-events,4513,0,0,0,1,0,0,1
+LORU non-events,4519,1,0,0,1,0,0,1
+LORU non-events,4523,0,0,0,1,0,0,1
+LORU non-events,4537,1,0,0,1,0,0,1
+LORU non-events,4541,0,0,0,1,0,0,1
+LORU non-events,4558,1,0,0,1,0,0,1
+LORU non-events,4577,0,0,0,1,0,0,1
+LORU non-events,4589,1,0,0,1,0,0,1
+LORU non-events,4590,0,0,0,1,0,0,1
+LORU non-events,4615,1,0,0,1,0,0,1
+LORU non-events,4616,0,0,0,1,0,0,1
+LORU non-events,4649,1,0,0,1,0,0,1
+LORU non-events,4651,0,0,0,1,0,0,1
+LORU non-events,4682,1,0,0,1,0,0,1
+LORU non-events,4683,0,0,0,1,0,0,1
+LORU non-events,4689,1,0,0,1,0,0,1
+LORU non-events,4692,0,0,0,1,0,0,1
+LORU non-events,4709,1,0,0,1,0,0,1
+LORU non-events,4724,0,0,0,1,0,0,1
+LORU non-events,4739,1,0,0,1,0,0,1
+LORU non-events,4740,0,0,0,1,0,0,1
+LORU non-events,4745,1,0,0,1,0,0,1
+LORU non-events,4761,0,0,0,1,0,0,1
+LORU non-events,4764,1,0,0,1,0,0,1
+LORU non-events,4780,0,0,0,1,0,0,1
+LORU non-events,4793,1,0,0,1,0,0,1
+LORU non-events,4795,0,0,0,1,0,0,1
+LORU non-events,4806,1,0,0,1,0,0,1
+LORU non-events,4818,0,0,0,1,0,0,1
+LORU non-events,4821,1,0,0,1,0,0,1
+LORU non-events,4828,0,0,0,1,0,0,1
+LORU non-events,4831,1,0,0,1,0,0,1
+LORU non-events,4835,0,0,0,1,0,0,1
+LORU non-events,4838,1,0,0,1,0,0,1
+LORU non-events,4846,0,0,0,1,0,0,1
+LORU non-events,4869,1,0,0,1,0,0,1
+LORU non-events,4881,0,0,0,1,0,0,1
+LORU non-events,4889,1,0,0,1,0,0,1
+LORU non-events,4894,0,0,0,1,0,0,1
+LORU non-events,4906,1,0,0,1,0,0,1
+LORU non-events,4919,0,0,0,1,0,0,1
+LORU non-events,4922,1,0,0,1,0,0,1
+LORU non-events,4945,0,0,0,1,0,0,1
+LORU non-events,4965,1,1,0,0,1,0,0
+LORU non-events,4971,0,0,0,1,0,0,1
+LORU non-events,4973,1,0,0,1,0,0,1
+LORU non-events,4979,0,0,0,1,0,0,1
+LORU non-events,4984,1,0,0,1,0,0,1
+LORU non-events,4988,0,0,0,1,0,0,1
+LORU non-events,4996,1,0,0,1,0,0,1
+LORU non-events,5024,0,0,0,1,0,0,1
+LORU non-events,5030,1,0,0,1,0,0,1
+LORU non-events,5033,0,0,0,1,0,0,1
+LORU non-events,5037,1,0,0,1,0,0,1
+LORU non-events,5069,0,0,0,1,0,0,1
+LORU non-events,5071,1,0,0,1,0,0,1
+LORU non-events,5072,0,0,0,1,0,0,1
+LORU non-events,5088,1,0,0,1,0,0,1
+LORU non-events,5093,0,0,0,1,0,0,1
+LORU non-events,5107,1,0,0,1,0,0,1
+LORU non-events,5117,0,0,0,1,0,0,1
+LORU non-events,5122,1,0,0,1,0,0,1
+LORU non-events,5123,0,0,0,1,0,0,1
+LORU non-events,5126,1,0,0,1,0,0,1
+LORU non-events,5142,0,0,0,1,0,0,1
+LORU non-events,5145,1,0,0,1,0,0,1
+LORU non-events,5156,0,0,1,0,0,1,0
+LORU non-events,5167,1,0,0,1,0,0,1
+LORU non-events,5172,0,0,0,1,0,0,1
+LORU non-events,5194,1,0,0,1,0,0,1
+LORU non-events,5200,0,0,0,1,0,0,1
+LORU non-events,5225,1,0,0,1,0,0,1
+LORU non-events,5230,0,0,0,1,0,0,1
+LORU non-events,5246,1,0,0,1,0,0,1
+LORU non-events,5265,0,0,0,1,0,0,1
+LORU non-events,5268,1,0,0,1,0,0,1
+LORU non-events,5269,0,0,0,1,0,0,1
+LORU non-events,5274,1,0,0,1,0,0,1
+LORU non-events,5284,0,0,0,1,0,0,1
+LORU non-events,5299,1,0,0,1,0,0,1
+LORU non-events,5306,0,0,0,1,0,0,1
+LORU non-events,5317,1,0,0,1,0,0,1
+LORU non-events,5331,0,0,0,1,0,0,1
+LORU non-events,5359,1,0,0,1,0,0,1
+LORU non-events,5369,0,0,0,1,0,0,1
+LORU non-events,5381,1,0,0,1,0,0,1
+LORU non-events,5382,0,0,0,1,0,0,1
+LORU non-events,5432,1,0,0,1,0,0,1
+LORU non-events,5433,0,0,0,1,0,0,1
+LORU non-events,5435,1,0,0,1,0,0,1
+LORU non-events,5455,0,0,0,1,0,0,1
+LORU non-events,5469,1,0,0,1,0,0,1
+LORU non-events,5478,0,0,0,1,0,0,1
+LORU non-events,5496,1,0,0,1,0,0,1
+LORU non-events,5498,0,0,0,1,0,0,1
+LORU non-events,5501,1,0,0,1,0,0,1
+LORU non-events,5502,0,0,0,1,0,0,1
+LORU non-events,5507,1,0,0,1,0,0,1
+LORU non-events,5514,0,0,0,1,0,0,1
+LORU non-events,5547,1,0,0,1,0,0,1
+LORU non-events,5569,0,0,0,1,0,0,1
+LORU non-events,5581,1,0,0,1,0,0,1
+LORU non-events,5588,0,0,0,1,0,0,1
+LORU non-events,5593,1,0,0,1,0,0,1
+LORU non-events,5634,0,0,0,1,0,0,1
+LORU non-events,5638,1,0,0,1,0,0,1
+LORU non-events,5653,0,0,0,1,0,0,1
+LORU non-events,5671,1,0,0,1,0,0,1
+LORU non-events,5681,0,0,0,1,0,0,1
+LORU non-events,5685,1,0,0,1,0,0,1
+LORU non-events,5694,0,0,0,1,0,0,1
+LORU non-events,5714,1,0,0,1,0,0,1
+LORU non-events,5724,0,0,0,1,0,0,1
+LORU non-events,5737,1,0,0,1,0,0,1
+LORU non-events,5745,0,0,0,1,0,0,1
+LORU non-events,5758,1,0,0,1,0,0,1
+LORU non-events,5761,0,0,0,1,0,0,1
+LORU non-events,5762,1,0,0,1,0,0,1
+LORU non-events,5769,0,0,0,1,0,0,1
+LORU non-events,5783,1,0,0,1,0,0,1
+LORU non-events,5820,0,0,0,1,0,0,1
+LORU non-events,5828,1,0,0,1,0,0,1
+LORU non-events,5836,0,0,0,1,0,0,1
+LORU non-events,5840,1,0,0,1,0,0,1
+LORU non-events,5845,0,0,1,0,0,1,0
+LORU non-events,5850,1,0,1,0,0,1,0
+LORU non-events,5857,0,0,0,1,0,0,1
+LORU non-events,5885,1,0,0,1,0,0,1
+LORU non-events,5886,0,0,0,1,0,0,1
+LORU non-events,5889,1,0,0,1,0,0,1
+LORU non-events,5905,0,0,0,1,0,0,1
+LORU non-events,5920,1,0,0,1,0,0,1
+LORU non-events,5927,0,0,0,1,0,0,1
+LORU non-events,5931,1,0,0,1,0,0,1
+LORU non-events,5935,0,0,0,1,0,0,1
+LORU non-events,5942,1,0,0,1,0,0,1
+LORU non-events,5958,0,0,0,1,0,0,1
+LORU non-events,5980,1,0,0,1,0,0,1
+LORU non-events,5990,0,0,0,1,0,0,1
+LORU non-events,6007,1,0,0,1,0,0,1
+LORU non-events,6008,0,0,0,1,0,0,1
+LORU non-events,6013,1,0,0,1,0,0,1
+LORU non-events,6017,0,0,0,1,0,0,1
+LORU non-events,6025,1,0,0,1,0,0,1
+LORU non-events,6038,0,0,1,0,0,1,0
+LORU non-events,6042,1,0,0,1,0,0,1
+LORU non-events,6050,0,0,0,1,0,0,1
+LORU non-events,6060,1,0,0,1,0,0,1
+LORU non-events,6069,0,0,0,1,0,0,1
+LORU non-events,6080,1,0,0,1,0,0,1
+LORU non-events,6101,0,0,0,1,0,0,1
+LORU non-events,6124,1,0,0,1,0,0,1
+LORU non-events,6143,0,0,0,1,0,0,1
+LORU non-events,6153,1,0,0,1,0,0,1
+LORU non-events,6166,0,0,0,1,0,0,1
+LORU non-events,6183,1,0,0,1,0,0,1
+LORU non-events,6189,0,0,0,1,0,0,1
+LORU non-events,6197,1,1,0,0,1,0,0
+LORU non-events,6205,0,0,0,1,0,0,1
+LORU non-events,6215,1,0,0,1,0,0,1
+LORU non-events,6217,0,0,0,1,0,0,1
+LORU non-events,6219,1,0,1,0,0,0,1
+LORU non-events,6227,0,0,0,1,0,0,1
+LORU non-events,6249,1,0,0,1,0,0,1
+LORU non-events,6253,0,0,0,1,0,0,1
+LORU non-events,6256,1,0,0,1,0,0,1
+LORU non-events,6270,0,0,0,1,0,0,1
+LORU non-events,6271,1,0,0,1,0,0,1
+LORU non-events,6273,0,0,0,1,0,0,1
+LORU non-events,6282,1,0,0,1,0,0,1
+LORU non-events,6311,0,0,0,1,0,0,1
+LORU non-events,6314,1,0,0,1,0,0,1
+LORU non-events,6317,0,0,0,1,0,0,1
+LORU non-events,6319,1,0,0,1,0,0,1
+LORU non-events,6341,0,0,0,1,0,0,1
+LORU non-events,6370,1,0,0,1,0,0,1
+LORU non-events,6375,0,0,0,1,0,0,1
+LORU non-events,6407,1,0,0,1,0,0,1
+LORU non-events,6416,0,0,0,1,0,0,1
+LORU non-events,6420,1,0,0,1,0,0,1
+LORU non-events,6428,0,0,0,1,0,0,1
+LORU non-events,6430,1,0,0,1,0,0,1
+LORU non-events,6431,0,0,0,1,0,0,1
+LORU non-events,6433,1,0,0,1,0,0,1
+LORU non-events,6434,0,0,0,1,0,0,1
+LORU non-events,6439,1,0,0,1,0,0,1
+LORU non-events,6441,0,0,0,1,0,0,1
+LORU non-events,6450,1,0,0,1,0,0,1
+LORU non-events,6456,0,0,0,1,0,0,1
+LORU non-events,6457,1,0,0,1,0,0,1
+LORU non-events,6463,0,0,0,1,0,0,1
+LORU non-events,6485,1,0,0,1,0,0,1
+LORU non-events,6513,0,0,0,1,0,0,1
+LORU non-events,6517,1,0,0,1,0,0,1
+LORU non-events,6525,0,0,0,1,0,0,1
+LORU non-events,6535,1,0,0,1,0,0,1
+LORU non-events,6536,0,0,0,1,0,0,1
+LORU non-events,6539,1,0,0,1,0,0,1
+LORU non-events,6542,0,0,0,1,0,0,1
+LORU non-events,6559,1,0,0,1,0,0,1
+LORU non-events,6565,0,0,0,1,0,0,1
+LORU non-events,6576,1,0,0,1,0,0,1
+LORU non-events,6586,0,0,0,1,0,0,1
+LORU non-events,6592,1,0,0,1,0,0,1
+LORU non-events,6602,0,0,0,1,0,0,1
+LORU non-events,6606,1,0,0,1,0,0,1
+LORU non-events,6613,0,0,0,1,0,0,1
+LORU non-events,6614,1,0,0,1,0,0,1
+LORU non-events,6621,0,0,0,1,0,0,1
+LORU non-events,6629,1,0,0,1,0,0,1
+LORU non-events,6632,0,0,0,1,0,0,1
+LORU non-events,6635,1,0,0,1,0,0,1
+LORU non-events,6674,0,0,0,1,0,0,1
+LORU non-events,6681,1,0,0,1,0,0,1
+LORU non-events,6683,0,0,0,1,0,0,1
+LORU non-events,6684,1,0,0,1,0,0,1
+LORU non-events,6686,0,0,0,1,0,0,1
+LORU non-events,6695,1,0,0,1,0,0,1
+LORU non-events,6702,0,0,0,1,0,0,1
+LORU non-events,6727,1,0,0,1,0,0,1
+LORU non-events,6740,0,0,0,1,0,0,1
+LORU non-events,6755,1,0,0,1,0,0,1
+LORU non-events,6770,0,0,0,1,0,0,1
+LORU non-events,6779,1,0,0,1,0,0,1
+LORU non-events,6780,0,0,0,1,0,0,1
+LORU non-events,6783,1,0,0,1,0,0,1
+LORU non-events,6802,0,0,0,1,0,0,1
+LORU non-events,6807,1,0,0,1,0,0,1
+LORU non-events,6823,0,0,0,1,0,0,1
+LORU non-events,6824,1,0,0,1,0,0,1
+LORU non-events,6826,0,0,0,1,0,0,1
+LORU non-events,6834,1,0,0,1,0,0,1
+LORU non-events,6845,0,0,0,1,0,0,1
+LORU non-events,6863,1,0,0,1,0,0,1
+LORU non-events,6907,0,0,0,1,0,0,1
+LORU non-events,6923,1,0,0,1,0,0,1
+LORU non-events,6947,0,0,0,1,0,0,1
+LORU non-events,6950,1,0,0,1,0,0,1
+LORU non-events,6952,0,0,0,1,0,0,1
+LORU non-events,6956,1,0,0,1,0,0,1
+LORU non-events,6971,0,0,0,1,0,0,1
+LORU non-events,6972,1,0,0,1,0,0,1
+LORU non-events,6989,0,0,0,1,0,0,1
+LORU non-events,6994,1,0,0,1,0,0,1
+LORU non-events,7016,0,0,0,1,0,0,1
+LORU non-events,7028,1,0,1,0,0,1,0
+LORU non-events,7029,0,0,0,1,0,0,1
+LORU non-events,7052,1,0,0,1,0,0,1
+LORU non-events,7053,0,0,0,1,0,0,1
+LORU non-events,7062,1,0,0,1,0,0,1
+LORU non-events,7089,0,0,0,1,0,0,1
+LORU non-events,7115,1,0,0,1,0,0,1
+LORU non-events,7124,0,0,0,1,0,0,1
+LORU non-events,7133,1,0,0,1,0,0,1
+LORU non-events,7147,0,0,1,0,0,1,0
+LORU non-events,7159,1,0,0,1,0,0,1
+LORU non-events,7160,0,0,0,1,0,0,1
+LORU non-events,7185,1,0,0,1,0,0,1
+LORU non-events,7188,0,0,0,1,0,0,1
+LORU non-events,7198,1,0,0,1,0,0,1
+LORU non-events,7225,0,0,0,1,0,0,1
+LORU non-events,7239,1,0,0,1,0,0,1
+LORU non-events,7262,0,0,0,1,0,0,1
+LORU non-events,7269,1,0,0,1,0,0,1
+LORU non-events,7277,0,0,0,1,0,0,1
+LORU non-events,7299,1,0,0,1,0,0,1
+LORU non-events,7305,0,0,0,1,0,0,1
+LORU non-events,7313,1,0,0,1,0,0,1
+LORU non-events,7333,0,0,0,1,0,0,1
+LORU non-events,7334,1,0,0,1,0,0,1
+LORU non-events,7338,0,0,0,1,0,0,1
+LORU non-events,7339,1,0,0,1,0,0,1
+LORU non-events,7344,0,0,0,1,0,0,1
+LORU non-events,7350,1,0,0,1,0,0,1
+LORU non-events,7352,0,0,0,1,0,0,1
+LORU non-events,7354,1,0,0,1,0,0,1
+LORU non-events,7355,0,0,0,1,0,0,1
+LORU non-events,7368,1,0,0,1,0,0,1
+LORU non-events,7410,0,0,0,1,0,0,1
+LORU non-events,7411,1,0,0,1,0,0,1
+LORU non-events,7412,0,0,0,1,0,0,1
+LORU non-events,7417,1,0,0,1,0,0,1
+LORU non-events,7420,0,0,0,1,0,0,1
+LORU non-events,7422,1,1,0,0,1,0,0
+LORU non-events,7450,0,0,0,1,0,0,1
+LORU non-events,7464,1,0,0,1,0,0,1
+LORU non-events,7502,0,0,0,1,0,0,1
+LORU non-events,7512,1,0,0,1,0,0,1
+LORU non-events,7523,0,0,0,1,0,0,1
+LORU non-events,7526,1,0,0,1,0,0,1
+LORU non-events,7532,0,0,0,1,0,0,1
+LORU non-events,7548,1,0,0,1,0,0,1
+LORU non-events,7549,0,0,0,1,0,0,1
+LORU non-events,7566,1,0,0,1,0,0,1
+LORU non-events,7572,0,0,0,1,0,0,1
+LORU non-events,7576,1,0,0,1,0,0,1
+LORU non-events,7579,0,0,0,1,0,0,1
+LORU non-events,7582,1,0,0,1,0,0,1
+LORU non-events,7597,0,0,0,1,0,0,1
+LORU non-events,7599,1,0,0,1,0,0,1
+LORU non-events,7603,0,0,0,1,0,0,1
+LORU non-events,7613,1,0,1,0,0,1,0
+LORU non-events,7635,0,0,0,1,0,0,1
+LORU non-events,7643,1,0,0,1,0,0,1
+LORU non-events,7650,0,0,0,1,0,0,1
+LORU non-events,7652,1,0,0,1,0,0,1
+LORU non-events,7672,0,0,0,1,0,0,1
+LORU non-events,7677,1,0,0,1,0,0,1
+LORU non-events,7687,0,0,0,1,0,0,1
+MASSIVE English queries,61,0,0,0,1,0,0,1
+MASSIVE English queries,63,1,0,0,1,0,0,1
+MASSIVE English queries,508,0,0,0,1,0,0,1
+MASSIVE English queries,796,1,0,0,1,0,0,1
+MASSIVE English queries,861,0,0,0,1,0,0,1
+MASSIVE English queries,862,1,0,0,1,0,0,1
+MASSIVE English queries,1264,0,0,0,1,0,0,1
+MASSIVE English queries,1483,1,0,0,1,0,0,1
+MASSIVE English queries,1635,0,0,0,1,0,0,1
+MASSIVE English queries,1646,1,0,0,1,0,0,1
+MASSIVE English queries,1658,0,0,0,1,0,0,1
+MASSIVE English queries,1862,1,0,0,1,0,0,1
+MASSIVE English queries,2673,0,0,0,1,0,0,1
+MASSIVE English queries,2870,1,0,0,1,0,0,1
+MASSIVE English queries,2957,0,0,0,1,0,0,1
+MASSIVE English queries,3161,1,0,1,0,0,0,1
+MASSIVE English queries,3162,0,0,0,1,0,0,1
+MASSIVE English queries,3702,1,0,1,0,0,1,0
+MASSIVE English queries,3771,0,0,0,1,0,0,1
+MASSIVE English queries,3870,1,0,0,1,0,0,1
+MASSIVE English queries,3884,0,0,0,1,0,0,1
+MASSIVE English queries,3886,1,0,0,1,0,0,1
+MASSIVE English queries,4121,0,0,0,1,0,0,1
+MASSIVE English queries,4130,1,0,0,1,0,0,1
+MASSIVE English queries,4145,0,0,0,1,0,0,1
+MASSIVE English queries,4375,1,0,0,1,0,0,1
+MASSIVE English queries,4673,0,0,0,1,0,0,1
+MASSIVE English queries,4776,1,0,0,1,0,0,1
+MASSIVE English queries,4851,0,0,0,1,0,0,1
+MASSIVE English queries,5006,1,0,0,1,0,0,1
+MASSIVE English queries,5122,0,0,0,1,0,0,1
+MASSIVE English queries,5902,1,0,0,1,0,0,1
+MASSIVE English queries,5974,0,0,0,1,0,0,1
+MASSIVE English queries,6101,1,0,0,1,0,0,1
+MASSIVE English queries,6370,0,0,0,1,0,0,1
+MASSIVE English queries,6722,1,0,0,1,0,0,1
+MASSIVE English queries,6747,0,0,0,1,0,0,1
+MASSIVE English queries,6785,1,0,0,1,0,0,1
+MASSIVE English queries,6801,0,0,1,0,0,0,1
+MASSIVE English queries,6806,1,0,1,0,0,0,1
+MASSIVE English queries,6850,0,0,0,1,0,0,1
+MASSIVE English queries,6860,1,0,0,1,0,0,1
+MASSIVE English queries,6891,0,0,0,1,0,0,1
+MASSIVE English queries,6892,1,0,1,0,0,1,0
+MASSIVE English queries,6909,0,0,0,1,0,0,1
+MASSIVE English queries,6926,1,0,1,0,0,1,0
+MASSIVE English queries,6946,0,0,1,0,0,0,1
+MASSIVE English queries,6967,1,0,0,1,0,0,1
+MASSIVE English queries,6968,0,0,0,1,0,0,1
+MASSIVE English queries,6980,1,0,1,0,0,1,0
+MASSIVE English queries,6992,0,0,0,1,0,0,1
+MASSIVE English queries,7013,1,0,0,1,0,0,1
+MASSIVE English queries,7014,0,0,1,0,0,1,0
+MASSIVE English queries,7111,1,0,0,1,0,0,1
+MASSIVE English queries,7113,0,0,0,1,0,0,1
+MASSIVE English queries,7120,1,0,0,1,0,0,1
+MASSIVE English queries,7141,0,0,0,1,0,0,1
+MASSIVE English queries,7185,1,0,0,1,0,0,1
+MASSIVE English queries,7189,0,0,0,1,0,0,1
+MASSIVE English queries,7219,1,0,0,1,0,0,1
+MASSIVE English queries,7224,0,0,0,1,0,0,1
+MASSIVE English queries,7232,1,0,0,1,0,0,1
+MASSIVE English queries,7266,0,0,0,1,0,0,1
+MASSIVE English queries,7314,1,0,0,1,0,0,1
+MASSIVE English queries,7316,0,0,0,1,0,0,1
+MASSIVE English queries,7319,1,0,0,1,0,0,1
+MASSIVE English queries,7380,0,0,0,1,0,0,1
+MASSIVE English queries,7397,1,0,0,1,0,0,1
+MASSIVE English queries,7467,0,0,1,0,0,1,0
+MASSIVE English queries,7496,1,0,0,1,0,0,1
+MASSIVE English queries,7502,0,0,0,1,0,0,1
+MASSIVE English queries,7503,1,0,1,0,0,1,0
+MASSIVE English queries,7524,0,0,0,1,0,0,1
+MASSIVE English queries,7539,1,0,0,1,0,0,1
+MASSIVE English queries,7569,0,0,0,1,0,0,1
+MASSIVE English queries,7570,1,0,0,1,0,0,1
+MASSIVE English queries,7662,0,0,0,1,0,0,1
+MASSIVE English queries,7690,1,0,0,1,0,0,1
+MASSIVE English queries,7693,0,0,0,1,0,0,1
+MASSIVE English queries,7762,1,0,0,1,0,0,1
+MASSIVE English queries,7777,0,0,0,1,0,0,1
+MASSIVE English queries,7817,1,0,0,1,0,0,1
+MASSIVE English queries,7844,0,0,0,1,0,0,1
+MASSIVE English queries,7879,1,0,0,1,0,0,1
+MASSIVE English queries,7889,0,0,0,1,0,0,1
+MASSIVE English queries,7908,1,0,0,1,0,0,1
+MASSIVE English queries,7927,0,0,0,1,0,0,1
+MASSIVE English queries,7946,1,0,0,1,0,0,1
+MASSIVE English queries,7966,0,0,0,1,0,0,1
+MASSIVE English queries,7975,1,0,0,1,0,0,1
+MASSIVE English queries,7978,0,0,1,0,0,0,1
+MASSIVE English queries,8013,1,0,0,1,0,0,1
+MASSIVE English queries,8029,0,0,0,1,0,0,1
+MASSIVE English queries,8042,1,0,0,1,0,0,1
+MASSIVE English queries,8043,0,0,0,1,0,0,1
+MASSIVE English queries,8056,1,0,1,0,0,0,1
+MASSIVE English queries,8058,0,0,0,1,0,0,1
+MASSIVE English queries,8084,1,0,0,1,0,0,1
+MASSIVE English queries,8116,0,0,0,1,0,0,1
+MASSIVE English queries,8119,1,0,0,1,0,0,1
+MASSIVE English queries,8129,0,0,0,1,0,0,1
+MASSIVE English queries,8148,1,0,0,1,0,0,1
+MASSIVE English queries,8150,0,0,0,1,0,0,1
+MASSIVE English queries,8165,1,0,0,1,0,0,1
+MASSIVE English queries,8188,0,0,0,1,0,0,1
+MASSIVE English queries,8230,1,0,1,0,0,0,1
+MASSIVE English queries,8336,0,0,0,1,0,0,1
+MASSIVE English queries,8347,1,0,0,1,0,0,1
+MASSIVE English queries,8404,0,0,0,1,0,0,1
+MASSIVE English queries,8426,1,0,0,1,0,0,1
+MASSIVE English queries,8460,0,0,0,1,0,0,1
+MASSIVE English queries,8461,1,0,0,1,0,0,1
+MASSIVE English queries,8469,0,0,0,1,0,0,1
+MASSIVE English queries,8494,1,0,0,1,0,0,1
+MASSIVE English queries,8496,0,0,0,1,0,0,1
+MASSIVE English queries,8498,1,0,0,1,0,0,1
+MASSIVE English queries,8525,0,0,0,1,0,0,1
+MASSIVE English queries,8559,1,0,0,1,0,0,1
+MASSIVE English queries,8579,0,0,0,1,0,0,1
+MASSIVE English queries,8667,1,0,0,1,0,0,1
+MASSIVE English queries,8672,0,0,0,1,0,0,1
+MASSIVE English queries,8674,1,0,0,1,0,0,1
+MASSIVE English queries,8679,0,0,0,1,0,0,1
+MASSIVE English queries,8681,1,0,0,1,0,0,1
+MASSIVE English queries,8762,0,0,1,0,0,1,0
+MASSIVE English queries,8766,1,0,1,0,0,0,1
+MASSIVE English queries,8767,0,0,0,1,0,0,1
+MASSIVE English queries,8774,1,0,0,1,0,0,1
+MASSIVE English queries,8781,0,0,0,1,0,0,1
+MASSIVE English queries,8782,1,0,0,1,0,0,1
+MASSIVE English queries,8791,0,0,0,1,0,0,1
+MASSIVE English queries,8795,1,0,0,1,0,0,1
+MASSIVE English queries,8824,0,0,0,1,0,0,1
+MASSIVE English queries,8828,1,0,0,1,0,0,1
+MASSIVE English queries,8846,0,0,0,1,0,0,1
+MASSIVE English queries,8904,1,0,0,1,0,0,1
+MASSIVE English queries,8912,0,0,1,0,0,1,0
+MASSIVE English queries,8914,1,0,0,1,0,0,1
+MASSIVE English queries,8916,0,0,0,1,0,0,1
+MASSIVE English queries,8958,1,0,0,1,0,0,1
+MASSIVE English queries,8975,0,0,0,1,0,0,1
+MASSIVE English queries,9011,1,0,0,1,0,0,1
+MASSIVE English queries,9019,0,0,0,1,0,0,1
+MASSIVE English queries,9035,1,0,0,1,0,0,1
+MASSIVE English queries,9061,0,0,0,1,0,0,1
+MASSIVE English queries,9103,1,0,0,1,0,0,1
+MASSIVE English queries,9107,0,0,0,1,0,0,1
+MASSIVE English queries,9116,1,0,0,1,0,0,1
+MASSIVE English queries,9121,0,0,0,1,0,0,1
+MASSIVE English queries,9137,1,0,0,1,0,0,1
+MASSIVE English queries,9149,0,0,0,1,0,0,1
+MASSIVE English queries,9175,1,0,0,1,0,0,1
+MASSIVE English queries,9197,0,0,0,1,0,0,1
+MASSIVE English queries,9198,1,0,0,1,0,0,1
+MASSIVE English queries,10426,0,0,0,1,0,0,1
+MASSIVE English queries,10440,1,0,0,1,0,0,1
+MASSIVE English queries,10451,0,0,0,1,0,0,1
+MASSIVE English queries,10493,1,0,0,1,0,0,1
+MASSIVE English queries,10512,0,0,0,1,0,0,1
+MASSIVE English queries,10534,1,0,0,1,0,0,1
+MASSIVE English queries,10538,0,0,0,1,0,0,1
+MASSIVE English queries,10570,1,0,0,1,0,0,1
+MASSIVE English queries,10571,0,0,0,1,0,0,1
+MASSIVE English queries,10577,1,0,1,0,0,1,0
+MASSIVE English queries,10588,0,0,0,1,0,0,1
+MASSIVE English queries,10667,1,0,0,1,0,0,1
+MASSIVE English queries,10679,0,0,0,1,0,0,1
+MASSIVE English queries,10684,1,0,0,1,0,0,1
+MASSIVE English queries,10699,0,0,0,1,0,0,1
+MASSIVE English queries,10731,1,0,0,1,0,0,1
+MASSIVE English queries,10753,0,0,0,1,0,0,1
+MASSIVE English queries,10757,1,0,0,1,0,0,1
+MASSIVE English queries,10759,0,0,0,1,0,0,1
+MASSIVE English queries,10760,1,0,0,1,0,0,1
+MASSIVE English queries,10776,0,0,0,1,0,0,1
+MASSIVE English queries,10804,1,0,0,1,0,0,1
+MASSIVE English queries,10805,0,0,0,1,0,0,1
+MASSIVE English queries,10832,1,0,0,1,0,0,1
+MASSIVE English queries,10851,0,0,0,1,0,0,1
+MASSIVE English queries,10855,1,0,0,1,0,0,1
+MASSIVE English queries,10868,0,0,0,1,0,0,1
+MASSIVE English queries,10909,1,0,1,0,0,1,0
+MASSIVE English queries,10927,0,0,0,1,0,0,1
+MASSIVE English queries,10931,1,0,0,1,0,0,1
+MASSIVE English queries,10954,0,0,0,1,0,0,1
+MASSIVE English queries,10956,1,0,0,1,0,0,1
+MASSIVE English queries,10957,0,0,0,1,0,0,1
+MASSIVE English queries,10979,1,0,0,1,0,0,1
+MASSIVE English queries,10981,0,0,0,1,0,0,1
+MASSIVE English queries,10999,1,0,0,1,0,0,1
+MASSIVE English queries,11075,0,0,0,1,0,0,1
+MASSIVE English queries,11081,1,0,0,1,0,0,1
+MASSIVE English queries,11107,0,0,0,1,0,0,1
+MASSIVE English queries,11124,1,0,0,1,0,0,1
+MASSIVE English queries,11125,0,0,1,0,0,1,0
+MASSIVE English queries,11154,1,0,0,1,0,0,1
+MASSIVE English queries,11166,0,0,0,1,0,0,1
+MASSIVE English queries,11172,1,0,1,0,0,1,0
+MASSIVE English queries,11174,0,0,0,1,0,0,1
+MASSIVE English queries,11180,1,0,0,1,0,0,1
+MASSIVE English queries,11186,0,0,0,1,0,0,1
+MASSIVE English queries,11189,1,0,0,1,0,0,1
+MASSIVE English queries,11204,0,0,0,1,0,0,1
+MASSIVE English queries,11215,1,0,0,1,0,0,1
+MASSIVE English queries,11250,0,0,1,0,0,1,0
+MASSIVE English queries,11426,1,0,0,1,0,0,1
+MASSIVE English queries,15305,0,0,0,1,0,0,1
+MASSIVE English queries,15792,1,0,0,1,0,0,1
+MASSIVE romanized queries,61,0,0,0,1,0,0,1
+MASSIVE romanized queries,63,1,0,1,0,0,1,0
+MASSIVE romanized queries,508,0,0,0,1,0,0,1
+MASSIVE romanized queries,861,1,0,0,1,0,0,1
+MASSIVE romanized queries,1264,0,0,0,1,0,0,1
+MASSIVE romanized queries,1483,1,0,0,1,0,0,1
+MASSIVE romanized queries,1635,0,0,0,1,0,0,1
+MASSIVE romanized queries,1646,1,0,0,1,0,0,1
+MASSIVE romanized queries,1658,0,0,0,1,0,0,1
+MASSIVE romanized queries,2673,1,0,0,1,0,0,1
+MASSIVE romanized queries,2870,0,0,1,0,0,1,0
+MASSIVE romanized queries,2957,1,0,0,1,0,0,1
+MASSIVE romanized queries,3161,0,0,0,1,0,0,1
+MASSIVE romanized queries,3162,1,0,1,0,0,1,0
+MASSIVE romanized queries,3702,0,0,0,1,0,0,1
+MASSIVE romanized queries,3771,1,0,1,0,0,1,0
+MASSIVE romanized queries,3884,0,0,0,1,0,0,1
+MASSIVE romanized queries,3886,1,0,0,1,0,0,1
+MASSIVE romanized queries,4121,0,0,0,1,0,0,1
+MASSIVE romanized queries,4145,1,0,0,1,0,0,1
+MASSIVE romanized queries,4375,0,0,0,1,0,0,1
+MASSIVE romanized queries,4673,1,0,0,1,0,0,1
+MASSIVE romanized queries,4776,0,0,1,0,0,1,0
+MASSIVE romanized queries,4851,1,0,0,1,0,0,1
+MASSIVE romanized queries,5902,0,0,0,1,0,0,1
+MASSIVE romanized queries,6101,1,0,0,1,0,0,1
+MASSIVE romanized queries,6370,0,0,1,0,0,1,0
+MASSIVE romanized queries,6722,1,0,0,1,0,0,1
+MASSIVE romanized queries,6747,0,0,1,0,0,1,0
+MASSIVE romanized queries,6801,1,0,1,0,0,1,0
+MASSIVE romanized queries,6806,0,0,1,0,0,1,0
+MASSIVE romanized queries,6850,1,0,0,1,0,0,1
+MASSIVE romanized queries,6860,0,0,0,1,0,0,1
+MASSIVE romanized queries,6892,1,0,0,1,0,0,1
+MASSIVE romanized queries,6909,0,0,0,1,0,0,1
+MASSIVE romanized queries,6926,1,0,0,1,0,0,1
+MASSIVE romanized queries,6946,0,0,0,1,0,0,1
+MASSIVE romanized queries,6968,1,0,1,0,0,1,0
+MASSIVE romanized queries,6980,0,0,1,0,0,1,0
+MASSIVE romanized queries,6992,1,0,0,1,0,0,1
+MASSIVE romanized queries,7013,0,0,0,1,0,0,1
+MASSIVE romanized queries,7014,1,0,1,0,0,1,0
+MASSIVE romanized queries,7111,0,0,0,1,0,0,1
+MASSIVE romanized queries,7141,1,0,0,1,0,0,1
+MASSIVE romanized queries,7185,0,0,0,1,0,0,1
+MASSIVE romanized queries,7189,1,0,0,1,0,0,1
+MASSIVE romanized queries,7224,0,0,0,1,0,0,1
+MASSIVE romanized queries,7232,1,0,0,1,0,0,1
+MASSIVE romanized queries,7266,0,0,0,1,0,0,1
+MASSIVE romanized queries,7314,1,0,0,1,0,0,1
+MASSIVE romanized queries,7316,0,0,0,1,0,0,1
+MASSIVE romanized queries,7319,1,0,0,1,0,0,1
+MASSIVE romanized queries,7397,0,0,0,1,0,0,1
+MASSIVE romanized queries,7467,1,0,1,0,0,1,0
+MASSIVE romanized queries,7496,0,0,0,1,0,0,1
+MASSIVE romanized queries,7503,1,0,1,0,0,1,0
+MASSIVE romanized queries,7539,0,0,0,1,0,0,1
+MASSIVE romanized queries,7569,1,0,0,1,0,0,1
+MASSIVE romanized queries,7613,0,0,0,1,0,0,1
+MASSIVE romanized queries,7662,1,0,0,1,0,0,1
+MASSIVE romanized queries,7690,0,0,0,1,0,0,1
+MASSIVE romanized queries,7693,1,0,0,1,0,0,1
+MASSIVE romanized queries,7762,0,0,0,1,0,0,1
+MASSIVE romanized queries,7777,1,0,0,1,0,0,1
+MASSIVE romanized queries,7817,0,0,0,1,0,0,1
+MASSIVE romanized queries,7879,1,0,0,1,0,0,1
+MASSIVE romanized queries,7889,0,0,0,1,0,0,1
+MASSIVE romanized queries,7908,1,0,0,1,0,0,1
+MASSIVE romanized queries,7927,0,0,0,1,0,0,1
+MASSIVE romanized queries,7946,1,0,0,1,0,0,1
+MASSIVE romanized queries,8013,0,0,1,0,0,1,0
+MASSIVE romanized queries,8029,1,0,0,1,0,0,1
+MASSIVE romanized queries,8042,0,0,0,1,0,0,1
+MASSIVE romanized queries,8043,1,0,0,1,0,0,1
+MASSIVE romanized queries,8044,0,0,0,1,0,0,1
+MASSIVE romanized queries,8084,1,0,0,1,0,0,1
+MASSIVE romanized queries,8119,0,0,0,1,0,0,1
+MASSIVE romanized queries,8129,1,0,0,1,0,0,1
+MASSIVE romanized queries,8150,0,0,0,1,0,0,1
+MASSIVE romanized queries,8188,1,0,0,1,0,0,1
+MASSIVE romanized queries,8336,0,0,0,1,0,0,1
+MASSIVE romanized queries,8347,1,0,0,1,0,0,1
+MASSIVE romanized queries,8404,0,0,0,1,0,0,1
+MASSIVE romanized queries,8426,1,0,1,0,0,1,0
+MASSIVE romanized queries,8460,0,0,1,0,0,1,0
+MASSIVE romanized queries,8461,1,0,0,1,0,0,1
+MASSIVE romanized queries,8469,0,0,0,1,0,0,1
+MASSIVE romanized queries,8494,1,0,0,1,0,0,1
+MASSIVE romanized queries,8496,0,0,1,0,0,1,0
+MASSIVE romanized queries,8525,1,0,0,1,0,0,1
+MASSIVE romanized queries,8674,0,0,0,1,0,0,1
+MASSIVE romanized queries,8681,1,0,0,1,0,0,1
+MASSIVE romanized queries,8762,0,0,1,0,0,1,0
+MASSIVE romanized queries,8766,1,0,0,1,0,0,1
+MASSIVE romanized queries,8767,0,0,0,1,0,0,1
+MASSIVE romanized queries,8774,1,0,0,1,0,0,1
+MASSIVE romanized queries,8781,0,0,0,1,0,0,1
+MASSIVE romanized queries,8782,1,0,0,1,0,0,1
+MASSIVE romanized queries,8791,0,0,0,1,0,0,1
+MASSIVE romanized queries,8795,1,0,0,1,0,0,1
+MASSIVE romanized queries,8824,0,0,0,1,0,0,1
+MASSIVE romanized queries,8828,1,0,0,1,0,0,1
+MASSIVE romanized queries,8846,0,0,0,1,0,0,1
+MASSIVE romanized queries,8904,1,0,0,1,0,0,1
+MASSIVE romanized queries,8912,0,0,1,0,0,1,0
+MASSIVE romanized queries,8914,1,0,0,1,0,0,1
+MASSIVE romanized queries,8916,0,0,0,1,0,0,1
+MASSIVE romanized queries,8958,1,0,0,1,0,0,1
+MASSIVE romanized queries,8975,0,0,0,1,0,0,1
+MASSIVE romanized queries,9019,1,0,0,1,0,0,1
+MASSIVE romanized queries,9061,0,0,0,1,0,0,1
+MASSIVE romanized queries,9103,1,0,0,1,0,0,1
+MASSIVE romanized queries,9116,0,0,0,1,0,0,1
+MASSIVE romanized queries,9149,1,0,0,1,0,0,1
+MASSIVE romanized queries,9175,0,0,0,1,0,0,1
+MASSIVE romanized queries,9197,1,0,0,1,0,0,1
+MASSIVE romanized queries,9198,0,0,0,1,0,0,1
+MASSIVE romanized queries,10440,1,0,0,1,0,0,1
+MASSIVE romanized queries,10451,0,0,0,1,0,0,1
+MASSIVE romanized queries,10534,1,0,0,1,0,0,1
+MASSIVE romanized queries,10538,0,0,0,1,0,0,1
+MASSIVE romanized queries,10577,1,0,1,0,0,1,0
+MASSIVE romanized queries,10588,0,0,1,0,0,1,0
+MASSIVE romanized queries,10679,1,0,0,1,0,0,1
+MASSIVE romanized queries,10699,0,0,1,0,0,1,0
+MASSIVE romanized queries,10731,1,0,0,1,0,0,1
+MASSIVE romanized queries,10757,0,0,0,1,0,0,1
+MASSIVE romanized queries,10759,1,0,1,0,0,1,0
+MASSIVE romanized queries,10804,0,0,0,1,0,0,1
+MASSIVE romanized queries,10805,1,0,1,0,0,1,0
+MASSIVE romanized queries,10832,0,0,0,1,0,0,1
+MASSIVE romanized queries,10851,1,0,0,1,0,0,1
+MASSIVE romanized queries,10855,0,0,0,1,0,0,1
+MASSIVE romanized queries,10868,1,0,0,1,0,0,1
+MASSIVE romanized queries,10909,0,1,0,0,1,0,0
+MASSIVE romanized queries,10931,1,0,0,1,0,0,1
+MASSIVE romanized queries,10957,0,0,1,0,0,1,0
+MASSIVE romanized queries,10979,1,0,0,1,0,0,1
+MASSIVE romanized queries,10981,0,0,1,0,0,1,0
+MASSIVE romanized queries,11075,1,0,1,0,0,1,0
+MASSIVE romanized queries,11081,0,0,0,1,0,0,1
+MASSIVE romanized queries,11107,1,0,0,1,0,0,1
+MASSIVE romanized queries,11124,0,0,0,1,0,0,1
+MASSIVE romanized queries,11154,1,0,0,1,0,0,1
+MASSIVE romanized queries,11166,0,0,0,1,0,0,1
+MASSIVE romanized queries,11172,1,0,1,0,0,1,0
+MASSIVE romanized queries,11180,0,0,0,1,0,0,1
+MASSIVE romanized queries,11189,1,0,0,1,0,0,1
+MASSIVE romanized queries,11204,0,0,0,1,0,0,1
+MASSIVE romanized queries,11215,1,0,0,1,0,0,1
+MASSIVE romanized queries,11250,0,0,1,0,0,1,0
+MASSIVE romanized queries,15792,1,0,0,1,0,0,1

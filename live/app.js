@@ -7,14 +7,14 @@ const offline=Boolean(window.REPLAYS), {samples,study}=window.EXPERIMENT;
 const days={MON:'Monday',TUE:'Tuesday',WED:'Wednesday',THU:'Thursday',FRI:'Friday',SAT:'Saturday',SUN:'Sunday'};
 const verbs={CREATE:'New task',CANCEL:'Cancel',REASSIGN:'Reassign',SET_DEADLINE:'Deadline',NONE:'No change'};
 const statusLabel={RESOLVED:'Applied',UNRESOLVED:'Needs review',IGNORED:'No change'};
-const models={plus:'PlanTrace 07+',seven:'PlanTrace 07',latest:'PlanTrace 05',updated:'PlanTrace 04',first:'PlanTrace 03'};
+const models={eight:'PlanTrace 08',plus:'PlanTrace 07+',seven:'PlanTrace 07',latest:'PlanTrace 05',updated:'PlanTrace 04',first:'PlanTrace 03'};
 const methods={State:'Current board',Text:'Text matching',Recency:'Title or latest'};
 const mid=i=>'m'+String(i).padStart(2,'0'),mark=(attr,key)=>all('[data-'+attr+']').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset[attr]===key)));
 const btn=(id,icon,title,cl='soft')=>'<button class="btn '+cl+'" id="'+id+'">'+ico(icon,16)+title+'</button>';
 const cap=s=>s?s[0].toUpperCase()+s.slice(1):'';
 const toList=a=>a.map(([speaker,text])=>({speaker,text}));
 const opts=(o,key)=>Object.entries(o).map(([v,t])=>'<option value="'+esc(v)+'" '+(v===key?'selected':'')+'>'+esc(t)+'</option>').join('');
-let scene='kickoff',title='',messages=[],people=[],turn=0,selected=0,pred=null,board=[],oldBoard=[],version='plus',method='State',view='cards',playing=false,timer=0,request=0,tab='lab',available=[],toastId=0,backup=null,comparing=0,loading=false;
+let scene='kickoff',title='',messages=[],people=[],turn=0,selected=0,pred=null,board=[],oldBoard=[],version='eight',method='State',view='cards',playing=false,timer=0,request=0,tab='lab',available=[],toastId=0,backup=null,comparing=0,loading=false;
 const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
 function toast(text){$('toast').textContent=text;hide('toast',false);clearTimeout(toastId);toastId=setTimeout(()=>hide('toast'),3700)}
 function popup(name,body,wide=false){
@@ -41,7 +41,7 @@ function openTab(key){
  if(key==='lab'&&!messages.length){preset('kickoff');return}
  for(const b of all('[data-tab]')){const on=b.dataset.tab===key;b.setAttribute('aria-current',on?'page':'false');hide(b.dataset.tab,!on);if(on){$('where').textContent=b.textContent;document.title='PlanTrace · '+b.textContent}}
  if(key==='guide'){if(!walkRun)loadGuide(story,step);else renderWalk(false)}
- if(key==='lab7')render07();if(key==='library')library();if(key==='charts'){summaryResults()}if(key==='files')renderFiles();if(key==='study')reviewPage();
+ if(key==='field8')render08();if(key==='lab7')render07();if(key==='library')library();if(key==='charts'){summaryResults()}if(key==='files')renderFiles();if(key==='study')reviewPage();
  if(key==='lab'&&pred)show(false);
  animate($(key));window.scrollTo(0,0)
 }
@@ -133,7 +133,7 @@ function show(anim=true){
  return '<button class="line '+(i>=turn?'future':'')+'" data-msg="'+(i+1)+'">'+avatar(speaker)+'<span class="bubble"><span class="lineHead"><b>'+esc(speaker)+'</b>'+stamp(e)+(labels.length>1?'<small class="extra">+'+(labels.length-1)+'</small>':'')+'<small>'+mid(i+1).toUpperCase()+'</small></span>'+esc(text)+'</span></button>'
  }).join(''));$('feed').scrollTop=prev;
  all('[data-msg]').forEach(b=>b.onclick=()=>{stop();focus(+b.dataset.msg)});
- renderBoard(anim);focus(selected);player();assist07();
+ renderBoard(anim);focus(selected);player();assist07();hide('guard8',version!=='eight');$('to8').onclick=()=>openTab('field8');
  const deltaRow=$('board').querySelector('.changedRow');
  if(deltaRow&&$('board').scrollHeight>$('board').clientHeight){
  const bx=$('board'),top=deltaRow.getBoundingClientRect().top-bx.getBoundingClientRect().top;
@@ -213,7 +213,7 @@ function snapshot(b){
 }
 function compare(){
  if(!pred)return;
- const alt=version==='latest'?'updated':'latest';
+ const alt=version==='eight'?'plus':version==='latest'?'updated':'latest';
  popup('Compare trackers','<p>'+(Object.keys(choices07).length?'Your side includes reviewer choices. ':'')+'Same messages through turn '+turn+'. The left side uses your current settings. Change the right side to test an alternative.</p><div class="twins"><div><div class="choiceTitle">'+models[version]+' · '+methods[method]+'</div>'+snapshot(board)+'</div><div><div class="comparisonChoice"><select id="alt" aria-label="Comparison tracker">'+opts(models,alt)+'</select><select id="altLink" aria-label="Comparison linker">'+opts(methods,method)+'</select></div><div id="opponent"></div></div></div><div id="contrast" class="callout" aria-live="polite"></div>',true);
  async function repaint(){
  const token=++comparing;html('opponent','Analyzing…');
@@ -229,7 +229,7 @@ function compare(){
  $('alt').onchange=$('altLink').onchange=repaint;repaint()
 }
 function settings(){
- popup('Model settings','<form id="config"><label>Tracker version<select id="version">'+opts(models,version)+'</select></label><label>Task selection<select id="method">'+opts(methods,method)+'</select></label><p class="muted">07+ checks for indirect handoffs and unrelated cancellations. Both 07 models learn to find new task titles and read common spelling variants. 05 adds rules for short handoffs and unassigned tasks. The current-board linker uses ownership and deadlines. Text matching relies on earlier wording. The last option picks a named task or the most recent one.</p><button class="btn primary">Apply to conversation</button></form>');
+ popup('Model settings','<form id="config"><label>Tracker version<select id="version">'+opts(models,version)+'</select></label><label>Task selection<select id="method">'+opts(methods,method)+'</select></label><p class="muted">08 checks for unrelated events, questions and negation. 07+ checks for indirect handoffs and unrelated cancellations. Both 07 models learn to find new task titles and read common spelling variants. 05 adds rules for short handoffs and unassigned tasks. The current-board linker uses ownership and deadlines. Text matching relies on earlier wording. The last option picks a named task or the most recent one.</p><button class="btn primary">Apply to conversation</button></form>');
  $('config').onsubmit=ev=>{ev.preventDefault();version=$('version').value;method=$('method').value;choices07={};shut();refresh(turn)}
 }
 function download(name,body,mime='application/json'){
@@ -294,7 +294,7 @@ function send(e){
  $('append').onclick=()=>add(messages);$('branch').onclick=()=>add(messages.slice(0,turn));return
  }
  add(messages);
- function add(base){shut();choices07=Object.fromEntries(Object.entries(choices07).filter(([key])=>+key.slice(1,3)<=base.length));launch('',[...base,msg],people,title,true);$('person').value=msg.speaker;setSpeaker()}
+ function add(base,confirmed=false){if(!confirmed&&version==='eight'&&$('preview8').checked)return preview08(base,msg,()=>add(base,true));shut();choices07=Object.fromEntries(Object.entries(choices07).filter(([key])=>+key.slice(1,3)<=base.length));launch('',[...base,msg],people,title,true);$('person').value=msg.speaker;setSpeaker()}
 }
 function choose(){browseChats()}
 function init(){
@@ -327,8 +327,8 @@ function init(){
  });
  $('privacy').textContent=offline?'Saved examples · Open the Python app for custom messages':'Use fictional messages. Chats stay in memory for this session.';
  if(offline){$('downloadAll').innerHTML=ico('folder',16)+'Project files';$('message').placeholder='Start the app to type new messages';$('message').disabled=true;$('bundle').removeAttribute('download');$('bundle').href='#';$('bundle').onclick=e=>{e.preventDefault();openTab('files')};$('bundle').querySelector('span').textContent='View project files';available=window.BUNDLED||[]}
- else fetch('/available').then(x=>x.json()).then(x=>{available=x;if(tab==="study")reviewPage();if(!x.includes('/PlanTrace-Portfolio.zip')){let a=$('bundle');a.href=x.includes('/PlanTrace-05-Kit.zip')?'/PlanTrace-05-Kit.zip':'/PlanTrace-05-Data.zip';a.querySelector('span').textContent=x.includes('/PlanTrace-05-Kit.zip')?'Download kit':'Evaluation data'}if(x.includes('/PlanTrace-07.zip')){$('bundle').href='/PlanTrace-07.zip';$('bundle').querySelector('span').textContent='Download project 07'} if(tab==='files')renderFiles();syncLinks07();$('downloadAll').innerHTML=ico('download',16)+esc($('bundle').querySelector('span').textContent)}).catch(()=>toast('Downloads are unavailable.'));
- buildGuide();openTab('lab7');
+ else fetch('/available').then(x=>x.json()).then(x=>{available=x;if(tab==="study")reviewPage();if(!x.includes('/PlanTrace-Portfolio.zip')){let a=$('bundle');a.href=x.includes('/PlanTrace-05-Kit.zip')?'/PlanTrace-05-Kit.zip':'/PlanTrace-05-Data.zip';a.querySelector('span').textContent=x.includes('/PlanTrace-05-Kit.zip')?'Download kit':'Evaluation data'}if(x.includes('/PlanTrace-07.zip')){$('bundle').href='/PlanTrace-07.zip';$('bundle').querySelector('span').textContent='Download project 07'} if(x.includes('/PlanTrace-08.zip')){$('bundle').href='/PlanTrace-08.zip';$('bundle').querySelector('span').textContent='Download project 08'} if(tab==='files')renderFiles();syncLinks07();sync08();$('downloadAll').innerHTML=ico('download',16)+esc($('bundle').querySelector('span').textContent)}).catch(()=>toast('Downloads are unavailable.'));
+ buildGuide();openTab('field8');
 }
 /* Classroom examples use the same inference endpoint as a new chat. */
 const catalog=window.EXPERIMENT.catalog, keys=Object.keys(catalog);
@@ -549,7 +549,7 @@ function buildGuide(){
  $('downloadAll').onclick=()=>$('bundle').click();
  $('gBack').onclick=()=>stepTo(step-1);
  $('gNext').onclick=walkNext;
- $('homeMark').onclick=()=>openTab('guide');
+ $('homeMark').onclick=()=>openTab('field8');
  all('[data-dest]').forEach(b=>b.onclick=()=>openTab(b.dataset.dest));
  window.addEventListener('resize',clearTrails,{passive:true});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopWalk()});
@@ -588,7 +588,7 @@ function explain(){
 }
 async function openWalkInLab(){
  const target=step,k=story;
- stopWalk();version=offline?'latest':'plus';method='State';sessionList=lessonsKeys.slice();
+ stopWalk();version=offline?'latest':'eight';method='State';sessionList=lessonsKeys.slice();
  await preset(k);
  if(scene===k&&tab==='lab'&&pred)go(target)
 }

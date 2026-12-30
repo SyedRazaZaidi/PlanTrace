@@ -26,10 +26,10 @@ function try07(){
 function assist07(){
  let box=$('assist07');
  box.hidden=true;
- if(!['plus','seven'].includes(version)||!pred)return;
+ if(!['eight','plus','seven'].includes(version)||!pred)return;
  let ev=pred.events.filter(e=>+e.turn_id.slice(1)<=turn),edits=(pred.transformations||[]).filter(t=>+t.turn_id.slice(1)<=turn).flatMap(t=>t.edits),
  pending=ev.filter(e=>e.options&&!e.human&&!ev.some(b=>b.clarifies===e.turn_id&&b.resolution==='RESOLVED')),
- manual=ev.filter(e=>e.human),last=ev.filter(e=>version==='plus'&&e.resolution==='RESOLVED'&&!e.human&&e.op!=='CREATE'&&e.turn_id===mid(turn));
+ manual=ev.filter(e=>e.human),last=ev.filter(e=>['eight','plus'].includes(version)&&e.resolution==='RESOLVED'&&!e.human&&e.op!=='CREATE'&&e.turn_id===mid(turn));
  const line=(e,ask)=>'<div class="q7"><div><b>'+(ask?'Which task?':'Check this edit')+'</b> · '+esc(verbs[e.op])+' <span>“'+esc(e.raw)+'”</span></div><div class="set7">'+(ask?e.options.map(o=>'<button class="btn primary" data-review="'+e.event_id+'" data-answer="'+o.task_id+'">'+esc(o.title)+' · '+esc(o.owner||o.task_id)+'</button>').join(''):'')+'<button class="btn soft" data-review="'+e.event_id+'" data-answer="skip">'+(ask?'Keep both unchanged'.replace('both ',e.options.length===2?'both ':''):'Reject this edit')+'</button></div></div>';
  box.innerHTML=(edits.length?'<div class="norm7">'+ico('idea',17)+' Read as '+edits.slice(0,6).map(t=>'<span>'+esc(t.from)+' → <b>'+esc(t.to)+'</b></span>').join('')+(edits.length>6?' +'+(edits.length-6):'')+'</div>':'')+
  pending.map(e=>line(e,true)).join('')+last.map(e=>line(e,false)).join('')+(manual.length?'<div class="norm7">'+ico('review')+manual.length+' reviewer choice'+(manual.length===1?'':'s')+' applied in this chat only. <button id="reset07" class="textBtn">Undo all choices</button></div>':'');
@@ -72,10 +72,10 @@ function draw07(){
  '<p class="small7">These examples helped refine 07+. The scores show how well the fixes work on familiar cases.</p></article></div>'+
  '<article class="card7 explore7"><div class="top7"><div><div class="tag7">03 &nbsp; / &nbsp; CASE EXPLORER</div><h2>See the actual decision</h2></div><div class="set7"><select id="filter07" aria-label="Filter cases"></select><button class="btn soft" id="backcase7" aria-label="Previous case">'+ico('left',16)+'</button><button class="btn soft" id="nextcase7" aria-label="Next case">'+ico('arrow',16)+'</button></div></div><div id="case7"></div></article>'+
  '<article class="card7"><div class="tag7">04 &nbsp; / &nbsp; REVIEW CHECK</div><h2>Did it know when to ask?</h2><p>Version 07+ · '+suites07[suite07][0]+' · measured before any human correction</p><div class="stats7">'+[[current.tp+' / '+current.ask,'Necessary reviews flagged'],[current.review-current.tp,'Unnecessary reviews'],[current.unsafe,'Edits when review was required'],[current.p95+' ms','95th percentile per chat']].map(([a,b])=>'<div><b>'+a+'</b>'+b+'</div>').join('')+'</div><p>Timing depends on the machine. All examples are scripted. A human evaluation is still needed.</p></article>'+
- '<div class="bottom7"><a href="/07_PlanTrace.ipynb" download>Notebook 07 ↓</a><a href="/PlanTrace-07-Data.zip" download>Colab inputs ↓</a><a href="/06">Lab 06 ↗</a><a id="back07" href="/backups">Previous backup ↗</a></div>');
+ '<div class="bottom7"><button id="history7">Earlier results ↗</button><a href="/07_PlanTrace.ipynb" download>Notebook 07 ↓</a><a href="/PlanTrace-07-Data.zip" download>Colab inputs ↓</a><a href="/06">Lab 06 ↗</a><a id="back07" href="/backups">Previous backup ↗</a></div>');
  syncLinks07();
  if($('miss07'))$('miss07').onclick=()=>{filter07='miss';cursor07=0;cases07();document.querySelector('.explore7').scrollIntoView({block:'start',behavior:motion.matches?'instant':'smooth'})};
- $('try07').onclick=try07;$('walk07').onclick=()=>openTab('guide');$('print07').onclick=()=>window.print();
+ $('history7').onclick=()=>openTab('charts');$('try07').onclick=try07;$('walk07').onclick=()=>openTab('guide');$('print07').onclick=()=>window.print();
  $('suite07').onchange=e=>{suite07=e.target.value;reset7()};$('base07').onchange=e=>{base07=e.target.value;reset7()};
  $('metric07').onchange=e=>{metric07=e.target.value;reset7()};
  function reset7(){cursor07=0;filter07='fixed';draw07()}

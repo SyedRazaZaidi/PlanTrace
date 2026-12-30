@@ -1,0 +1,22 @@
+{
+  "original_sha256": {
+    "loru": "957e23dad5b7d98cc8285ff339c6f585fdb292d418cf549a61872ed349315bbf",
+    "en-US": "c418da9a5f3a7425b5cf44941bcea032a31040dbda2da85e0dd9323785c7731e",
+    "ur-PK": "b65ce087e7ff225f137dd6a2af217e5ce91806b5c69f67299720d49a4a0b0ce4",
+    "clinc": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0"
+  },
+  "filters": {
+    "loru_candidates": 1536,
+    "loru_seen_in_train_dev": 10,
+    "en_candidates": 640,
+    "en_seen_in_train_dev": 6,
+    "ur-Latn-auto_candidates": 640,
+    "ur_missing_lexicon": 208,
+    "ur-Latn-auto_seen_in_train_dev": 16,
+    "ur-Latn-auto_repeat_or_empty": 2,
+    "clinc_candidates": 270
+  },
+  "loru_train_ids": 6145,
+  "massive_train_ids": 2595,
+  "training_fingerprints": 11871
+}

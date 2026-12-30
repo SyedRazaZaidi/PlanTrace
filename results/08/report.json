@@ -1,0 +1,227 @@
+{
+  "components": {
+    "Roman Urdu events": {
+      "n": 1526,
+      "correct": 1476,
+      "matrix": [
+        [
+          752,
+          37
+        ],
+        [
+          13,
+          724
+        ]
+      ],
+      "classes": [
+        "0",
+        "1"
+      ],
+      "f1": 0.9672235653544066,
+      "baseline": 737,
+      "prior": "1"
+    },
+    "English actions": {
+      "n": 634,
+      "correct": 594,
+      "matrix": [
+        [
+          272,
+          14,
+          3
+        ],
+        [
+          14,
+          192,
+          2
+        ],
+        [
+          2,
+          5,
+          130
+        ]
+      ],
+      "classes": [
+        "set",
+        "query",
+        "remove"
+      ],
+      "f1": 0.9383859196735614,
+      "baseline": 289,
+      "prior": "set"
+    },
+    "Romanized actions": {
+      "n": 414,
+      "correct": 386,
+      "matrix": [
+        [
+          145,
+          14,
+          2
+        ],
+        [
+          8,
+          143,
+          1
+        ],
+        [
+          0,
+          3,
+          98
+        ]
+      ],
+      "classes": [
+        "set",
+        "query",
+        "remove"
+      ],
+      "f1": 0.9368435251168429,
+      "baseline": 161,
+      "prior": "set"
+    }
+  },
+  "new_chats": {
+    "English": {
+      "old": {
+        "strict": 22,
+        "board": 23,
+        "ask": 5,
+        "unsafe": 0,
+        "matched": 22,
+        "n": 24
+      },
+      "new": {
+        "strict": 24,
+        "board": 24,
+        "ask": 4,
+        "unsafe": 0,
+        "matched": 24,
+        "n": 24
+      }
+    },
+    "Roman Urdu": {
+      "old": {
+        "strict": 21,
+        "board": 21,
+        "ask": 4,
+        "unsafe": 0,
+        "matched": 21,
+        "n": 24
+      },
+      "new": {
+        "strict": 24,
+        "board": 24,
+        "ask": 4,
+        "unsafe": 0,
+        "matched": 24,
+        "n": 24
+      }
+    },
+    "Both": {
+      "old": {
+        "strict": 43,
+        "board": 44,
+        "ask": 9,
+        "unsafe": 0,
+        "matched": 43,
+        "n": 48
+      },
+      "new": {
+        "strict": 48,
+        "board": 48,
+        "ask": 8,
+        "unsafe": 0,
+        "matched": 48,
+        "n": 48
+      }
+    }
+  },
+  "earlier": {
+    "varied": {
+      "n": 48,
+      "old": 48,
+      "new": 48,
+      "lost": 0
+    },
+    "spelling": {
+      "n": 288,
+      "old": 288,
+      "new": 288,
+      "lost": 0
+    },
+    "fresh": {
+      "n": 96,
+      "old": 96,
+      "new": 96,
+      "lost": 0
+    },
+    "stress": {
+      "n": 36,
+      "old": 36,
+      "new": 36,
+      "lost": 0
+    },
+    "check": {
+      "n": 84,
+      "old": 84,
+      "new": 84,
+      "lost": 0
+    },
+    "en": {
+      "n": 144,
+      "old": 144,
+      "new": 144,
+      "lost": 0
+    },
+    "roman_urdu": {
+      "n": 144,
+      "old": 144,
+      "new": 144,
+      "lost": 0
+    },
+    "followup": {
+      "n": 48,
+      "old": 47,
+      "new": 48,
+      "lost": 0
+    }
+  },
+  "controls": {
+    "CLINC information": {
+      "n": 270,
+      "old_edit": 0,
+      "old_ask": 16,
+      "old_quiet": 254,
+      "new_edit": 0,
+      "new_ask": 15,
+      "new_quiet": 255
+    },
+    "LORU non-events": {
+      "n": 789,
+      "old_edit": 8,
+      "old_ask": 23,
+      "old_quiet": 758,
+      "new_edit": 8,
+      "new_ask": 22,
+      "new_quiet": 759
+    },
+    "MASSIVE English queries": {
+      "n": 208,
+      "old_edit": 0,
+      "old_ask": 22,
+      "old_quiet": 186,
+      "new_edit": 0,
+      "new_ask": 14,
+      "new_quiet": 194
+    },
+    "MASSIVE romanized queries": {
+      "n": 152,
+      "old_edit": 1,
+      "old_ask": 30,
+      "old_quiet": 121,
+      "new_edit": 1,
+      "new_ask": 30,
+      "new_quiet": 121
+    }
+  }
+}

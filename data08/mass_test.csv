@@ -1,0 +1,1049 @@
+id,lang,text,y,intent
+0,en,wake me up at five am this week,set,alarm_set
+59,en,cancel my seven am alarm,remove,alarm_remove
+61,en,what alarms i have set,query,alarm_query
+63,en,tell me about my alarms,query,alarm_query
+174,en,set wake up thursday seven am,set,alarm_set
+201,en,delete the alarm i just set,remove,alarm_remove
+399,en,remove the first alarm,remove,alarm_remove
+508,en,what alarms are set,query,alarm_query
+533,en,set an alarm for nine am,set,alarm_set
+560,en,turn off eight am alarm,remove,alarm_remove
+612,en,please ring the wake up alarm at eight am next saturday,set,alarm_set
+796,en,confirm my alarm settings,query,alarm_query
+861,en,my set alarms,query,alarm_query
+862,en,alarm settings,query,alarm_query
+884,en,set alarm for eight am,set,alarm_set
+920,en,please remove my alarm,remove,alarm_remove
+939,en,set my alarm for seven am,set,alarm_set
+940,en,turn my morning alarm on,set,alarm_set
+1205,en,disable alarm for three p. m.,remove,alarm_remove
+1264,en,is my alarm set for tomorrow morning,query,alarm_query
+1452,en,remove the alarm for tomorrow,remove,alarm_remove
+1454,en,set the alarm off,remove,alarm_remove
+1483,en,what alarms did i set,query,alarm_query
+1635,en,what times do my alarms go off,query,alarm_query
+1646,en,are there any alarms going off today,query,alarm_query
+1658,en,i want to see all set alarms,query,alarm_query
+1675,en,remove tuesday alarm of nine am,remove,alarm_remove
+1719,en,set alarm of only monday morning six am,set,alarm_set
+1774,en,turn off the alarm,remove,alarm_remove
+1862,en,when does my alarm go off,query,alarm_query
+1913,en,wake me up at five am,set,alarm_set
+1982,en,set alarm at six thirty am,set,alarm_set
+2134,en,wake me up,set,alarm_set
+2166,en,set an alarm for tomorrow at six in the morning,set,alarm_set
+2167,en,get me up in half an hour,set,alarm_set
+2168,en,turn off my alarm,remove,alarm_remove
+2334,en,add an alarm for tomorrow morning at six am,set,alarm_set
+2564,en,please set the alarm for next friday at six thirty am,set,alarm_set
+2673,en,did i remember to set a reminder alarm for my next doctor's appointment,query,alarm_query
+2870,en,olly tell me my alarms,query,alarm_query
+2957,en,is there an alarm for ten am,query,alarm_query
+2983,en,remove set alarm,remove,alarm_remove
+2985,en,cancel alarm,remove,alarm_remove
+3161,en,do i have any alarms set for six am tomorrow,query,alarm_query
+3162,en,show me my alarms i have set,query,alarm_query
+3212,en,remind me to do something then,set,calendar_set
+3213,en,set a new alarm for that time,set,alarm_set
+3398,en,please set my alarm for five p. m.,set,alarm_set
+3435,en,remove the latest alarm,remove,alarm_remove
+3600,en,remind me after ten minutes,set,calendar_set
+3694,en,i need an alarm set for five hundred and thirty am tomorrow,set,alarm_set
+3695,en,i want an alarm for three today,set,alarm_set
+3702,en,olly do i have an alarm set for tomorrow,query,alarm_query
+3761,en,get me up at eight am,set,alarm_set
+3771,en,tell me about alarms,query,alarm_query
+3829,en,please remove the alarm that is set for weekdays at nine,remove,alarm_remove
+3870,en,what is the wake up time for my alarm i have set for the flight this weekend,query,alarm_query
+3884,en,list current set alarms,query,alarm_query
+3886,en,any alarms currently listed,query,alarm_query
+3986,en,set an alarm at six am,set,alarm_set
+4017,en,get rid of my current alarms,remove,alarm_remove
+4081,en,i want to set an alarm when i'm driving home tomorrow to remember to stop at the store and get food,set,alarm_set
+4121,en,what time have you set the alarm,query,alarm_query
+4130,en,is my reminder alarm set for dance class,query,alarm_query
+4145,en,what alarms did i set today,query,alarm_query
+4319,en,i need to get up at ten tomorrow,set,alarm_set
+4375,en,review all alarms,query,alarm_query
+4589,en,set a notification for sports game,set,calendar_set
+4601,en,tell me when it is five p. m.,set,alarm_set
+4654,en,set an alarm for six thirty am,set,alarm_set
+4673,en,please list all my alarms,query,alarm_query
+4712,en,do not wake me up tomorrow,remove,alarm_remove
+4776,en,please tell me what alarms are on,query,alarm_query
+4848,en,wake me up in thirty minutes,set,alarm_set
+4851,en,is my alarm set,query,alarm_query
+4890,en,set notifications on the current weather disasters in america,set,calendar_set
+4921,en,turn off my first alarm,remove,alarm_remove
+4930,en,turn on an alarm for three thirty p. m. today,set,alarm_set
+5006,en,what times are my alarms set for,query,alarm_query
+5043,en,set my alarm for twelve p. m.,set,alarm_set
+5051,en,make a new alarm,set,alarm_set
+5082,en,new alarm for six am,set,alarm_set
+5103,en,olly cancel all soccer practice alarms,remove,alarm_remove
+5116,en,i don't want any alarms,remove,alarm_remove
+5122,en,check if default alarm is set,query,alarm_query
+5292,en,fix alarm,set,alarm_set
+5365,en,set alarm six am,set,alarm_set
+5475,en,i need you to get me up at six am,set,alarm_set
+5568,en,set alarm at nine am on next sunday,set,alarm_set
+5623,en,alarm ten am,set,alarm_set
+5635,en,ensure i have to get up at six in morning,set,alarm_set
+5902,en,check if alarm is set for six am,query,alarm_query
+5974,en,did i set an alarm to have tablets in the noon,query,alarm_query
+6083,en,create an alarm for today at ten am,set,alarm_set
+6101,en,are there any alarms currently set,query,alarm_query
+6162,en,delete alarm,remove,alarm_remove
+6370,en,what's my upcoming week look like,query,calendar_query
+6539,en,mark today as the start of my diet,set,calendar_set
+6713,en,cancel business meeting on wednesday,remove,calendar_remove
+6722,en,is there anything i should be reminded about,query,calendar_query
+6725,en,remind me about my schedule for the afternoon,set,calendar_set
+6726,en,cancel next meeting,remove,calendar_remove
+6732,en,add meeting reminder for sunday with my parents in law,set,calendar_set
+6744,en,put meeting with pawel for tomorrow ten am,set,calendar_set
+6746,en,set first week of june as holiday in my calendar,set,calendar_set
+6747,en,how many reminders do i have,query,calendar_query
+6755,en,please clean my calendar,remove,calendar_remove
+6761,en,remove from my calendar meeting at nine am,remove,calendar_remove
+6764,en,remind me to wash the windows,set,calendar_set
+6774,en,set an event for friday,set,calendar_set
+6785,en,what is my next reminder,query,calendar_query
+6789,en,set meeting with joanna on saturday four p. m.,set,calendar_set
+6798,en,remove my next event,remove,calendar_remove
+6801,en,show me my meetings this friday,query,calendar_query
+6806,en,show me my calendar event this friday afternoon,query,calendar_query
+6815,en,remind me my mom's birthday a week before,set,calendar_set
+6819,en,olly there's a good band playing tonight at nine at jazz bar i want to go,set,calendar_set
+6836,en,remind me about the meeting tomorrow at six,set,calendar_set
+6850,en,list out my schedule today,query,calendar_query
+6856,en,give me a reminder notification on tomorrow's meeting at ten am,set,calendar_set
+6860,en,is there any upcoming events,query,calendar_query
+6865,en,set up a notification about tomorrow's meeting at ten,set,calendar_set
+6878,en,schedule a meeting with the accounting department on two thirty p. m. on friday,set,calendar_set
+6891,en,are there morning shows available,query,calendar_query
+6892,en,can you give me the movie schedule,query,calendar_query
+6897,en,remind me to pick up linda at five in the evening on seventh,set,calendar_set
+6901,en,remind me tomorrow at ten am about the meeting,set,calendar_set
+6902,en,set a reminder up next month to get my oil changed,set,calendar_set
+6909,en,what is happening after one and before three p. m.,query,calendar_query
+6918,en,delete events from calendar,remove,calendar_remove
+6923,en,set reminder to print the documents on tuesday morning,set,calendar_set
+6926,en,is it friday,query,calendar_query
+6928,en,erase all the events,remove,calendar_remove
+6936,en,remind me to take my medicine at nine am,set,calendar_set
+6937,en,set reminder for noon to get lunch with boss,set,calendar_set
+6946,en,are there any meetings set for next wednesday,query,calendar_query
+6958,en,make sure there is no events on my calendar,remove,calendar_remove
+6959,en,remind me about my meeting an hour before it begins,set,calendar_set
+6962,en,can i know what i have to do the next saturday at six p. m.,set,calendar_set
+6964,en,can you remind my next meeting with my boss one hour before it will happen,set,calendar_set
+6967,en,can you check the facts on this issue,query,calendar_query
+6968,en,i need to confirm all meetings for today can the invite person,query,calendar_query
+6973,en,add a reminder of a conference for tomorrow in new york,set,calendar_set
+6974,en,i have a function at washington tomorrow remind it,set,calendar_set
+6980,en,give me to do list,query,calendar_query
+6992,en,show future events,query,calendar_query
+6994,en,remind me at,set,calendar_set
+6997,en,remove succeeding event,remove,calendar_remove
+7000,en,new event,set,calendar_set
+7004,en,add a reminder to my calendar every year on this date,set,calendar_set
+7013,en,when is the event going to start,query,calendar_query
+7014,en,give me the schedule for today's events,query,calendar_query
+7025,en,remove new year from calendar,remove,calendar_remove
+7039,en,set me a meeting next tuesday at eleven am with jesse,set,calendar_set
+7044,en,remind me to start getting ready by five p. m. please,set,calendar_set
+7046,en,add tal meeting on twenty first at seven,set,calendar_set
+7055,en,schedule a meeting with matt at eleven am on thursday,set,calendar_set
+7057,en,schedule a lunch meeting with brent on wednesday at noon,set,calendar_set
+7061,en,give me a reminder twenty four hours before my friday meeting with edg,set,calendar_set
+7073,en,search my calendar for my next event and notify me before it occurs,set,calendar_set
+7080,en,cancel everything on my calendar,remove,calendar_remove
+7087,en,cancel the tomorrow's meeting from my calendar,remove,calendar_remove
+7098,en,add my car payment on the twelfth in my calendar,set,calendar_set
+7100,en,remind me the day before my car is due,set,calendar_set
+7111,en,what time is my doctor appointment on march thirty first,query,calendar_query
+7113,en,will there any events downtown this weekend,query,calendar_query
+7117,en,get rid of the events on the nineteenth from my calendar,remove,calendar_remove
+7120,en,what's my schedule like today,query,calendar_query
+7122,en,could you repeat this event,set,calendar_set
+7140,en,set a reminder to notify me one hour before lunch meeting,set,calendar_set
+7141,en,is this program is scheduled,query,calendar_query
+7151,en,for every odd numbered sunday set a reminder for,set,calendar_set
+7152,en,set lunch every day at twelve thirty,set,calendar_set
+7161,en,remind this event in future,set,calendar_set
+7170,en,it's my mother's birthday today send me a notification every year on this date,set,calendar_set
+7181,en,wake me at six am thursday so i have time for the meeting,set,calendar_set
+7185,en,when is my next appointment with doctor smith,query,calendar_query
+7189,en,do i have anything planned,query,calendar_query
+7194,en,i am having a meeting on tomorrow set it,set,calendar_set
+7196,en,remind me the meeting with allen on fifteenth march,set,calendar_set
+7199,en,set a notification for three two and one hours before next week's english final,set,calendar_set
+7209,en,can you remind me to take the garbage out on tuesday,set,calendar_set
+7219,en,did you place the reminder about the meeting for tomorrow,query,calendar_query
+7224,en,where is the venue in which the marriage of tom is going to take place,query,calendar_query
+7232,en,what are the events next week,query,calendar_query
+7257,en,please remind me to call mom in half an hour,set,calendar_set
+7258,en,remind me to send email to boss after one hour,set,calendar_set
+7262,en,create a notification reminder for meeting tomorrow,set,calendar_set
+7266,en,what are my pending tasks,query,calendar_query
+7278,en,remind me of rita's birthday twenty four hours in advance,set,calendar_set
+7287,en,remind me about my anniversary in one day advance,set,calendar_set
+7289,en,get rid of all events with jeff,remove,calendar_remove
+7291,en,block one hour from ten tomorrow morning,set,calendar_set
+7292,en,i am unavailable from four to six in the evening tomorrow mark my calendar,set,calendar_set
+7293,en,schedule a one hour appointment for saturday,set,calendar_set
+7294,en,remove the appointment with george adams from my calendar,remove,calendar_remove
+7295,en,please clear my calendar,remove,calendar_remove
+7314,en,what's for today,query,calendar_query
+7316,en,do i have any appointments,query,calendar_query
+7319,en,what is going on today from two four p. m.,query,calendar_query
+7355,en,remind me to check the stew at six o'clock,set,calendar_set
+7380,en,please show today meeting with clients,query,calendar_query
+7397,en,is there any events planned for the next three months,query,calendar_query
+7449,en,please schedule a meeting with this person,set,calendar_set
+7450,en,i need a meeting to be schedule with this person,set,calendar_set
+7455,en,remind me about the party tomorrow,set,calendar_set
+7461,en,invite people to the calendar event,set,calendar_set
+7463,en,inform my group that the new meeting date is tomorrow,set,calendar_set
+7467,en,give me the time of the events,query,calendar_query
+7477,en,remind me on fifth march of every year to arrange wedding anniversary presents,set,calendar_set
+7496,en,do i have appointments today,query,calendar_query
+7499,en,make new schedule for tomorrow meeting,set,calendar_set
+7500,en,can you delete the next event,remove,calendar_remove
+7502,en,what is on the agenda for the four p. m. meeting with joe,query,calendar_query
+7503,en,where in d. c. is that meeting at one p. m. on friday,query,calendar_query
+7520,en,remind me everyday at two p. m. for lunch,set,calendar_set
+7524,en,how much mehta willing to invest in my company in meeting which held today at five hundred and twenty p. m.,query,calendar_query
+7528,en,thirteenth june is a day of election result please set it,set,calendar_set
+7531,en,please add my pay days,set,calendar_set
+7539,en,do i have anything going on,query,calendar_query
+7542,en,please remind me about this tomorrow,set,calendar_set
+7549,en,i want a meeting till three o'clock,set,calendar_set
+7556,en,set my calendar to remind me to buy groceries every friday,set,calendar_set
+7557,en,make a reminder of location a on calendar,set,calendar_set
+7559,en,remind me tonight to pick up my dry cleaning at eight p. m.,set,calendar_set
+7563,en,remind me about the meeting tomorrow one hour before,set,calendar_set
+7565,en,meeting reminder,set,calendar_set
+7567,en,birthday,set,calendar_set
+7569,en,plan for tomorrow,query,calendar_query
+7570,en,what is the plan today,query,calendar_query
+7583,en,buddy adding event in your calendar,set,calendar_set
+7596,en,please schedule a meeting with derrick in haysi at noon,set,calendar_set
+7598,en,please set a meeting to discuss terrorism with fred on the next available meeting day,set,calendar_set
+7606,en,meet with joe tomorrow at three,set,calendar_set
+7609,en,remove meeting reminder for tuesday,remove,calendar_remove
+7628,en,remind me when i am at the library to get a new library card,set,calendar_set
+7654,en,mark april twenty as my brother's birthday,set,calendar_set
+7655,en,add a reminder for april twenty as my bro's birthday,set,calendar_set
+7660,en,cancel all my appointments after three p. m. today and inform me the details,remove,calendar_remove
+7662,en,can you list out my meetings today,query,calendar_query
+7664,en,add a lunch with mike,set,calendar_set
+7666,en,will you mark that i have a meeting with tom at three tomorrow,set,calendar_set
+7680,en,in my calendar delete all of my golf events for the current month,remove,calendar_remove
+7686,en,include mike and jack to festival calendar,set,calendar_set
+7690,en,what do i have coming up,query,calendar_query
+7693,en,do i have anything planned for the twenty first,query,calendar_query
+7697,en,set a reminder for this,set,calendar_set
+7711,en,hey cancel all my other meetings and calls for second march as it is jim's birthday tag it as an event in your calendar,set,calendar_set
+7712,en,hey olly cancel all my other meetings and calls for second march as it is jim's birthday tag it as an event in your calendar,set,calendar_set
+7718,en,hey send a meeting invite to mr. ross for this friday's meeting and block my calendar for friday afternoon,set,calendar_set
+7726,en,i need to something every monday set a reminder for it,set,calendar_set
+7730,en,i need you to mark next monday,set,calendar_set
+7741,en,clear my calendar for saturday,remove,calendar_remove
+7751,en,remind me every monday to take out the trash,set,calendar_set
+7762,en,what reminders do i have,query,calendar_query
+7767,en,add practice to calendar on feb four at king's park at two p. m.,set,calendar_set
+7768,en,please add practice on feb four at king's park at two p. m.,set,calendar_set
+7774,en,add shopping to my calendar for tomorrow,set,calendar_set
+7777,en,do i have an appointment today,query,calendar_query
+7778,en,remind me what i am doing on sunday afternoon,set,calendar_set
+7808,en,remind me i take mom to the hairdresser's thursday at one thousand one hundred am,set,calendar_set
+7817,en,is this true about this date,query,calendar_query
+7820,en,erase all the events in the calendar,remove,calendar_remove
+7836,en,delete all events,remove,calendar_remove
+7843,en,let me know in two hours that i have to leave for my violin lesson that's at four p. m. at musicworkz,set,calendar_set
+7844,en,what reminders did i set,query,calendar_query
+7847,en,alert me when registration opens,set,calendar_set
+7851,en,i have a meeting at noon today,set,calendar_set
+7863,en,remind me to start supper this afternoon at five,set,calendar_set
+7870,en,delete event from calendar,remove,calendar_remove
+7879,en,what are my next three events,query,calendar_query
+7889,en,what time will the soccer match be tonight,query,calendar_query
+7890,en,clear haircut today,remove,calendar_remove
+7891,en,cancel dinner tonight,remove,calendar_remove
+7892,en,delete the next event today,remove,calendar_remove
+7894,en,give me an update on the election in one hour,set,calendar_set
+7902,en,set a meeting between myself and john at two p. m. tomorrow,set,calendar_set
+7908,en,do i need to do anything today,query,calendar_query
+7912,en,alexa remove dinner with mike from my calendar,remove,calendar_remove
+7916,en,remind me to take out the garbage at six p. m.,set,calendar_set
+7918,en,calendar event send invite bill malinda,set,calendar_set
+7919,en,new meeting add bill and malinda as attendees,set,calendar_set
+7922,en,open tasks delete future events,remove,calendar_remove
+7927,en,what do i have to do this week,query,calendar_query
+7946,en,what are the upcoming concerts in dallas,query,calendar_query
+7953,en,remove my appointment with my doctor on saturday please,remove,calendar_remove
+7955,en,put this event in a repeating pattern on my calendar,set,calendar_set
+7956,en,can you make this event repetitive,set,calendar_set
+7966,en,did i tell you to remind me something,query,calendar_query
+7970,en,remind me the wedding on time to buy a present,set,calendar_set
+7971,en,set a reminder for two days prior of the event,set,calendar_set
+7975,en,is there valet service at the event,query,calendar_query
+7978,en,what reminders do i have scheduled before noon tomorrow,query,calendar_query
+7980,en,tell me when i have an event,set,calendar_set
+7981,en,send an alert before meeting,set,calendar_set
+7993,en,delete all events from my calendar,remove,calendar_remove
+8001,en,can you erase the haircut i have scheduled for friday,remove,calendar_remove
+8004,en,dorothy needs to talk to me about our divorce can you please set up a meeting as soon as i am available,set,calendar_set
+8005,en,on monday the twentieth i need to have a conversation with greg about our weekend trip,set,calendar_set
+8013,en,show me my meeting for the next month,query,calendar_query
+8029,en,what events are upcoming today,query,calendar_query
+8035,en,remind me to get the oil changed,set,calendar_set
+8037,en,remind me to something in sometime,set,calendar_set
+8042,en,how many people are attending my next meeting,query,calendar_query
+8043,en,what time is my next appointment,query,calendar_query
+8055,en,erase my appointment for march seven,remove,calendar_remove
+8056,en,do i have a date on friday,query,calendar_query
+8058,en,do i have a sales meeting today,query,calendar_query
+8073,en,schedule a sales meeting for wednesday at eleven am,set,calendar_set
+8079,en,set a reminder in one hour for my bread to bake,set,calendar_set
+8084,en,what is the event agenda,query,calendar_query
+8085,en,i'd like to set a date for this week,set,calendar_set
+8107,en,set a birthday event for martin,set,calendar_set
+8110,en,please add supervision to my calendar,set,calendar_set
+8116,en,during the timeframe of february one and march sixteen what meetings occurred,query,calendar_query
+8119,en,where is mary's birthday party being held,query,calendar_query
+8125,en,create a meeting event in my calendar,set,calendar_set
+8126,en,schedule a meeting event in my calendar,set,calendar_set
+8129,en,what reminders do i still have,query,calendar_query
+8140,en,set a reminder for the thirteenth that i have a lunch with dale,set,calendar_set
+8148,en,did i leave myself any reminders,query,calendar_query
+8150,en,do i have any remainder about birthday party,query,calendar_query
+8165,en,one thousand two hundred and thirty p. m. already you will have a meeting in ten mins,query,calendar_query
+8182,en,can you delete the dentist appointment,remove,calendar_remove
+8188,en,what date is it,query,calendar_query
+8204,en,please remind me to go to the post office,set,calendar_set
+8206,en,don't let me forget to buy a gift for my sister,set,calendar_set
+8230,en,how long will my lunch meeting be on tuesday,query,calendar_query
+8241,en,clear everything off my calendar for the rest of the year,remove,calendar_remove
+8245,en,i would need to be notified of church services on sundays at eleven am,set,calendar_set
+8248,en,add tomorrows dinner date to the calendar,set,calendar_set
+8251,en,i need next week's lunch put on the calendar,set,calendar_set
+8260,en,please alert me a day before jeff's birthday,set,calendar_set
+8261,en,send me an alert and hour before my next appointment,set,calendar_set
+8269,en,thirty minute reminder on meeting for tuesday,set,calendar_set
+8276,en,remove my next scheduled appointment please,remove,calendar_remove
+8280,en,i need to set reminder on fifteenth march,set,calendar_set
+8284,en,remove birthday from calendar,remove,calendar_remove
+8289,en,set a reminder about todays faculty meeting at four,set,calendar_set
+8290,en,open a reminder about next weeks managers meeting on tuesday,set,calendar_set
+8294,en,add to calendar and repeat,set,calendar_set
+8300,en,save event for five p. m. to six p. m. on march eighteenth,set,calendar_set
+8302,en,remove next monday's meeting,remove,calendar_remove
+8336,en,when is my brunch with jennifer,query,calendar_query
+8345,en,let me know when the meeting is gonna happen,set,calendar_set
+8347,en,what is going on on december fourth,query,calendar_query
+8358,en,remind me about this,set,calendar_set
+8366,en,make march eighteen a repeating appointment for pearl's birthday,set,calendar_set
+8387,en,create reminder for laundry at eight p. m.,set,calendar_set
+8388,en,i want to do laundry at eight p. m. create reminder,set,calendar_set
+8390,en,remind me of my meeting on,set,calendar_set
+8394,en,set a reminder every day at noon to take medication,set,calendar_set
+8404,en,i want to know more about this event,query,calendar_query
+8409,en,delete my dinner tomorrow,remove,calendar_remove
+8410,en,remove my dinner event for monday,remove,calendar_remove
+8413,en,please alert me,set,calendar_set
+8414,en,remind me to go to dinner with dave on friday at five p. m.,set,calendar_set
+8415,en,add a meeting at the office with brian for three p. m. on tuesday,set,calendar_set
+8426,en,tell me current events between yesterday and this morning,query,calendar_query
+8430,en,cancel all my appointments,remove,calendar_remove
+8431,en,get rid of all my scheduled events,remove,calendar_remove
+8436,en,please set lunch meeting at twelve p. m. for every wednesday in march,set,calendar_set
+8442,en,please modify my calendar with this event,set,calendar_set
+8449,en,set a reminder for my daughters birthday,set,calendar_set
+8453,en,please put event into my calendar and mark it as a repeating event,set,calendar_set
+8460,en,show me my events,query,calendar_query
+8461,en,what are my plans for the month of may,query,calendar_query
+8466,en,i have a nine am meeting on wednesday send me a reminder,set,calendar_set
+8469,en,what is scheduled on my calendar today,query,calendar_query
+8474,en,add jane's birthday party for tomorrow two p. m. at one hundred and twenty three main on my calendar,set,calendar_set
+8494,en,what does my schedule look like today,query,calendar_query
+8496,en,tell my meetings for tomorrow morning,query,calendar_query
+8498,en,let's go through all pending reminders,query,calendar_query
+8516,en,delete calendar item,remove,calendar_remove
+8520,en,add event to calendar app,set,calendar_set
+8525,en,meeting reminders from three to five,query,calendar_query
+8535,en,will you remind me of the dentist appointment i have in two hours,set,calendar_set
+8539,en,remind me about,set,calendar_set
+8541,en,remind me please,set,calendar_set
+8553,en,add a meeting to my calendar for nine am with tom,set,calendar_set
+8559,en,do i have anything scheduled for today,query,calendar_query
+8562,en,delete my meeting for two o'clock p. m. today,remove,calendar_remove
+8568,en,will you send a calendar invite out to james and alice for brunch at eleven am on tuesday,set,calendar_set
+8570,en,will you mark that i am busy for an event tomorrow at two p. m.,set,calendar_set
+8579,en,what information should i know for my meetings today,query,calendar_query
+8585,en,remind me that i have a birthday party on the thirtieth,set,calendar_set
+8598,en,remind me to pick up mark at the airport at six p. m.,set,calendar_set
+8618,en,remind me to water my plants every tuesday thursday and saturday,set,calendar_set
+8631,en,erase that from my calendar,remove,calendar_remove
+8635,en,can you remind me to order the turkey three weeks before thanksgiving,set,calendar_set
+8640,en,i want to make a note on my calendar for the event tomorrow at the library,set,calendar_set
+8642,en,add conference call at four p. m. to my reminders for today,set,calendar_set
+8651,en,notify me about the event in my calendar,set,calendar_set
+8653,en,remind me of the event in my calendar,set,calendar_set
+8666,en,erase all events from my calendar,remove,calendar_remove
+8667,en,within the past three months how many meetings did i have with mr. richards,query,calendar_query
+8670,en,remove events from calendar,remove,calendar_remove
+8672,en,where is the kiss concert,query,calendar_query
+8674,en,where is my meeting at nine am,query,calendar_query
+8679,en,is today saint patricks day,query,calendar_query
+8681,en,is it any ones birthday,query,calendar_query
+8694,en,the event will include walter and gemma,set,calendar_set
+8730,en,please set a reminder in my calendar for my meeting on march twenty five,set,calendar_set
+8731,en,set a repeating reminder alarm for the facebook event i have to attend on seventh april,set,alarm_set
+8732,en,delete all dates,remove,calendar_remove
+8741,en,set an alert for two p. m.,set,alarm_set
+8762,en,tell me my schedule for later this afternoon,query,calendar_query
+8765,en,put my dinner at red lobster on the calendar for today at nine,set,calendar_set
+8766,en,do i have a meeting on saturday march twenty fifth,query,calendar_query
+8767,en,is jessica's birthday on april twelfth,query,calendar_query
+8769,en,delete upcoming event,remove,calendar_remove
+8771,en,delete the shopping trip i have scheduled march twenty third,remove,calendar_remove
+8774,en,is my schedule for july seventh completely open,query,calendar_query
+8781,en,am i free at four p. m.,query,calendar_query
+8782,en,do i have a meeting this afternoon,query,calendar_query
+8791,en,more information on this event,query,calendar_query
+8795,en,show pending reminders,query,calendar_query
+8824,en,what do i have scheduled for the nineteenth at two p. m.,query,calendar_query
+8825,en,send me a reminder of my meeting with tom next friday,set,calendar_set
+8828,en,is calendar event true,query,calendar_query
+8846,en,do i have anything set for the fourth of july this year,query,calendar_query
+8853,en,clear my next activity,remove,calendar_remove
+8856,en,delete all events in calendar,remove,calendar_remove
+8857,en,remind upcoming meeting with eminem,set,calendar_set
+8867,en,olly set alarm for reminder,set,alarm_set
+8868,en,remind me to call mom every tuesday at ten am,set,calendar_set
+8880,en,set a reminder about tomorrow's meeting at nine am,set,calendar_set
+8882,en,make an alarm for the meeting with bob at seven today,set,alarm_set
+8888,en,delete it,remove,calendar_remove
+8900,en,set repeating reminder for every sunday,set,calendar_set
+8904,en,information of recent events,query,calendar_query
+8906,en,set event date in calendar with others,set,calendar_set
+8907,en,mention event in calendar with others,set,calendar_set
+8912,en,give me today's calendar events after six p. m.,query,calendar_query
+8914,en,what time is my appointment on april fourth,query,calendar_query
+8916,en,what is my schedule for the day,query,calendar_query
+8925,en,delete all the events in my calendar,remove,calendar_remove
+8939,en,hayathis daughter baby shower,set,calendar_set
+8948,en,add event for meeting with james,set,calendar_set
+8949,en,please remove remainder,remove,calendar_remove
+8958,en,open meeting time,query,calendar_query
+8960,en,i want you to make alert in the evening about upcoming meeting,set,calendar_set
+8967,en,remind me two days before my wife birthday,set,calendar_set
+8968,en,tell me something to remind this week,set,calendar_set
+8975,en,what are meeting scheduled for today,query,calendar_query
+8977,en,just set me reminders about pending bill payments,set,calendar_set
+8978,en,just let me know the important meetings with my boss over the week,set,calendar_set
+8985,en,ok google delete eric's b. day from the calendar,remove,calendar_remove
+8990,en,make event,set,calendar_set
+8992,en,show meetings,set,calendar_set
+9009,en,remove anniversary event from my calendar,remove,calendar_remove
+9011,en,is the thanks giving event on fourteenth of this month true,query,calendar_query
+9014,en,please set a notification on twenty third october about meeting with my colleague,set,calendar_set
+9015,en,clear my calendar all events,remove,calendar_remove
+9019,en,meetings from twenty to twenty five june,query,calendar_query
+9030,en,remove from calendar my medical appointment for today,remove,calendar_remove
+9035,en,rahul marriage reminder,query,calendar_query
+9043,en,upcoming events in calendar,set,calendar_set
+9053,en,set a meeting event reminder with mona on tuesday,set,calendar_set
+9054,en,event reminder mona tuesday,set,calendar_set
+9059,en,alert me at the time of the event,set,calendar_set
+9061,en,what information do i have on reminders,query,calendar_query
+9062,en,can you put in lee's birthday on the twenty second of june,set,calendar_set
+9074,en,please remove that event,remove,calendar_remove
+9088,en,wipe everything on my calendar,remove,calendar_remove
+9095,en,remove tonights dinner with shelly,remove,calendar_remove
+9103,en,is there a meeting on my calendar this afternoon,query,calendar_query
+9107,en,what time does the zach brown concert on june third begin,query,calendar_query
+9110,en,exhibition two thousand and seventeen mass on mar twenty five make a note of it on the corresponding date,set,calendar_set
+9112,en,do add this on my calendar,set,calendar_set
+9114,en,make a repeating reminder for this calendar event,set,calendar_set
+9116,en,could you reschedule my meeting,query,calendar_query
+9121,en,what days do i have booked,query,calendar_query
+9124,en,show me the events in my work calendar for next week,set,calendar_set
+9137,en,at what time is the italian cafe closed between lunch and dinner,query,calendar_query
+9149,en,what time is the black tie gala dinner supposed to begin,query,calendar_query
+9153,en,please add dinner with mary to my calendar on saturday,set,calendar_set
+9155,en,on friday please put dentist appointment at three,set,calendar_set
+9156,en,remind,set,calendar_set
+9175,en,has my calendar been updated in the last ten minutes,query,calendar_query
+9182,en,cancel my plans to pick up my parents from the airport,remove,calendar_remove
+9187,en,research the clients that will attend the meeting,set,calendar_set
+9193,en,please set this date to repeat,set,calendar_set
+9194,en,please remove this event from my calendar,remove,calendar_remove
+9197,en,what do i have planned for this week,query,calendar_query
+9198,en,please check my reminders,query,calendar_query
+10426,en,what else is missing in the diary,query,lists_query
+10427,en,please clean my shopping list,remove,lists_remove
+10430,en,delete the first item on the list,remove,lists_remove
+10433,en,remove my task list,remove,lists_remove
+10440,en,any special events on my list,query,lists_query
+10444,en,delete item,remove,lists_remove
+10451,en,what i am going to do today,query,lists_query
+10462,en,get rid of a list,remove,lists_remove
+10471,en,i need to create a new to do list,set,lists_createoradd
+10472,en,help me start my kitchen list,set,lists_createoradd
+10493,en,what is on my to do list,query,lists_query
+10494,en,remove pencil from stationary,remove,lists_remove
+10501,en,add broccoli to my grocery list,set,lists_createoradd
+10503,en,add the post office to my list of errands for saturday,set,lists_createoradd
+10508,en,remove list item,remove,lists_remove
+10512,en,list everything left on my query,query,lists_query
+10513,en,i want to make this week's shopping list,set,lists_createoradd
+10523,en,delete from playlist my old english songs list,remove,lists_remove
+10525,en,remove my car payment on my calendar,remove,lists_remove
+10527,en,remove the list,remove,lists_remove
+10534,en,how the to do list for today,query,lists_query
+10538,en,please repeat my shopping list,query,lists_query
+10563,en,can you create a list for me,set,lists_createoradd
+10565,en,delete all lists,remove,lists_remove
+10568,en,remove the old music list,remove,lists_remove
+10570,en,check my to do list,query,lists_query
+10571,en,android,query,lists_query
+10577,en,give me all my lists,query,lists_query
+10579,en,reset my locations list,remove,lists_remove
+10588,en,show me the contents of the list,query,lists_query
+10590,en,remove the second row from the list,remove,lists_remove
+10600,en,please update my grocery list with one gallon of two percent milk,set,lists_createoradd
+10608,en,search the item,set,lists_createoradd
+10621,en,add paav bhaji in menu card,set,lists_createoradd
+10636,en,create a list that is available,set,lists_createoradd
+10640,en,add detergent to the list of things i need to buy,set,lists_createoradd
+10645,en,add red wine to my shopping list,set,lists_createoradd
+10655,en,remove the list called party time,remove,lists_remove
+10667,en,recite the schedules of the list,query,lists_query
+10673,en,please remove the following list,remove,lists_remove
+10674,en,trash the current list,remove,lists_remove
+10678,en,add spent five dollars in my expenses list,set,lists_createoradd
+10679,en,what is on my to do list today,query,lists_query
+10684,en,what lists do i have queried,query,lists_query
+10687,en,if there is event of show then remove it,remove,lists_remove
+10696,en,replace,remove,lists_remove
+10699,en,inform me on the items on the list,query,lists_query
+10709,en,add this to the list,set,lists_createoradd
+10712,en,create a new list,set,lists_createoradd
+10718,en,can you remove this item from the list,remove,lists_remove
+10731,en,read what is on my list,query,lists_query
+10738,en,can you please add an item to my grocery list,set,lists_createoradd
+10743,en,remove that item,remove,lists_remove
+10753,en,what did i put down already on the walmart list,query,lists_query
+10755,en,throw away my to do list please,remove,lists_remove
+10756,en,clear out the shopping list,remove,lists_remove
+10757,en,what items are on my shopping list,query,lists_query
+10759,en,read me my list for shopping,query,lists_query
+10760,en,tell me that list i wrote two days ago,query,lists_query
+10770,en,remove cereal from my shopping list,remove,lists_remove
+10772,en,remove my dentist's appointment from today's schedule,remove,calendar_remove
+10776,en,do i have a grocery list ready,query,lists_query
+10786,en,clear my activities list for today,remove,lists_remove
+10790,en,delete item from list,remove,lists_remove
+10792,en,i need to make a list,set,lists_createoradd
+10804,en,read my grocery list,query,lists_query
+10805,en,please show me the list that i have,query,lists_query
+10808,en,delete last item listed,remove,lists_remove
+10812,en,add bananas to my shopping list,set,lists_createoradd
+10815,en,add toothpaste to my shopping list,set,lists_createoradd
+10816,en,create a playlist,set,lists_createoradd
+10824,en,olly clear the list,remove,lists_remove
+10825,en,clear the list,remove,lists_remove
+10827,en,delete list for groceries,remove,lists_remove
+10828,en,erase all,remove,lists_remove
+10832,en,olly what do i have planned next,query,calendar_query
+10843,en,remove milk from my grocery list,remove,lists_remove
+10846,en,i don't have enough money to buy the nintendo switch right now can you please remove it on my amazon wishlist,remove,lists_remove
+10848,en,remove this list from the others,remove,lists_remove
+10851,en,what are my available lists,query,lists_query
+10853,en,take that off there,remove,lists_remove
+10855,en,need to check my list,query,lists_query
+10858,en,new list,set,lists_createoradd
+10868,en,olly anything else left on the list,query,lists_query
+10887,en,delete my list,remove,lists_remove
+10893,en,make a grocery list please,set,lists_createoradd
+10895,en,delete item from my list,remove,lists_remove
+10898,en,please add list of things to buy for party,set,lists_createoradd
+10909,en,olly read my lists to me,query,lists_query
+10915,en,begin a new list,set,lists_createoradd
+10927,en,let me hear my list,query,lists_query
+10931,en,what is on my playlist,query,lists_query
+10936,en,please remove my list of favorite albums,remove,lists_remove
+10938,en,please add sugar to my grocery list,set,lists_createoradd
+10940,en,make a new shopping list,set,lists_createoradd
+10954,en,how many lists do i have in contacts,query,lists_query
+10956,en,what groups are listed in my contacts,query,lists_query
+10957,en,remind me of how many lists i have,query,lists_query
+10960,en,scratch that one from the list,remove,lists_remove
+10970,en,delete the last phrase,remove,lists_remove
+10979,en,what's on your list right now,query,lists_query
+10981,en,let me know the list,query,lists_query
+10982,en,put hamburger on my grocery list,set,lists_createoradd
+10985,en,delete my to do's for this week,remove,lists_remove
+10990,en,on my to dos remove mop kitchen,remove,lists_remove
+10996,en,add bob to my list of contacts,set,lists_createoradd
+10999,en,say the list,query,lists_query
+11023,en,remove shopping list,remove,lists_remove
+11024,en,delete to do list,remove,lists_remove
+11026,en,add new item to list,set,lists_createoradd
+11029,en,add to list,set,lists_createoradd
+11053,en,get rid of the list google,remove,lists_remove
+11067,en,please add oranges to my grocery list,set,lists_createoradd
+11075,en,how many lists do i have,query,lists_query
+11081,en,what lists are in my notebook,query,lists_query
+11085,en,take out the milk from the shopping list,remove,lists_remove
+11098,en,get rid of tax list from nineteen ninety,remove,lists_remove
+11107,en,what are my current list,query,lists_query
+11124,en,list items on my work list,query,lists_query
+11125,en,give me the details on purchase order,query,lists_query
+11133,en,remove the guest list i created last week,remove,lists_remove
+11140,en,set list,set,lists_createoradd
+11141,en,please find all name start with alphabetic of a and create a list,set,lists_createoradd
+11146,en,add business contacts to contact list,set,lists_createoradd
+11154,en,check recent to do list,query,lists_query
+11157,en,please create new list,set,lists_createoradd
+11162,en,i want to remove apples from list,remove,lists_remove
+11164,en,away off from list,remove,lists_remove
+11166,en,open google keep,query,lists_query
+11168,en,trash my list,remove,lists_remove
+11172,en,give me all available lists,query,lists_query
+11174,en,list all the lists on this device,query,lists_query
+11177,en,add a wrist watch to the shopping list,set,lists_createoradd
+11180,en,my party planning,query,calendar_query
+11186,en,i have my clothes list,query,lists_query
+11189,en,find the list,query,lists_query
+11204,en,important house information,query,lists_query
+11215,en,list,query,lists_query
+11238,en,please create a new list for me,set,lists_createoradd
+11250,en,read back my grocery list to me,query,lists_query
+11426,en,most viewed list,query,lists_query
+13043,en,i want sweet potato pie from a local bakery,set,lists_createoradd
+13177,en,remind me to move so there is no weight gain,set,calendar_set
+13178,en,remind me to contact old friends that i have not talked with in six months before they pass,set,calendar_set
+13457,en,tell me when i should leave for a scheduled event so that i am on time,set,calendar_set
+14549,en,make a list about selena gomez concert schedule,set,lists_createoradd
+15305,en,do i have any notifications from social media,query,calendar_query
+15792,en,who am i meeting today,query,calendar_query
+0,ur-Latn-auto,mujhe is hafte subah ke paanch bajay jaga dein,set,alarm_set
+59,ur-Latn-auto,mera subah saat bajay ka alarm mansookh kar do,remove,alarm_remove
+61,ur-Latn-auto,mein ne kya alarms laga rakha hai,query,alarm_query
+63,ur-Latn-auto,mujhe mere alarm ke baare mein batayen,query,alarm_query
+174,ur-Latn-auto,saat bajay jumeraat ko uthna tai karein,set,alarm_set
+201,ur-Latn-auto,mein ne jo alarm set kya hai ise delete kar do,remove,alarm_remove
+399,ur-Latn-auto,pehle alarm ko hata dein,remove,alarm_remove
+508,ur-Latn-auto,kya alarms lagaye gaye hain,query,alarm_query
+533,ur-Latn-auto,subah nau bajay ka alarm lagaayen,set,alarm_set
+560,ur-Latn-auto,subah aath bajay ka alarm band kar dein,remove,alarm_remove
+861,ur-Latn-auto,mere set alarms,query,alarm_query
+884,ur-Latn-auto,subah aath bajay ke liye alarm lagaayen,set,alarm_set
+920,ur-Latn-auto,baraahe karam mera alarm hata dein,remove,alarm_remove
+939,ur-Latn-auto,saat bajay ke liye mera alarm laga do,set,alarm_set
+940,ur-Latn-auto,mera subah ka alarm aan kar do,set,alarm_set
+1205,ur-Latn-auto,dopahar teen bajay ke liye alarm ko ghair fuaal karein,remove,alarm_remove
+1264,ur-Latn-auto,kya mera alarm kal subah ke liye set hai,query,alarm_query
+1452,ur-Latn-auto,kal ke liye tamaam alarm hata dein,remove,alarm_remove
+1454,ur-Latn-auto,alarm band kar dein,remove,alarm_remove
+1483,ur-Latn-auto,mein ne kaun se alarm lagaye,query,alarm_query
+1635,ur-Latn-auto,mere alarms kis waqt band hote hain,query,alarm_query
+1646,ur-Latn-auto,kya aaj koi alarm baj raha hai,query,alarm_query
+1658,ur-Latn-auto,mein tamaam set alarm dekhna chahta hoon,query,alarm_query
+1675,ur-Latn-auto,mangal subah ke nau bajay ka alarm hata dein,remove,alarm_remove
+1719,ur-Latn-auto,sirf peer ki subah chhe bajay ka alarm set karein,set,alarm_set
+1774,ur-Latn-auto,alarm band karo,remove,alarm_remove
+1913,ur-Latn-auto,mujhe subah ke paanch bajay jaga do,set,alarm_set
+1982,ur-Latn-auto,saadhe chhe bajay ka alarm lagaayen,set,alarm_set
+2134,ur-Latn-auto,mujhe jaga dena,set,alarm_set
+2166,ur-Latn-auto,kal subah chhe bajay ka alarm lagaayen,set,alarm_set
+2168,ur-Latn-auto,mera alarm band kar do,remove,alarm_remove
+2334,ur-Latn-auto,kal subah ke chhe bajay ka alarm shaamil karein,set,alarm_set
+2564,ur-Latn-auto,baraahe karam agle jumma ke liye subah ke saadhe chhe bajay ka alarm laga dein,set,alarm_set
+2673,ur-Latn-auto,kya mujhe apni agli doctor se mulaqaat ke liye yaad dehani ka alarm lagana yaad hai,query,alarm_query
+2870,ur-Latn-auto,oli mujhe mere alarm batao,query,alarm_query
+2957,ur-Latn-auto,kya subah das bajay ka alarm hai,query,alarm_query
+2983,ur-Latn-auto,set alarm ko hata dein,remove,alarm_remove
+2985,ur-Latn-auto,alarm mansookh karein,remove,alarm_remove
+3161,ur-Latn-auto,kya mere paas kal subah chhe bajay ka koi alarm set hai,query,alarm_query
+3162,ur-Latn-auto,mujhe mere alarm dikhayen jo mein ne set kiye hain,query,alarm_query
+3213,ur-Latn-auto,is waqt ke liye aik naya alarm set karein,set,alarm_set
+3398,ur-Latn-auto,baraahe karam mera alarm shaam paanch bajay ke liye set karein,set,alarm_set
+3435,ur-Latn-auto,taaza tareen alarm ko hata dein,remove,alarm_remove
+3600,ur-Latn-auto,mujhe das minute baad yaad dilayen,set,calendar_set
+3694,ur-Latn-auto,mujhe kal subah ke saadhe paanch bajay ka alarm lagana hai,set,alarm_set
+3695,ur-Latn-auto,mujhe aaj teen bajay ka alarm chahiye,set,alarm_set
+3702,ur-Latn-auto,mahi kya mere paas kal ke liye alarm set hai,query,alarm_query
+3771,ur-Latn-auto,mujhe alarm ke baare mein batayen,query,alarm_query
+3829,ur-Latn-auto,baraahe karam is alarm ko hata dein jo hafte ke dinon ke liye nau bajay set kya gaya hai,remove,alarm_remove
+3884,ur-Latn-auto,maujooda set alarms ki fehrist banayen,query,alarm_query
+3886,ur-Latn-auto,koi bhi alarm fee haal darj hai,query,alarm_query
+3986,ur-Latn-auto,subah ke chhe bajay ka alarm lagaayen,set,alarm_set
+4017,ur-Latn-auto,mere maujooda alarm se chhutkara haasil karein,remove,alarm_remove
+4121,ur-Latn-auto,aap ne kitne bajay alarm lagaya hai,query,alarm_query
+4145,ur-Latn-auto,mein ne aaj kaun se alarm lagaye,query,alarm_query
+4319,ur-Latn-auto,mujhe kal das bajay uthna hai,set,alarm_set
+4375,ur-Latn-auto,tamaam alarm ka jaayeza lein,query,alarm_query
+4601,ur-Latn-auto,mujhe batao jab ye shaam paanch bajay hai,set,alarm_set
+4654,ur-Latn-auto,subah ke saadhe chhe bajay ka alarm lagaayen,set,alarm_set
+4673,ur-Latn-auto,baraahe karam mere tamaam alarm ki fehrist banayen,query,alarm_query
+4776,ur-Latn-auto,baraahe karam mujhe batayen ke kaun se alarm lage hain,query,alarm_query
+4848,ur-Latn-auto,mujhe tees minute mein jaga do,set,alarm_set
+4851,ur-Latn-auto,mera alarm set hai,query,alarm_query
+4930,ur-Latn-auto,aaj saadhe teen bajay ka alarm aan karein,set,alarm_set
+5043,ur-Latn-auto,mera dopahar barah bajay ka alarm laga do,set,alarm_set
+5051,ur-Latn-auto,aik naya alarm banayen,set,alarm_set
+5082,ur-Latn-auto,subah ke chhe bajay ke liye naya alarm,set,alarm_set
+5116,ur-Latn-auto,mujhe koi bhi alarm nahin chahiye,remove,alarm_remove
+5292,ur-Latn-auto,alarm theek karein,set,alarm_set
+5365,ur-Latn-auto,alarm subah chhe bajay set karein,set,alarm_set
+5568,ur-Latn-auto,agle itwaar ko subah nau bajay ka alarm laga dein,set,alarm_set
+5623,ur-Latn-auto,das bajay ka alarm,set,alarm_set
+5635,ur-Latn-auto,yaqini banayen ke mujhe subah chhe bajay uthna hai,set,alarm_set
+5902,ur-Latn-auto,check karein ke aaya alarm subah chhe bajay ke liye set hai,query,alarm_query
+6083,ur-Latn-auto,aaj subah ke das bajay ka alarm banayen,set,alarm_set
+6101,ur-Latn-auto,kya fee haal koi alarms set hai,query,alarm_query
+6162,ur-Latn-auto,alarm ko hazaf karein,remove,alarm_remove
+6370,ur-Latn-auto,mera aane wala hafta kaisa hai,query,calendar_query
+6713,ur-Latn-auto,budh ki karobari meeting mansookh kar dein,remove,calendar_remove
+6722,ur-Latn-auto,kya kuchh aisa hai jo mujhe yaad rakhna chahiye,query,calendar_query
+6725,ur-Latn-auto,mujhe dopahar ke liye mere schedule ke baare mein yaad dilayen,set,calendar_set
+6726,ur-Latn-auto,agli meeting mansookh karein,remove,calendar_remove
+6746,ur-Latn-auto,mere calendar mein june ka pehla hafta chhati ke taur par muqarrar karein,set,calendar_set
+6747,ur-Latn-auto,mere paas kitni yaad dehaniyan hain,query,calendar_query
+6755,ur-Latn-auto,baraahe karam mera calendar saaf karein,remove,calendar_remove
+6761,ur-Latn-auto,subah nau bajay calendar se meri mulaqaat hata dein,remove,calendar_remove
+6774,ur-Latn-auto,jumay ke liye aik taqreeb set karo,set,calendar_set
+6798,ur-Latn-auto,meri agli taqreeb hata dein,remove,calendar_remove
+6801,ur-Latn-auto,mujhe meri is jumay ki meetings dikhao,query,calendar_query
+6806,ur-Latn-auto,is jumma ki seh pehar mujhe mera calendar taqreeb dikhayen,query,calendar_query
+6815,ur-Latn-auto,mujhe aik hafta pehle meri maan ki salgirah yaad dilayen,set,calendar_set
+6836,ur-Latn-auto,mujhe kal chhe bajay mulaqaat ke baare mein yaad dilayen,set,calendar_set
+6850,ur-Latn-auto,mere aaj ke schedule ki fehrist banayen,query,calendar_query
+6856,ur-Latn-auto,subah ke das bajay mujhe kal ki meeting ke reminder ka notification dena,set,calendar_set
+6860,ur-Latn-auto,kya koi aane waali taqribat hain,query,calendar_query
+6865,ur-Latn-auto,kal das bajay ki meeting ke baare mein aik notification murattab karein,set,calendar_set
+6892,ur-Latn-auto,kya aap mujhe film ka schedule de sakte hain,query,calendar_query
+6901,ur-Latn-auto,mujhe kal subah ke das bajay meeting ke baare mein yaad dilana,set,calendar_set
+6909,ur-Latn-auto,aik ke baad aur dopahar teen bajay se pehle kya ho raha hai,query,calendar_query
+6918,ur-Latn-auto,calendar se taqribat hazaf karein,remove,calendar_remove
+6926,ur-Latn-auto,kya aaj jumma hai,query,calendar_query
+6936,ur-Latn-auto,mujhe yaad dilayen ke meri dawa subah nau bajay le lo,set,calendar_set
+6937,ur-Latn-auto,dopahar mein officer ke saath khana khaane ki yaad dehani set karein,set,calendar_set
+6946,ur-Latn-auto,kya koi meri mulaqaat agli budh ke liye set hai,query,calendar_query
+6958,ur-Latn-auto,yaqini banayen ke mere calendar par koi taqribat nahin hai,remove,calendar_remove
+6959,ur-Latn-auto,meri meeting shuroo hone se aik ghanta pehle mujhe yaad dilayen,set,calendar_set
+6962,ur-Latn-auto,kya mein jaan sakta hoon ke mujhe agle hafta ko shaam chhe bajay kya karna hai,set,calendar_set
+6968,ur-Latn-auto,mujhe aaj ki tamaam meetings ki tasdeeq karni hai jo shakhs madoo kar sakta hai,query,calendar_query
+6973,ur-Latn-auto,karachi mein kal hone waali ijlaas ki yaad dehani shaamil karein,set,calendar_set
+6974,ur-Latn-auto,meri kal karachi mein aik taqreeb hai ise yaad dilana,set,calendar_set
+6980,ur-Latn-auto,mujhe kaam karne ki fehrist dein,query,calendar_query
+6992,ur-Latn-auto,mustaqbil ki taqreeb dikhayen,query,calendar_query
+6994,ur-Latn-auto,mujhe yaad dilayen,set,calendar_set
+7000,ur-Latn-auto,nayi taqreeb,set,calendar_set
+7004,ur-Latn-auto,har saal is tareekh ko mere calendar mein aik yaad dehani shaamil karein,set,calendar_set
+7013,ur-Latn-auto,event kab shuroo hone wala hai,query,calendar_query
+7014,ur-Latn-auto,mujhe aaj ki taqribat ka schedule dein,query,calendar_query
+7039,ur-Latn-auto,mujhe agle mangal ko subah gyarah bajay jameel ke saath aik mulaqaat muqarrar karo,set,calendar_set
+7046,ur-Latn-auto,ikkis tareekh ko saat bajay karobari meeting add kar do,set,calendar_set
+7057,ur-Latn-auto,ahmad ke saath budh dopahar zuhrane ki meeting schedule karo,set,calendar_set
+7080,ur-Latn-auto,mere calendar se har cheez mansookh kar do,remove,calendar_remove
+7087,ur-Latn-auto,mere calendar se kal ki meeting mansookh kar do,remove,calendar_remove
+7098,ur-Latn-auto,barah tareekh ko meri kaar ki adaigi mere calendar mein add karo,set,calendar_set
+7111,ur-Latn-auto,ikattis march ko meri doctor ki appointment kis waqt hai,query,calendar_query
+7117,ur-Latn-auto,unnis tareekh ki taqribat ko mere calendar se khatam kar do,remove,calendar_remove
+7140,ur-Latn-auto,reminder set karo aur zuhrane ki meeting se aik ghanta pehle mujhe mutala karna,set,calendar_set
+7141,ur-Latn-auto,kya ye program schedule hai,query,calendar_query
+7152,ur-Latn-auto,har roz barah tees par zuhrana set karo,set,calendar_set
+7161,ur-Latn-auto,is taqreeb ko mustaqbil mein yaad dilana,set,calendar_set
+7185,ur-Latn-auto,meri doctor ashraf ke saath agli appointment kab hai,query,calendar_query
+7189,ur-Latn-auto,kya mein ne kisi cheez ka mansooba banaya hua hai,query,calendar_query
+7194,ur-Latn-auto,kal meri meeting hai ise set kar do,set,calendar_set
+7224,ur-Latn-auto,wo muqaam kahan hai jahan tahir ki shadi munaqid hone waali hai,query,calendar_query
+7232,ur-Latn-auto,agle hafte kya taqribat hain,query,calendar_query
+7262,ur-Latn-auto,kal ki meeting ke liye aik notification reminder takhleeq karo,set,calendar_set
+7266,ur-Latn-auto,mere zere iltiwa kaam kaun se hain,query,calendar_query
+7287,ur-Latn-auto,mujhe apni salgirah se aik din pehle yaad dilana,set,calendar_set
+7292,ur-Latn-auto,mein kal shaam chaar se chhay tak ghair dastiyab hoon mere calendar mein mark kar lo,set,calendar_set
+7293,ur-Latn-auto,hafte ke liye aik ghante ki appointment schedule kar do,set,calendar_set
+7294,ur-Latn-auto,mere calendar se jamaal nasir ke saath appointment mita do,remove,calendar_remove
+7295,ur-Latn-auto,baraye meherbani mera calendar saaf kar do,remove,calendar_remove
+7314,ur-Latn-auto,aaj ke liye kya hai,query,calendar_query
+7316,ur-Latn-auto,kya mere paas koi appointments hain,query,calendar_query
+7319,ur-Latn-auto,aaj do se chaar p m kya ho raha hai,query,calendar_query
+7397,ur-Latn-auto,kya kuchh taqribat ki agle teen mahine ke liye mansooba bandi ho gayi hai,query,calendar_query
+7449,ur-Latn-auto,baraye meherbani is shakhs ke saath meeting schedule karo,set,calendar_set
+7450,ur-Latn-auto,mujhe is shakhs ke saath meeting schedule karne ki zaroorat hai,set,calendar_set
+7455,ur-Latn-auto,mujhe kal party ke baare mein yaad dilana,set,calendar_set
+7461,ur-Latn-auto,logon ko calendari taqreeb mein daawat do,set,calendar_set
+7463,ur-Latn-auto,mere group ko ittela do ke nayi meeting ki tareekh kal hai,set,calendar_set
+7467,ur-Latn-auto,mujhe taqribat ka waqt dein,query,calendar_query
+7496,ur-Latn-auto,kya aaj meri tai shuda mulaqatein hain,query,calendar_query
+7499,ur-Latn-auto,kal ki meeting ke liye naya schedule banao,set,calendar_set
+7500,ur-Latn-auto,kya aap agli taqreeb hazaf kar sakte hain,remove,calendar_remove
+7503,ur-Latn-auto,lahore mein dopahar aik bajay wo jumma ke din mulaqaat kahan hai,query,calendar_query
+7520,ur-Latn-auto,mujhe rozana dopahar do bajay dopahar ke khaane ke liye yaad dilayen,set,calendar_set
+7531,ur-Latn-auto,baraahe karam meri tankhwaah ke din shaamil karein,set,calendar_set
+7539,ur-Latn-auto,kya mera koi kaam jaari hai,query,calendar_query
+7542,ur-Latn-auto,baraahe karam mujhe kal is ke baare mein yaad dilayen,set,calendar_set
+7549,ur-Latn-auto,mein teen bajay meeting chahta hoon,set,calendar_set
+7556,ur-Latn-auto,har jumay mujhe sauda self khareedne ke liye yaad dilane ke liye calendar set karo,set,calendar_set
+7563,ur-Latn-auto,mujhe kal ki meeting ke baare mein aik ghanta pehle yaad dilana,set,calendar_set
+7565,ur-Latn-auto,mulaqaat ki yaaddehani,set,calendar_set
+7567,ur-Latn-auto,salgirah,set,calendar_set
+7569,ur-Latn-auto,kal ke liye mansooba banayen,query,calendar_query
+7606,ur-Latn-auto,jamaal se kal teen bajay milna,set,calendar_set
+7609,ur-Latn-auto,mangal ke liye meeting ki yaad dehani ko hata dein,remove,calendar_remove
+7613,ur-Latn-auto,aane wala taqreeb kya hai,query,calendar_query
+7628,ur-Latn-auto,jab mein library mein hoon aik naya library card lene ke liye mujhe yaad dilayen,set,calendar_set
+7654,ur-Latn-auto,bees april ko mere bhai ki salgirah ke taur par nishaan zad karein,set,calendar_set
+7655,ur-Latn-auto,mere bhai ki salgirah ke taur par bees april ke liye aik yaad dehani shaamil karein,set,calendar_set
+7662,ur-Latn-auto,kya aap meri aaj ki mulaqaton ki fehrist de sakte hain,query,calendar_query
+7690,ur-Latn-auto,aage mere liye kya aane wala hai,query,calendar_query
+7693,ur-Latn-auto,kya mein ne ikkis ke liye kuchh plan kya hai,query,calendar_query
+7697,ur-Latn-auto,is ke liye aik yaad dehani muqarrar karein,set,calendar_set
+7726,ur-Latn-auto,mujhe har peer kisi cheez ki zaroorat hai ise reminder ke taur par set karo,set,calendar_set
+7730,ur-Latn-auto,mujhe agla peer mark karne ki zaroorat hai,set,calendar_set
+7741,ur-Latn-auto,hafta ke liye mera calendar saaf karein,remove,calendar_remove
+7762,ur-Latn-auto,mere paas kya yaad dehaniyan hain,query,calendar_query
+7774,ur-Latn-auto,kal ke liye mere calendar mein kharidaari shaamil karein,set,calendar_set
+7777,ur-Latn-auto,kya aaj meri mulaqaat hai,query,calendar_query
+7778,ur-Latn-auto,mujhe yaad dilana itwaar ki seh pehar mein kya kar raha hoon,set,calendar_set
+7817,ur-Latn-auto,kya ye is tareekh ke baare mein durust hai,query,calendar_query
+7820,ur-Latn-auto,calendar mein tamaam taqribat ko mita dein,remove,calendar_remove
+7836,ur-Latn-auto,tamaam taqribat ko hazaf karein,remove,calendar_remove
+7851,ur-Latn-auto,meri aaj dopahar mein aik mulaqaat hai,set,calendar_set
+7870,ur-Latn-auto,calendar se taqreeb ko hazaf karein,remove,calendar_remove
+7879,ur-Latn-auto,mere agle teen taqribat kya hain,query,calendar_query
+7889,ur-Latn-auto,aaj raat foot baal match kitne bajay hoga,query,calendar_query
+7891,ur-Latn-auto,aaj raat ka khana mansookh karein,remove,calendar_remove
+7892,ur-Latn-auto,agli taqreeb aaj khatam karein,remove,calendar_remove
+7908,ur-Latn-auto,kya aaj mujhe kuchh karne ki zaroorat hai,query,calendar_query
+7922,ur-Latn-auto,kaam khol kar mustaqbil ki taqribat delete kar do,remove,calendar_remove
+7927,ur-Latn-auto,mujhe is hafte kya karna hai,query,calendar_query
+7946,ur-Latn-auto,lahore mein aane waali taqribat kaun si hain,query,calendar_query
+7953,ur-Latn-auto,baraye meherbani hafte ko meri doctor ke saath appointment mita do,remove,calendar_remove
+7956,ur-Latn-auto,kya aap is taqreeb ko dohra sakte hain,set,calendar_set
+7980,ur-Latn-auto,jab meri koi taqreeb ho to mujhe batao,set,calendar_set
+7981,ur-Latn-auto,meeting se pehle mujhe intibah bhejna,set,calendar_set
+8001,ur-Latn-auto,kya tum hajamat ko mita sakte ho jo mein ne jumma ko schedule ki hai,remove,calendar_remove
+8013,ur-Latn-auto,mujhe meri agle mahine ki meeting dikhao,query,calendar_query
+8029,ur-Latn-auto,aaj aane waali taqribat kaun si hain,query,calendar_query
+8037,ur-Latn-auto,mujhe kisi waqt koi cheez yaad dilana,set,calendar_set
+8042,ur-Latn-auto,meri agli meeting mein kitne log shirkat kar rahe hain,query,calendar_query
+8043,ur-Latn-auto,meri agli appointment kis waqt hai,query,calendar_query
+8044,ur-Latn-auto,mera aaj ka schedule kya hai,query,calendar_query
+8055,ur-Latn-auto,saat march ko meri masroofiyat mita do,remove,calendar_remove
+8084,ur-Latn-auto,taqreeb ka agenda kya hai,query,calendar_query
+8119,ur-Latn-auto,mariam ki salgirah ki daawat kahan munaqid ho rahi hai,query,calendar_query
+8125,ur-Latn-auto,mere calendar mein aik meeting ki taqreeb takhleeq karo,set,calendar_set
+8126,ur-Latn-auto,mere calendar mein meeting ki taqreeb schedule karo,set,calendar_set
+8129,ur-Latn-auto,abhi tak mere kaun se reminder hain,query,calendar_query
+8150,ur-Latn-auto,kya salgirah ki daawat ke liye mere paas koi reminder hai,query,calendar_query
+8182,ur-Latn-auto,kya tum daanton ke doctor ki appointment delete kar sakte ho,remove,calendar_remove
+8188,ur-Latn-auto,aaj kya tareekh hai,query,calendar_query
+8241,ur-Latn-auto,baqi saal ke liye mere calendar se har cheez saaf kar do,remove,calendar_remove
+8245,ur-Latn-auto,har itwaar gyarah a m girja ghar ki khidmaat ke liye mujhe mutala hone ki zaroorat hai,set,calendar_set
+8248,ur-Latn-auto,kal ke raat ke khaane ki tareekh calendar mein add kar do,set,calendar_set
+8251,ur-Latn-auto,mujhe agle hafte ka zuhrana calendar mein add karne ki zaroorat hai,set,calendar_set
+8260,ur-Latn-auto,baraye meherbani jaleel ki salgirah se aik din pehle mujhe mutanabbah karna,set,calendar_set
+8261,ur-Latn-auto,meri agli appointment se aik ghanta pehle mujhe aik intibah bhejna,set,calendar_set
+8276,ur-Latn-auto,baraye meherbani meri agli schedule ki gayi appointment mita do,remove,calendar_remove
+8280,ur-Latn-auto,mujhe pandrah march ko reminder set karne ki zaroorat hai,set,calendar_set
+8284,ur-Latn-auto,calendar se salgirah ko hata dein,remove,calendar_remove
+8294,ur-Latn-auto,calendar mein shaamil karein aur dohrayen,set,calendar_set
+8300,ur-Latn-auto,atharah march ko shaam paanch bajay se chhay bajay taqreeb mahfooz karo,set,calendar_set
+8302,ur-Latn-auto,agle peer ki meeting khatam kar do,remove,calendar_remove
+8336,ur-Latn-auto,mera saima ke saath brunch kab hai,query,calendar_query
+8345,ur-Latn-auto,mujhe batana ke meeting kab ho gi,set,calendar_set
+8347,ur-Latn-auto,chaar december ko kya ho raha hai,query,calendar_query
+8358,ur-Latn-auto,mujhe is ke baare mein yaad dilana,set,calendar_set
+8390,ur-Latn-auto,mujhe yaad dilana meri mulaqaat ka,set,calendar_set
+8394,ur-Latn-auto,dawa lene ke liye har roz dopahar ke waqt aik yaad dehani muqarrar karein,set,calendar_set
+8404,ur-Latn-auto,mein is taqreeb ke baare mein mazeed jaanna chahta hoon,query,calendar_query
+8409,ur-Latn-auto,mera kal raat ka khana delete kar do,remove,calendar_remove
+8410,ur-Latn-auto,mera raat ka khana ki taqreeb peer ko hata do,remove,calendar_remove
+8413,ur-Latn-auto,baraahe meherbani mujhe khabardaar karein,set,calendar_set
+8414,ur-Latn-auto,jumma ko shaam paanch bajay daud ke saath raat ka khana khaane jaane ke liye yaad dilayen,set,calendar_set
+8426,ur-Latn-auto,mujhe kal aur aaj subah ke darmiyan maujooda taqribat batayen,query,calendar_query
+8430,ur-Latn-auto,meri tamaam appointments mansookh kar dein,remove,calendar_remove
+8431,ur-Latn-auto,meri tamaam tai shuda taqribat se chhutkara haasil karein,remove,calendar_remove
+8436,ur-Latn-auto,baraahe karam march mein har budh dopahar ke barah bajay dopahar ke khaane pe mulaqaat muqarrar karein,set,calendar_set
+8442,ur-Latn-auto,baraahe karam is taqreeb ke saath mere calendar mein tarmeem karein,set,calendar_set
+8460,ur-Latn-auto,mujhe mere taqribat dikhayen,query,calendar_query
+8461,ur-Latn-auto,may ke mahine ke liye mere kya mansoobe hain,query,calendar_query
+8466,ur-Latn-auto,meri budh ko subah nau bajay aik mulaqaat hai mujhe yaad dehani ka paigham bhejna,set,calendar_set
+8469,ur-Latn-auto,aaj mere calendar par kya schedule hai,query,calendar_query
+8494,ur-Latn-auto,mera aaj ka schedule kaisa lagta hai,query,calendar_query
+8496,ur-Latn-auto,kal subah ke liye meri meetings batayen,query,calendar_query
+8516,ur-Latn-auto,calendar item delete kar do,remove,calendar_remove
+8520,ur-Latn-auto,calendar app mein taqreeb shaamil karein,set,calendar_set
+8525,ur-Latn-auto,teen se paanch tak meeting ki mulaqaat,query,calendar_query
+8541,ur-Latn-auto,baraahe karam mujhe yaad dilayen,set,calendar_set
+8553,ur-Latn-auto,tahir ke saath nau a m par aik meeting mere calendar mein add kar do,set,calendar_set
+8562,ur-Latn-auto,aaj meri do p m waali meeting delete kar do,remove,calendar_remove
+8570,ur-Latn-auto,kya aap nishaan zad karein ge ke mein kal dopahar do bajay aik program mein masroof hoon,set,calendar_set
+8631,ur-Latn-auto,wo mere calendar se mita do,remove,calendar_remove
+8642,ur-Latn-auto,aaj ki meri yaad dehaniyon mein shaam chaar bajay conference call shaamil karein,set,calendar_set
+8651,ur-Latn-auto,mere calendar se is taqreeb ke baare mein batana,set,calendar_set
+8653,ur-Latn-auto,mujhe apne calendar mein waaqeya yaad dilayen,set,calendar_set
+8666,ur-Latn-auto,tamaam taqribat mere calendar se hata do,remove,calendar_remove
+8670,ur-Latn-auto,calendar se taqribat ko hata dein,remove,calendar_remove
+8674,ur-Latn-auto,meri mulaqaat subah nau bajay kahan hai,query,calendar_query
+8681,ur-Latn-auto,kya ye kisi ki salgirah hai,query,calendar_query
+8694,ur-Latn-auto,taqreeb mein ali aur ahmad shaamil hoon ge,set,calendar_set
+8730,ur-Latn-auto,baraahe karam mere calendar mein pachchis march ko hone waali meri mulaqaat ke liye aik yaad dehani muqarrar karein,set,calendar_set
+8731,ur-Latn-auto,fees book event ke liye aik baar baar yaad dehani ka alarm set karein jis mein mujhe saat april ko shirkat karni hai,set,alarm_set
+8741,ur-Latn-auto,dopahar ke do bajay ke liye alert set karein,set,alarm_set
+8762,ur-Latn-auto,is seh pehar mujhe mera schedule batao,query,calendar_query
+8766,ur-Latn-auto,kya hafta pachchis march ko meri meeting hai,query,calendar_query
+8767,ur-Latn-auto,kya sarah ki salgirah barah april ko hai,query,calendar_query
+8769,ur-Latn-auto,aane waali taqreeb ko hazaf karein,remove,calendar_remove
+8771,ur-Latn-auto,kharidaari ka daura jo mein ne tayees march ko schedule kya tha wo delete kar do,remove,calendar_remove
+8774,ur-Latn-auto,kya mera saat july ka schedule mukammal taur par khula hai,query,calendar_query
+8781,ur-Latn-auto,kya mein chaar p m par farigh hoon,query,calendar_query
+8782,ur-Latn-auto,kya meri is seh pehar ko koi meeting hai,query,calendar_query
+8791,ur-Latn-auto,is taqreeb ke baare mein mazeed maaloomaat,query,calendar_query
+8795,ur-Latn-auto,zere iltiwa yaad dehaniyan dikhayen,query,calendar_query
+8824,ur-Latn-auto,unnis tareekh ko do p m par mein ne kya schedule banaya tha,query,calendar_query
+8828,ur-Latn-auto,kya calendari taqreeb durust hai,query,calendar_query
+8846,ur-Latn-auto,kya mein ne is saal chaar july ko kuchh set kya hai,query,calendar_query
+8856,ur-Latn-auto,calendar ki tamaam taqribat delete kar do,remove,calendar_remove
+8857,ur-Latn-auto,aiman ke saath aane waali meeting yaad dilana,set,calendar_set
+8867,ur-Latn-auto,mahi ne yaad dehani ke liye alarm set kya,set,alarm_set
+8868,ur-Latn-auto,mujhe yaad dilayen ke har mangal ko subah das bajay maan ko call karni hai,set,calendar_set
+8880,ur-Latn-auto,nau a m ko kal ki meeting ka reminder set karo,set,calendar_set
+8882,ur-Latn-auto,aaj saat bajay bilal ke saath mulaqaat ke liye alarm banayen,set,alarm_set
+8888,ur-Latn-auto,ise delete kar do,remove,calendar_remove
+8900,ur-Latn-auto,har itwaar ke liye takrari reminder set karo,set,calendar_set
+8904,ur-Latn-auto,haaliya taqribat ki maaloomaat,query,calendar_query
+8912,ur-Latn-auto,chhay p m ke baad mujhe aaj ki calendar taqribat dena,query,calendar_query
+8914,ur-Latn-auto,chaar april ko meri appointment kis waqt hai,query,calendar_query
+8916,ur-Latn-auto,mera din ka kya schedule hai,query,calendar_query
+8925,ur-Latn-auto,mere calendar ke tamaam taqribat ko hazaf karein,remove,calendar_remove
+8949,ur-Latn-auto,baraye meherbani reminder mita do,remove,calendar_remove
+8958,ur-Latn-auto,khuli mulaqaat ka waqt,query,calendar_query
+8960,ur-Latn-auto,mein chahta hoon ke tum shaam ko aane waali meeting ke liye aik intibah banao,set,calendar_set
+8967,ur-Latn-auto,meri biwi ki salgirah se do din pehle mujhe yaad dilana,set,calendar_set
+8968,ur-Latn-auto,is hafte yaad dilane ke liye mujhe kuchh batao,set,calendar_set
+8975,ur-Latn-auto,aaj ke liye kaun si meetings schedule hain,query,calendar_query
+8978,ur-Latn-auto,bas mujhe apne maalik ke saath hafta bhar un hone waali aham mulaqaton se aagaah karein,set,calendar_set
+8990,ur-Latn-auto,taqreeb banao,set,calendar_set
+8992,ur-Latn-auto,mulaqatein dikhao,set,calendar_set
+9009,ur-Latn-auto,mere calendar se salgirah ki taqreeb ko hata dein,remove,calendar_remove
+9015,ur-Latn-auto,mere calendar se tamaam taqribat saaf kar do,remove,calendar_remove
+9019,ur-Latn-auto,bees se pachchis june tak meetings,query,calendar_query
+9030,ur-Latn-auto,aaj ke liye meri tibbi mulaqaat ko calendar se hata dein,remove,calendar_remove
+9043,ur-Latn-auto,calendar mein aane waali taqribat,set,calendar_set
+9053,ur-Latn-auto,mangal ko mariam ke saath meeting event ki yaad dehani set karein,set,calendar_set
+9054,ur-Latn-auto,mangal ko mariam reminder ki taqreeb,set,calendar_set
+9059,ur-Latn-auto,taqreeb ke waqt par mujhe mutanabbah karna,set,calendar_set
+9061,ur-Latn-auto,mere reminders mein kya maaloomaat hain,query,calendar_query
+9074,ur-Latn-auto,baraahe karam is taqreeb ko hata dein,remove,calendar_remove
+9088,ur-Latn-auto,mere calendar se har cheez saaf kar do,remove,calendar_remove
+9103,ur-Latn-auto,kya aaj seh pehar mere calendar par koi meeting hai,query,calendar_query
+9112,ur-Latn-auto,ise mere calendar mein shaamil karein,set,calendar_set
+9114,ur-Latn-auto,is calendari taqreeb ke liye aik takrari reminder banao,set,calendar_set
+9116,ur-Latn-auto,kya tum meri meeting dobara schedule kar sakte ho,query,calendar_query
+9124,ur-Latn-auto,mujhe agle hafte ke liye mere kaam ke calendar ki taqribat dikhao,set,calendar_set
+9149,ur-Latn-auto,naye saal ka pehla ishaiya kab shuroo hoga,query,calendar_query
+9155,ur-Latn-auto,baraye meherbani jumma ko teen bajay daanton ke doctor ki appointment add kar do,set,calendar_set
+9156,ur-Latn-auto,yaad dilana,set,calendar_set
+9175,ur-Latn-auto,kya pichhle das minute mein mera calendar aap date hua hai,query,calendar_query
+9193,ur-Latn-auto,baraye meherbani is tareekh ko dohra do,set,calendar_set
+9194,ur-Latn-auto,baraahe karam is taqreeb ko mere calendar se hata dein,remove,calendar_remove
+9197,ur-Latn-auto,mein ne is hafte kya mansooba bandi ki hai,query,calendar_query
+9198,ur-Latn-auto,mere reminders check karein,query,calendar_query
+10427,ur-Latn-auto,baraahe karam meri kharidaari ki fehrist saaf karein,remove,lists_remove
+10430,ur-Latn-auto,fehrist mein pehli cheez ko hazaf karein,remove,lists_remove
+10433,ur-Latn-auto,meri kaam ki fehrist ko hata dein,remove,lists_remove
+10440,ur-Latn-auto,meri fehrist mein koi khusoosi taqribat,query,lists_query
+10442,ur-Latn-auto,meri fehrist se waaqeyaat ko hata dein,remove,lists_remove
+10444,ur-Latn-auto,item ko hazaf karein,remove,lists_remove
+10451,ur-Latn-auto,mein aaj kya karne jaa raha hoon,query,lists_query
+10462,ur-Latn-auto,fehrist se chhutkara haasil karein,remove,lists_remove
+10471,ur-Latn-auto,mujhe aik nayi aisa karne ke liye fehrist banane ki zaroorat hai,set,lists_createoradd
+10508,ur-Latn-auto,fehrist item ko hata dein,remove,lists_remove
+10513,ur-Latn-auto,mein is hafte ki kharidaari ki fehrist banana chahta hoon,set,lists_createoradd
+10525,ur-Latn-auto,mere calendar par meri kaar ki adaigi ko hata dein,remove,lists_remove
+10534,ur-Latn-auto,aaj ki fehrist kis tarah karni hai,query,lists_query
+10538,ur-Latn-auto,baraahe karam meri kharidaari ki fehrist ko dohrayen,query,lists_query
+10565,ur-Latn-auto,tamaam fehristein hazaf karein,remove,lists_remove
+10568,ur-Latn-auto,purani mauseeqi ki fehrist ko hata dein,remove,lists_remove
+10577,ur-Latn-auto,mujhe meri tamaam fehristein dein,query,lists_query
+10579,ur-Latn-auto,mere muqaamaat ki fehrist ko dobara tarteeb dein,remove,lists_remove
+10588,ur-Latn-auto,mujhe fehrist ke mawaad dikhayen,query,lists_query
+10590,ur-Latn-auto,fehrist se doosri qataar ko hata dein,remove,lists_remove
+10608,ur-Latn-auto,item talaash karein,set,lists_createoradd
+10636,ur-Latn-auto,aik fehrist banayen jo dastiyab ho,set,lists_createoradd
+10655,ur-Latn-auto,jashn ka waqt naami fehrist ko hata dein,remove,lists_remove
+10673,ur-Latn-auto,baraahe karam darj zail fehrist ko hata dein,remove,lists_remove
+10679,ur-Latn-auto,aaj mere karne ki fehrist mein kya hai,query,lists_query
+10687,ur-Latn-auto,agar show ka waaqeya hai to is ko hata dein,remove,lists_remove
+10696,ur-Latn-auto,tabdeel karein,remove,lists_remove
+10699,ur-Latn-auto,fehrist mein maujood ashiya ke baare mein mujhe mutala karein,query,lists_query
+10709,ur-Latn-auto,ise fehrist mein shaamil karein,set,lists_createoradd
+10712,ur-Latn-auto,aik nayi fehrist banayen,set,lists_createoradd
+10718,ur-Latn-auto,kya aap is item ko fehrist se hata sakte hain,remove,lists_remove
+10731,ur-Latn-auto,meri fehrist mein kya hai padhen,query,lists_query
+10738,ur-Latn-auto,kya aap meri sauda self ki fehrist mein koi cheez shaamil kar sakte hain,set,lists_createoradd
+10743,ur-Latn-auto,is cheez ko hata dein,remove,lists_remove
+10756,ur-Latn-auto,kharidaari ki fehrist ko saaf karein,remove,lists_remove
+10757,ur-Latn-auto,meri kharidaari ki fehrist mein kaun si cheezein hain,query,lists_query
+10759,ur-Latn-auto,mujhe kharidaari ke liye meri fehrist padhen,query,lists_query
+10772,ur-Latn-auto,aaj ke schedule se meri aaj ki daanton ke doctor ki tai shuda mulaqaat ko hata dein,remove,calendar_remove
+10790,ur-Latn-auto,khatam karo item fehrist se,remove,lists_remove
+10792,ur-Latn-auto,mujhe aik fehrist banane ki zaroorat hai,set,lists_createoradd
+10804,ur-Latn-auto,meri pansari ka saamaan waali fehrist padhen,query,lists_query
+10805,ur-Latn-auto,baraahe karam mujhe wo fehrist dikhayen jo mere paas hai,query,lists_query
+10808,ur-Latn-auto,darj aakhri item ko hazaf karein,remove,lists_remove
+10812,ur-Latn-auto,meri kharidaari ki fehrist mein kele shaamil karein,set,lists_createoradd
+10816,ur-Latn-auto,aik play list banayen,set,lists_createoradd
+10824,ur-Latn-auto,ali fehrist saaf karein,remove,lists_remove
+10825,ur-Latn-auto,fehrist saaf karein,remove,lists_remove
+10828,ur-Latn-auto,sab mita do,remove,lists_remove
+10832,ur-Latn-auto,oli mein ne aage kya mansooba banaya hai,query,calendar_query
+10843,ur-Latn-auto,meri grocery fehrist se doodh nikaal dein,remove,lists_remove
+10851,ur-Latn-auto,meri dastiyab fehrist kya hain,query,lists_query
+10855,ur-Latn-auto,meri fehrist check karne ki zaroorat hai,query,lists_query
+10868,ur-Latn-auto,ali kya fehrist mein baqi hai kuchh bhi,query,lists_query
+10887,ur-Latn-auto,meri fehrist ko hazaf karein,remove,lists_remove
+10893,ur-Latn-auto,baraahe karam pansari ke saamaan ki fehrist banayen,set,lists_createoradd
+10895,ur-Latn-auto,meri fehrist se item ko hazaf karein,remove,lists_remove
+10898,ur-Latn-auto,taqreeb ke liye khareedne ke liye cheezon ki fehrist shaamil karein,set,lists_createoradd
+10909,ur-Latn-auto,ali mujhe meri fehristein padhen,query,lists_query
+10931,ur-Latn-auto,meri play list mein kya hai,query,lists_query
+10940,ur-Latn-auto,aik nayi kharidaari ki fehrist banayen,set,lists_createoradd
+10957,ur-Latn-auto,mujhe yaad dilayen ke mere paas kitne log hain,query,lists_query
+10979,ur-Latn-auto,abhi aap ki fehrist mein kya hai,query,lists_query
+10981,ur-Latn-auto,mujhe fehrist batayen,query,lists_query
+10985,ur-Latn-auto,is hafte aisa karne ki mere kaam ko hazaf karein,remove,lists_remove
+10996,ur-Latn-auto,alia mere raabte ki fehrist dalo,set,lists_createoradd
+11023,ur-Latn-auto,kharidaari ki fehrist ko hata dein,remove,lists_remove
+11024,ur-Latn-auto,karne ki fehrist ko hazaf karein,remove,lists_remove
+11026,ur-Latn-auto,fehrist mein naya item shaamil karein,set,lists_createoradd
+11029,ur-Latn-auto,fehrist mein shaamil karo,set,lists_createoradd
+11053,ur-Latn-auto,chhutkara haasil karo google fehrist se,remove,lists_remove
+11075,ur-Latn-auto,mere paas kitni fehristein hain,query,lists_query
+11081,ur-Latn-auto,meri note book mein kaun si fehristein hain,query,lists_query
+11085,ur-Latn-auto,kharidaari ki fehrist se doodh nikaal dein,remove,lists_remove
+11107,ur-Latn-auto,meri maujooda fehrist kya hai,query,lists_query
+11124,ur-Latn-auto,mere kaam ki fehrist mein ashiya ki fehrist banayen,query,lists_query
+11140,ur-Latn-auto,set ki fehrist,set,lists_createoradd
+11146,ur-Latn-auto,raabte ki fehrist mein karobari raabte shaamil karein,set,lists_createoradd
+11154,ur-Latn-auto,haaliya karne ki fehrist check karein,query,lists_query
+11157,ur-Latn-auto,baraahe karam nayi fehrist banayen,set,lists_createoradd
+11166,ur-Latn-auto,kholen google keep,query,lists_query
+11172,ur-Latn-auto,mujhe tamaam dastiyab fehrist dein,query,lists_query
+11180,ur-Latn-auto,meri party ki daawat,query,calendar_query
+11189,ur-Latn-auto,fehrist talaash karein,query,lists_query
+11204,ur-Latn-auto,ghar ki aham maaloomaat,query,lists_query
+11215,ur-Latn-auto,fehrist,query,lists_query
+11250,ur-Latn-auto,meri grocery list mujhe waapas padhen,query,lists_query
+15792,ur-Latn-auto,aaj meri kis ke saath meeting hai,query,calendar_query

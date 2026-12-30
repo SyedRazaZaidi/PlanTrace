@@ -1,0 +1,41 @@
+{
+  "resources": {
+    "en-US": {
+      "url": "https://huggingface.co/datasets/AmazonScience/massive/resolve/ed58ac423a2f4121720918bf5301577edce4ffd3/en-US/train/0000.parquet",
+      "sha256": "9c8b3ce8a96ec3b0d4aee104d8778d9f6bacdbd18f2cea232f6d8333d24401b1"
+    },
+    "ur-PK": {
+      "url": "https://huggingface.co/datasets/AmazonScience/massive/resolve/ed58ac423a2f4121720918bf5301577edce4ffd3/ur-PK/train/0000.parquet",
+      "sha256": "2efaf458f633af19d26a5e982f7a4dea24614c522b829db5fbd6ad0bc2414f42"
+    },
+    "urlex": {
+      "url": "https://huggingface.co/datasets/Anvesh-Lankala/Copy_Dakshina_Google_research_dataset/resolve/e8f545e8e822c1e7e24f65d95d222dc61289c50d/data/ur-00000-of-00001.parquet",
+      "sha256": "20d6fb4ace8563b688a416e2a2f7f421b79b63f69b69b63c710e7bbcd42a865e"
+    }
+  },
+  "intents": {
+    "21": "lists_createoradd",
+    "23": "alarm_query",
+    "30": "calendar_remove",
+    "32": "calendar_query",
+    "48": "alarm_set",
+    "50": "calendar_set",
+    "52": "alarm_remove",
+    "53": "lists_remove",
+    "59": "lists_query"
+  },
+  "source_rows_per_locale": 2617,
+  "filtered": {
+    "incomplete_dictionary": 459,
+    "ur-Latn-auto_form": 19,
+    "ur-Latn-auto_duplicate": 37,
+    "en_form": 21,
+    "quality_filter": 19,
+    "en_duplicate": 8
+  },
+  "retained": {
+    "en": 2588,
+    "ur-Latn-auto": 2083
+  },
+  "dakshina_sentences": 9759
+}
