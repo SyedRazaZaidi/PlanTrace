@@ -1,12 +1,14 @@
 """PlanTrace application server. Local by default, no third-party inference service."""
 from start09 import Handler as Previous, root, serve
 from http.server import ThreadingHTTPServer
+import general_chat, sys
 import commitments, intelligence, webbrowser, argparse, json, threading
 
 def routes(bundle=None):
     files={
         '/':'live/plantrace.html','/design.css':'live/design.css','/base.css':'live/base.css',
         '/studio.js':'live/studio.js','/features.js':'live/features.js','/icons.js':'live/icons.js','/dm.woff2':'live/dm.woff2',
+        '/visuals':'results/10/visuals.json','/overview.js':'live/overview.js','/overview.css':'live/overview.css',
         '/library':'data08/deck.json','/metrics':'results/10/metrics.json','/misses':'results/10/errors.json',
         '/study':'PlanTrace-Study.html','/experiment.csv':'results/10/predictions.csv',
         '/notebook.ipynb':'notebooks/10_PlanTrace.ipynb','/inputs.zip':'notebooks/PlanTrace-10-Data.zip',
@@ -21,7 +23,16 @@ def routes(bundle=None):
     return lookup
 
 class Handler(Previous):
+    def do_GET(self):
+        if self.path == '/chat-status':
+            chat = getattr(self.server, 'general', None)
+            status = {'available': bool(chat), 'model': chat.name if chat else None}
+            return self.send_bytes(json.dumps(status).encode(), 'application/json')
+        return super().do_GET()
+
     def do_POST(self):
+        if self.path == '/chat':
+            return general_chat.respond(self)
         if self.path=='/minutes.docx':return super().do_POST()
         if self.path!='/analyze':return self.send_error(404)
         try:
@@ -42,8 +53,18 @@ if __name__=='__main__':
     cli.add_argument('--port',type=int,default=8019)
     cli.add_argument('--no-browser',action='store_true')
     cli.add_argument('--bundle',help='Optional published project ZIP for this preview')
+    cli.add_argument('--model', help='Optional local GGUF file for General chat')
+    cli.add_argument('--runtime', action='append', default=[], help='Optional local Python package directory')
     args=cli.parse_args()
+    general = None
+    if args.model:
+        sys.path[:0] = args.runtime
+        try:
+            general = general_chat.GeneralChat(args.model)
+        except (ImportError, OSError, RuntimeError, ValueError) as exc:
+            print('General chat unavailable:', exc, flush=True)
     with ThreadingHTTPServer((args.host,args.port),Handler) as server:
+        server.general=general
         server.lookup=routes(args.bundle)
         url=f'http://{args.host}:{args.port}/'
         print('PlanTrace is ready at',url,flush=True)

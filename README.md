@@ -4,15 +4,25 @@
 
 [Run the classroom demo](START_HERE_PLANTRACE.md) · [Executed notebook](notebooks/10_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-10-Data.zip) · [Saved run](notebooks/PlanTrace-10-Run.zip)
 
+![PlanTrace overview with a deadline change, test coverage and model comparison](docs/overview.png)
+
+## Explore the project
+
+Start on **Overview**. Step through the animated message trace, select a model bar, then open a missed English or Roman Urdu case to inspect what happened. Scroll down to the notebook timeline to explore all ten stages. **Export** offers a printable report and the underlying predictions.
+
+**Workspace** shows the source conversation, a task board, a graph and meeting minutes. **Insights** follows deadlines and workload. **AI Lab**, **Challenge** and **Research** let you try variations, predict outcomes and inspect the recorded evidence.
+
 ![PlanTrace showing a bilingual conversation, the pitch deck deadline change and three tasks](docs/workspace.png)
 
 ## One conversation, one board
 
 Run **Start PlanTrace.bat** on Windows or `python3 plantrace.py` on macOS and Linux. Open [PlanTrace on your computer](http://127.0.0.1:8019/). Python 3.10+ is the only runtime dependency for the text app. Earlier launchers and reports are preserved for reproducibility.
 
-Select **Present → Class demo** to replay the original project example. Use **Ask PlanTrace** to ask about the current board and open the messages behind an answer. The assistant runs in the browser using patterns and task evidence. Use anonymized practice chats. Import and export details are in the [guide](START_HERE_PLANTRACE.md).
+Select **Present → Class demo** to replay the original project example. Use **Ask PlanTrace** to ask about the current board and open the messages behind an answer. **This board** runs in the browser using patterns and task evidence. For other topics, enable [General chat with a local language model](GENERAL_CHAT.md). The two modes keep separate histories. Use anonymized practice chats. Import and export details are in the [guide](START_HERE_PLANTRACE.md).
 
 ## What the evidence supports
+
+The animated trace and task history follow the current chat. The other charts use saved experiments. Regenerate the chart data from the saved runs with `python3 visual_data.py`. The human review covers an earlier pilot of twelve chats.
 
 | Collection | Earlier tracker | Frozen candidate | After reviewing errors |
 | --- | ---: | ---: | ---: |

@@ -1,0 +1,942 @@
+{
+ "corpus": {
+  "train": {
+   "n": 456,
+   "turns": 2133,
+   "ops": {
+    "CREATE": 912,
+    "SET_DEADLINE": 252,
+    "CANCEL": 144,
+    "REASSIGN": 228
+   },
+   "languages": {
+    "en": 700,
+    "mixed": 1162,
+    "roman_urdu": 271
+   },
+   "lengths": {
+    "5": 153,
+    "4": 225,
+    "6": 78
+   }
+  },
+  "dev": {
+   "n": 156,
+   "turns": 747,
+   "ops": {
+    "CREATE": 312,
+    "SET_DEADLINE": 96,
+    "REASSIGN": 96,
+    "CANCEL": 48
+   },
+   "languages": {
+    "mixed": 260,
+    "en": 336,
+    "roman_urdu": 151
+   },
+   "lengths": {
+    "6": 24,
+    "4": 69,
+    "5": 57,
+    "7": 6
+   }
+  }
+ },
+ "paired": {
+  "handoff": {
+   "English": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain will print the name tags by Wednesday.",
+     "Give the name tags to Noor."
+    ],
+    "actual": [
+     [
+      "name tags",
+      "Noor",
+      "WED",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "name tags",
+      "Noor",
+      "WED",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "New owner and a named task"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain name tags budh tak print karega.",
+     "Name tags Noor ko de do."
+    ],
+    "actual": [
+     [
+      "name tags",
+      "Noor",
+      "WED",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "name tags",
+      "Noor",
+      "WED",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "New owner and a named task"
+   }
+  },
+  "speaker": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "I will send the studio photos by tomorrow."
+    ],
+    "actual": [
+     [
+      "studio photos",
+      "Noor",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "studio photos",
+      "Noor",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   },
+   "Roman Urdu": {
+    "prior": 0,
+    "current": 0,
+    "post": 1,
+    "messages": [
+     "Main studio photos kal tak bhej dungi."
+    ],
+    "actual": [],
+    "expected": [
+     [
+      "studio photos",
+      "Noor",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Operation classifier"
+   }
+  },
+  "order": {
+   "English": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Tomorrow, Areeba will upload the lab manual."
+    ],
+    "actual": [
+     [
+      "lab manual",
+      "Areeba",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "lab manual",
+      "Areeba",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   },
+   "Roman Urdu": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Kal tak lab manual upload karna, Areeba."
+    ],
+    "actual": [
+     [
+      "lab manual",
+      "Areeba",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "lab manual",
+      "Areeba",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   }
+  },
+  "negation": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Hassan will prepare the rough cut by Friday.",
+     "Do not cancel the rough cut."
+    ],
+    "actual": [
+     [
+      "rough cut",
+      "Hassan",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "rough cut",
+      "Hassan",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Negated edit · the sender asked to keep the task"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Hassan rough cut Jumma tak prepare karega.",
+     "Rough cut cancel mat karna."
+    ],
+    "actual": [
+     [
+      "rough cut",
+      "Hassan",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "rough cut",
+      "Hassan",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Negated edit · the sender asked to keep the task"
+   }
+  },
+  "relative": {
+   "English": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Please send the press note the day after tomorrow, Noor."
+    ],
+    "actual": [
+     [
+      "press note",
+      "Noor",
+      "AFTER_TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "press note",
+      "Noor",
+      "AFTER_TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   },
+   "Roman Urdu": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Parson tak press note send karna, Noor."
+    ],
+    "actual": [
+     [
+      "press note",
+      "Noor",
+      "AFTER_TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "press note",
+      "Noor",
+      "AFTER_TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   }
+  },
+  "reference": {
+   "English": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Noor will share the signup link by Friday.",
+     "Move it to next Tuesday."
+    ],
+    "actual": [
+     [
+      "signup link",
+      "Noor",
+      "NEXT_TUE",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "signup link",
+      "Noor",
+      "NEXT_TUE",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Date and contextual reference"
+   },
+   "Roman Urdu": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Noor signup link Jumma tak share karegi.",
+     "Uska deadline aglay mangal kar do."
+    ],
+    "actual": [
+     [
+      "signup link",
+      "Noor",
+      "NEXT_TUE",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "signup link",
+      "Noor",
+      "NEXT_TUE",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Date and contextual reference"
+   }
+  },
+  "noise": {
+   "English": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain will uplod the reading list by Tuesday."
+    ],
+    "actual": [
+     [
+      "reading list",
+      "Zain",
+      "TUE",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "reading list",
+      "Zain",
+      "TUE",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain reading list mangal tak uplod karega."
+    ],
+    "actual": [
+     [
+      "reading list",
+      "Zain",
+      "TUE",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "reading list",
+      "Zain",
+      "TUE",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   }
+  },
+  "hypothesis": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Maybe Noor could print the revised map tomorrow?"
+    ],
+    "actual": [],
+    "expected": [],
+    "reason": "Question, negation or tentative statement"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Shayad Noor revised map kal print kar de?"
+    ],
+    "actual": [],
+    "expected": [],
+    "reason": "Question, negation or tentative statement"
+   }
+  },
+  "done": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Areeba will send the welcome letter by Sunday.",
+     "Welcome letter is done."
+    ],
+    "actual": [
+     [
+      "welcome letter",
+      "Areeba",
+      "SUN",
+      "DONE"
+     ]
+    ],
+    "expected": [
+     [
+      "welcome letter",
+      "Areeba",
+      "SUN",
+      "DONE"
+     ]
+    ],
+    "reason": "Completion with matching title"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Areeba welcome letter itwaar tak send karegi.",
+     "Welcome letter ho gaya."
+    ],
+    "actual": [
+     [
+      "welcome letter",
+      "Areeba",
+      "SUN",
+      "DONE"
+     ]
+    ],
+    "expected": [
+     [
+      "welcome letter",
+      "Areeba",
+      "SUN",
+      "DONE"
+     ]
+    ],
+    "reason": "Completion with matching title"
+   }
+  },
+  "correction": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain will prepare the risk table by Monday.",
+     "Move the risk table to Thursday."
+    ],
+    "actual": [
+     [
+      "risk table",
+      "Zain",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "risk table",
+      "Zain",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named task and revised deadline"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain risk table peer tak prepare karega.",
+     "Risk table peer nahi, jumeraat."
+    ],
+    "actual": [
+     [
+      "risk table",
+      "Zain",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "risk table",
+      "Zain",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named task and revised deadline"
+   }
+  },
+  "question": {
+   "English": {
+    "prior": 0,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Hassan will print the cue cards by Thursday.",
+     "Who has the cue cards?"
+    ],
+    "actual": [
+     [
+      "cue cards",
+      "Hassan",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "cue cards",
+      "Hassan",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Information request · no change requested"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Hassan cue cards jumeraat tak print karega.",
+     "Cue cards kis ke paas hain?"
+    ],
+    "actual": [
+     [
+      "cue cards",
+      "Hassan",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "cue cards",
+      "Hassan",
+      "THU",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Question, negation or tentative statement"
+   }
+  },
+  "ambiguity": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Areeba will prepare the floor plan by Monday.",
+     "Noor will prepare the site plan by Monday.",
+     "Cancel the Monday task."
+    ],
+    "actual": [
+     [
+      "floor plan",
+      "Areeba",
+      "MON",
+      "ACTIVE"
+     ],
+     [
+      "site plan",
+      "Noor",
+      "MON",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "floor plan",
+      "Areeba",
+      "MON",
+      "ACTIVE"
+     ],
+     [
+      "site plan",
+      "Noor",
+      "MON",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Several tasks share this deadline"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Areeba floor plan peer tak prepare karegi.",
+     "Noor site plan peer tak prepare karegi.",
+     "Peer wala kaam hata do."
+    ],
+    "actual": [
+     [
+      "floor plan",
+      "Areeba",
+      "MON",
+      "ACTIVE"
+     ],
+     [
+      "site plan",
+      "Noor",
+      "MON",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "floor plan",
+      "Areeba",
+      "MON",
+      "ACTIVE"
+     ],
+     [
+      "site plan",
+      "Noor",
+      "MON",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Several tasks share this deadline"
+   }
+  },
+  "polite": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Hassan, please prepare the volunteer rota by Saturday."
+    ],
+    "actual": [
+     [
+      "volunteer rota",
+      "Hassan",
+      "SAT",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "volunteer rota",
+      "Hassan",
+      "SAT",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Hassan, volunteer rota hafta tak bana dena."
+    ],
+    "actual": [
+     [
+      "volunteer rota",
+      "Hassan",
+      "SAT",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "volunteer rota",
+      "Hassan",
+      "SAT",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Named assignment and stated deadline"
+   }
+  },
+  "news": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain will send the booth list by Friday.",
+     "Friday practice was called off."
+    ],
+    "actual": [
+     [
+      "booth list",
+      "Zain",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "booth list",
+      "Zain",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Outside event · a matching weekday alone cannot identify a task"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Zain booth list Jumma tak send karega.",
+     "Jumma ki practice cancel ho gayi."
+    ],
+    "actual": [
+     [
+      "booth list",
+      "Zain",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "expected": [
+     [
+      "booth list",
+      "Zain",
+      "FRI",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "Outside event · a matching weekday alone cannot identify a task"
+   }
+  },
+  "slang": {
+   "English": {
+    "prior": 0,
+    "current": 0,
+    "post": 1,
+    "messages": [
+     "Noor is handling the cost sheet for tomorrow."
+    ],
+    "actual": [],
+    "expected": [
+     [
+      "cost sheet",
+      "Noor",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "No active task"
+   },
+   "Roman Urdu": {
+    "prior": 0,
+    "current": 0,
+    "post": 1,
+    "messages": [
+     "Kal wali cost sheet Noor ke zimme hai."
+    ],
+    "actual": [],
+    "expected": [
+     [
+      "cost sheet",
+      "Noor",
+      "TOMORROW",
+      "ACTIVE"
+     ]
+    ],
+    "reason": "No active task"
+   }
+  },
+  "unconfirmed": {
+   "English": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "We might send the rehearsal clip tomorrow."
+    ],
+    "actual": [],
+    "expected": [],
+    "reason": "Question, negation or tentative statement"
+   },
+   "Roman Urdu": {
+    "prior": 1,
+    "current": 1,
+    "post": 1,
+    "messages": [
+     "Ho sakta hai kal rehearsal clip bhej dein."
+    ],
+    "actual": [],
+    "expected": [],
+    "reason": "Operation classifier"
+   }
+  }
+ },
+ "components": {
+  "Roman Urdu events": {
+   "n": 1526,
+   "correct": 1476,
+   "matrix": [
+    [
+     752,
+     37
+    ],
+    [
+     13,
+     724
+    ]
+   ],
+   "classes": [
+    "0",
+    "1"
+   ],
+   "f1": 0.9672235653544066,
+   "baseline": 737,
+   "prior": "1"
+  },
+  "English actions": {
+   "n": 634,
+   "correct": 594,
+   "matrix": [
+    [
+     272,
+     14,
+     3
+    ],
+    [
+     14,
+     192,
+     2
+    ],
+    [
+     2,
+     5,
+     130
+    ]
+   ],
+   "classes": [
+    "set",
+    "query",
+    "remove"
+   ],
+   "f1": 0.9383859196735614,
+   "baseline": 289,
+   "prior": "set"
+  },
+  "Romanized actions": {
+   "n": 414,
+   "correct": 386,
+   "matrix": [
+    [
+     145,
+     14,
+     2
+    ],
+    [
+     8,
+     143,
+     1
+    ],
+    [
+     0,
+     3,
+     98
+    ]
+   ],
+   "classes": [
+    "set",
+    "query",
+    "remove"
+   ],
+   "f1": 0.9368435251168429,
+   "baseline": 161,
+   "prior": "set"
+  }
+ },
+ "repair": {
+  "Typos": {
+   "n": 24,
+   "before": 12,
+   "after": 24
+  },
+  "Free order": {
+   "n": 24,
+   "before": 12,
+   "after": 24
+  },
+  "Date": {
+   "n": 24,
+   "before": 23,
+   "after": 24
+  }
+ }
+}

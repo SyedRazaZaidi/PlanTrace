@@ -46,3 +46,6 @@ PlanTrace-Tasks.csv
 PlanTrace.ics
 *.bundle
 .env.local
+
+# Optional general-chat model weights
+*.gguf

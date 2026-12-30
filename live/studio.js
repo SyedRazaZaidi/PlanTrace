@@ -42,7 +42,8 @@ const day = (d) =>
         AFTER_TOMORROW: 'Day after tomorrow',
       }[d] || 'No date';
 const tabs = [
-  ['desk', 'grid', 'Workspace'],
+  ['overview', 'grid', 'Overview'],
+  ['desk', 'chat', 'Workspace'],
   ['insights', 'stats', 'Insights'],
   ['lab', 'flask', 'AI Lab'],
   ['game', 'cup', 'Challenge'],
@@ -151,7 +152,7 @@ let title = samples[0][0],
   D = null,
   sel = 3,
   board = 'tasks',
-  view = 'desk',
+  view = 'overview',
   choices = {},
   timer = 0,
   busy = false,
@@ -267,6 +268,7 @@ async function apply(m = chat, c = choices, n = names, after = null) {
     sel = m.length - 1;
     after?.();
     if (view === 'desk') workspace();
+    else if (view === 'overview') overviewPage();
     if (D.events.at(-1)?.op === 'COMPLETE' && D.events.at(-1).resolution === 'RESOLVED') party();
   } catch (err) {
     note(err.message);
@@ -292,33 +294,7 @@ function party() {
   }
 }
 function header() {
-  paint('logo', ico('traceLogo', 27));
-  paint('nav', tabs.map(([k, i, s]) => b('view:' + k, i, s, k === view ? 'chosen' : '')).join(''));
-  paint(
-    'tools',
-    b(
-      'theme',
-      document.documentElement.classList.contains('night') ? 'sun' : 'moon',
-      '',
-      'plain slim',
-      'Switch theme',
-    ) +
-      (savedDesk
-        ? b('demo', 'prev', 'Return', 'slim')
-        : document.body.classList.contains('present')
-          ? b('demo', 'play', 'Class demo', 'slim')
-          : '') +
-      b(
-        'present',
-        'present',
-        '<span class="hideS">' +
-          (document.body.classList.contains('present') ? 'Exit' : 'Present') +
-          '</span>',
-        'slim',
-        'Presentation mode',
-      ) +
-      b('ask', 'spark', 'Ask PlanTrace', 'askTop'),
-  );
+  shellHeader();
 }
 const heading = (t, desc, options = '') =>
   `<div class="row heading"><div class="flex"><h1>${esc(t)}</h1><p>${desc}</p></div><div class="group">${options}</div></div>`;
@@ -1124,10 +1100,10 @@ A.runLab = async () => {
   if (id !== labToken) return;
   const render = (label, txt, d) =>
     `<div class="box"><div class="over">${label}</div><p class="boardText">${txt}</p><div class="gap">${tableBoard(d)}</div></div>`;
-  out.innerHTML = `<h3>${shape(d) === shape(e) ? 'Same board and open-question count' : 'The result changed'}</h3><div class="compare" id="side">${render(k === 'pair' ? 'Original' : 'Baseline', k === 'pair' ? diff(msg1, msg) : '', d)}${render(k === 'pair' ? 'Revision' : 'PlanTrace', k === 'pair' ? diff(msg, msg1) : '', e)}</div><label>Focus on either side<input type="range" min="30" max="70" value="50" id="splitter"></label>`;
+  out.innerHTML = `<h3>${shape(d) === shape(e) ? 'Same board and open-question count' : 'The result changed'}</h3><div class="compare" id="comparisonSides">${render(k === 'pair' ? 'Original' : 'Baseline', k === 'pair' ? diff(msg1, msg) : '', d)}${render(k === 'pair' ? 'Revision' : 'PlanTrace', k === 'pair' ? diff(msg, msg1) : '', e)}</div><label>Focus on either side<input type="range" min="30" max="70" value="50" id="splitter"></label>`;
   $('splitter').oninput = () => {
     let v = +$('splitter').value,
-      s = $('side');
+      s = $('comparisonSides');
     if (innerWidth > 570) s.style.gridTemplateColumns = v + 'fr ' + (100 - v) + 'fr';
     [...s.children].forEach((o, i) => o.classList.toggle('focal', i ? v < 48 : v > 52));
   };
@@ -1221,6 +1197,7 @@ A.theme = () => {
 };
 A.present = () => {
   document.body.classList.toggle('present');
+  closeDrawer();
   header();
 };
 A.palette = () => {
@@ -1263,17 +1240,30 @@ A.cmd = (k, ...args) => {
   return A[k](...args);
 };
 A.view = (id) => {
-  if (!D) return;
+  if (!D || !tabs.some((t) => t[0] === id)) return;
   stop();
   labToken++;
   challengeId++;
   view = id;
+  closeDrawer();
   header();
-  ({ desk: workspace, insights: insights, lab: labView, game: gameView, study: studyView })[view]();
+  if (currentPage() !== id) history.pushState({}, '', '#' + route(id));
+  ({
+    overview: overviewPage,
+    desk: workspace,
+    insights: insights,
+    lab: labView,
+    game: gameView,
+    study: studyView,
+  })[view]();
   window.scrollTo(0, 0);
 };
 document.addEventListener('keydown', (e) => {
   if ($('assistant').open) return;
+  if (e.key === 'Escape' && document.body.classList.contains('navOpen')) {
+    closeDrawer();
+    return;
+  }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
     e.preventDefault();
     stopVoice();

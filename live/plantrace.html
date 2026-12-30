@@ -7,12 +7,18 @@
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="/base.css" />
     <link rel="stylesheet" href="/design.css" />
+    <link rel="stylesheet" href="/overview.css" />
   </head>
   <body>
+    <button id="screen" data-do="drawer" aria-label="Close menu"></button>
+    <aside id="side">
+      <div class="brand"><span id="logo" class="symbol"></span>PlanTrace</div>
+      <nav id="nav" aria-label="Main"></nav>
+      <div id="sidebarEnd"></div>
+    </aside>
     <header>
       <div class="top">
-        <div class="brand"><span id="logo" class="symbol"></span>PlanTrace</div>
-        <nav id="nav" aria-label="Main"></nav>
+        <div id="crumbs"></div>
         <div class="group" id="tools"></div>
       </div>
     </header>
@@ -30,6 +36,7 @@
     <div id="print"></div>
     <script src="/icons.js"></script>
     <script src="/studio.js"></script>
+    <script src="/overview.js"></script>
     <script src="/features.js"></script>
   </body>
 </html>

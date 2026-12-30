@@ -8,11 +8,17 @@ Extract the entire ZIP. Install Python 3.10 or newer if it is missing. On Window
 
 In the download, **source** contains the repository files, including the ten notebooks, their input archives, test suites and earlier studies. Only the main launcher is needed. Open **PlanTrace-Study.html** for an offline reading copy.
 
+## Start with the visual overview
+
+Choose a message with the arrows in the top graphic, then select its result to see the evidence. Try a model bar or an orange cell in **Bilingual transfer**. Switch from **Frozen** to **After fixes** to explain how debugging changed the result. **Export** offers a printable summary. Select **Open workspace** to try your own chat.
+
+**Ask PlanTrace** has two modes. **This board** cites messages. **General chat** accepts other questions and follow-ups using an optional language model on the app server. Its answers can be wrong. The download includes setup instructions in **GENERAL_CHAT.md** inside the source folder. The model weights are a separate download.
+
 ## A three-minute classroom demonstration
 
 1. Open **Present → Class demo**. Two tasks share a Friday deadline. The correction moves only the slides to Monday and gives them to Ayesha. Drag the replay slider back to see the earlier state. Finish the replay and select **See reasoning** to inspect both operations and their evidence.
-2. Select **Ask PlanTrace**. Type “Who owns the slides?” and then “When is it due?” Select a message reference to see the source. Use **Return** and **Exit** to restore the previous workspace.
-3. Choose **Examples → Two Friday deadlines**. Read “Jumma wala kaam hata do.” Both tasks fit. Type **room map** to cancel just that task, **dono** for both or **rehne do** to keep both. Open Graph to trace a task. Open Minutes for responsibilities, changes and deadlines.
+2. Select **Ask PlanTrace → This board**. Type “Who owns the slides?” and then “When is it due?” Select a message reference to see the source. Use **Return** and **Exit** to restore the previous workspace.
+3. Choose **Workspace → Examples → Two Friday deadlines**. Read “Jumma wala kaam hata do.” Both tasks fit. Type **room map** to cancel just that task, **dono** for both or **rehne do** to keep both. Open Graph to trace a task. Open Minutes for responsibilities, changes and deadlines.
 4. Try **Insights**. Choose the meeting date, select a calendar cell, and inspect a person's workload. Task counts do not measure time or effort.
 5. Try **AI Lab → Model comparison**. The same chat goes through the earlier baseline and current app. In **Challenge → Teacher’s chat**, invite a new example and a prediction. A classroom vote stays separate from the research.
 6. In **Research**, explain why the frozen 29/32 result is the fresh scripted test and the 32/32 result checks repairs on known cases. Earlier reviewer counts concern a different study.
@@ -26,7 +32,7 @@ In the download, **source** contains the repository files, including the ten not
 
 ## Boundaries
 
-The read-only assistant searches the displayed plan and cites messages. It uses a small set of English and Roman Urdu question patterns and does not search the internet. Use full task titles and the listed participant names. The cue highlights and evidence labels are explanations, not calibrated probabilities. Review a date before importing a calendar file. For commitments, kal means tomorrow, parson means the day after tomorrow and “next Thursday” is Thursday in the following Monday–Sunday week. The meeting date applies to all turns, including imported chats.
+The board assistant searches the displayed plan and cites messages. It uses a small set of English and Roman Urdu question patterns and does not search the internet. Use full task titles and the listed participant names. The cue highlights and evidence labels are explanations, not calibrated probabilities. Review a date before importing a calendar file. For commitments, kal means tomorrow, parson means the day after tomorrow and “next Thursday” is Thursday in the following Monday–Sunday week. The meeting date applies to all turns, including imported chats.
 
 Use fictional or anonymized examples with permission. The browser parses imports and sends the confirmed selection to the running Python server. The cloud preview processes that text in the workspace. Use the downloaded app locally for sensitive data. Optional speech recognition may use a browser provider. The app keeps no chat database. Export work before replacing a conversation or reloading the page.
 

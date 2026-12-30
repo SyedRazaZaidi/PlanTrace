@@ -235,7 +235,7 @@ A.samples = async () => {
 A.dataInfo = () =>
   modal(
     'Your data',
-    `<p>Chats stay in this tab until reload or replacement. The Python tracker processes text on this app’s server in memory. The cloud preview sends selected messages to your workspace. Use the downloadable app on your own computer for local processing. The assistant searches the current board inside your browser.</p><p>Use fictional or anonymized conversations with permission. Dictation is optional and may use an online speech service. Files you export can include chat text and names.</p>`,
+    `<p>Chats stay in this tab until reload or replacement. The Python tracker processes text on this app’s server in memory. The cloud preview sends selected messages to your workspace. Use the downloadable app on your own computer for local processing. This board searches the current conversation inside your browser. General chat sends your question and up to three prior exchanges from that tab to a model on the app server. It does not send the task board. General chat stays in this page until you clear it or reload. Avoid sensitive information.</p><p>Use fictional or anonymized conversations with permission. Dictation is optional and may use an online speech service. Files you export can include chat text and names.</p>`,
   );
 function parseChat(raw) {
   const rows = [];
@@ -304,7 +304,8 @@ let dialogue = [],
 function clearBot() {
   dialogue = [];
   lastTasks = [];
-  if (assistant.open) assistant.close();
+  drafts.board = '';
+  if (assistant.open && chatMode === 'board') assistant.close();
 }
 const who = (t) => t.owner || 'Unassigned',
   openTasks = () => D.tasks.filter((t) => t.status === 'ACTIVE');
@@ -466,49 +467,180 @@ function answer(question) {
     ...tasks.map(row),
   ];
 }
+// Board and general questions keep separate histories and separate inference paths.
+let chatMode = 'board',
+  modelStatus = null,
+  generating = null;
+const generalLog = [],
+  drafts = { board: '', general: '' };
+const prompts = {
+  board: ['What changed?', 'Who owns what?', 'Kal kya due hai?', 'Workload'],
+  general: ['What is NLP?', 'How does rain form?', 'Explain overfitting with an example.'],
+};
+function replyHtml(text) {
+  return esc(text).replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>');
+}
 function botLog() {
   const body = $('botLog');
-  body.innerHTML = dialogue
+  const rows = chatMode === 'board' ? dialogue : generalLog;
+  body.innerHTML = rows
     .map(
       (r) =>
-        `<div class="${r.me ? 'me' : 'botReply'}">${esc(r.text)}<div class="group">${[...new Set(r.ids || [])].map((i) => b('cite:' + i, '', 'Message ' + i, 'slim')).join('')}</div></div>`,
+        `<div class="${r.me ? 'me' : 'botReply'}"><span>${r.me ? esc(r.text) : replyHtml(r.text)}</span>${r.ids?.length ? '<div class="group">' + [...new Set(r.ids)].map((i) => b('cite:' + i, '', 'Message ' + i, 'slim')).join('') + '</div>' : ''}${r.pending ? '<i class="thinking" aria-label="Generating answer"></i>' : ''}${r.note ? '<small>' + esc(r.note) + '</small>' : ''}</div>`,
     )
     .join('');
   body.scrollTop = body.scrollHeight;
 }
-A.ask = () => {
-  if (!D) return;
-  stop();
-  if (dlg.open) dlg.close();
-  if (!dialogue.length)
+function showBot() {
+  const general = chatMode === 'general';
+  const ready = !general || modelStatus?.available;
+  const pending = general && generating;
+  const intro = !modelStatus
+    ? 'Checking for a local model…'
+    : ready
+      ? 'Ask a question about a topic, get a study tip or explore an idea. I can follow up on recent questions here. I can’t see your task board or browse the web.'
+      : 'General chat needs an optional local model. Open GENERAL_CHAT.md in the project download for setup. This board works without it.';
+  if (general && !generalLog.some((r) => r.me))
+    generalLog.splice(0, generalLog.length, { text: intro });
+  if (!general && !dialogue.length)
     dialogue.push({
       text:
         'Ask me about “' +
         title +
         '” in English or Roman Urdu. I can show the messages behind each answer.',
     });
-  assistant.innerHTML = `<div class="paneltop row"><h2>${ico('spark')} Ask PlanTrace</h2><div class="group">${b('wipe', 'restart', '', 'slim plain', 'Clear questions') + b('hideBot', 'x', '', 'slim plain', 'Close assistant')}</div></div>
- <div id="botLog" role="log" aria-live="polite"></div><div class="botInput"><div class="group">${['What changed?', 'Who owns what?', 'Kal kya due hai?', 'Workload'].map((v, i) => b('prompt:' + i, '', v, 'slim soft')).join('')}</div>
- <form id="botForm"><input id="question" placeholder="Ask about this chat…" aria-label="Your question" maxlength="220" autocomplete="off"><button type="submit" class="primary" aria-label="Ask">${ico('send9')}</button></form><small>Read-only · Searches this board in your browser</small></div>`;
+  assistant.innerHTML = `<div class="paneltop row"><h2>${ico('spark')} Ask PlanTrace</h2><div class="group">${b('wipe', 'restart', '', 'slim plain', 'Clear this chat') + b('hideBot', 'x', '', 'slim plain', 'Close assistant')}</div></div>
+ <div class="botModes" role="group" aria-label="Answer source">
+ <button data-do="botMode:board" aria-pressed="${!general}">${ico('stack9', 16)}This board</button>
+ <button data-do="botMode:general" aria-pressed="${general}">${ico('globe', 16)}General chat</button></div>
+ <div class="botSource">${general ? (ready ? esc(modelStatus.model) + ' · No web access' : 'Local language model') : 'Current conversation · With message references'}</div>
+ <div id="botLog" role="log" aria-live="polite"></div>
+ <div class="botInput">${
+   ready
+     ? `<div class="group">${prompts[chatMode].map((v, i) => b('prompt:' + i, '', v, 'slim soft')).join('')}</div>
+ <form id="botForm"><input id="question" placeholder="${general ? 'Ask a general question…' : 'Ask about this chat…'}" aria-label="Your question" maxlength="${general ? 1200 : 220}" autocomplete="off">
+ ${pending ? b('stopReply', 'pause', 'Stop', 'primary') : '<button type="submit" class="primary" aria-label="Ask">' + ico('send9') + '</button>'}</form>
+ <small>${general ? 'Only this Q&A goes to the app server. AI can make mistakes.' : 'Read-only · Searches this board in your browser'}</small>`
+     : b('botMode:board', 'stack9', 'Ask about this board', 'soft')
+ }</div>`;
   if (!assistant.open) assistant.showModal();
   botLog();
-  $('question').focus();
+  if (!ready) return;
+  const input = $('question');
+  input.value = drafts[chatMode];
+  input.oninput = () => {
+    drafts[chatMode] = input.value;
+  };
+  if (pending) {
+    assistant.querySelectorAll('.botInput .group button').forEach((el) => (el.disabled = true));
+  } else input.focus();
   $('botForm').onsubmit = (e) => {
     e.preventDefault();
-    let q = $('question').value.trim();
-    if (!q) return;
+    const q = input.value.trim();
+    if (!q || pending) return;
+    drafts[chatMode] = '';
+    input.value = '';
+    if (general) return askGeneral(q);
     dialogue.push({ text: q, me: true }, ...answer(q));
-    $('question').value = '';
     botLog();
-    $('question').focus();
+    input.focus();
   };
+}
+A.ask = () => {
+  if (!D) return;
+  stop();
+  if (dlg.open) dlg.close();
+  showBot();
 };
+A.botMode = async (mode) => {
+  chatMode = mode;
+  showBot();
+  if (mode === 'general' && !modelStatus?.available) {
+    try {
+      const response = await fetch('/chat-status');
+      if (!response.ok) throw Error();
+      modelStatus = await response.json();
+    } catch {
+      modelStatus = { available: false };
+    }
+    if (assistant.open && chatMode === mode) showBot();
+  }
+};
+async function askGeneral(question) {
+  const controller = new AbortController();
+  generating = controller;
+  const history = generalLog
+    .filter((r) => r.complete)
+    .slice(-6)
+    .map((r) => ({ role: r.me ? 'user' : 'assistant', content: r.text.slice(0, 1800) }));
+  history.push({ role: 'user', content: question });
+  const user = { text: question, me: true },
+    reply = { text: '', pending: true };
+  generalLog.push(user, reply);
+  showBot();
+  const visible = () => assistant.open && chatMode === 'general' && controller === generating;
+  let ended = false;
+  try {
+    const response = await fetch('/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ messages: history }),
+      signal: controller.signal,
+    });
+    if (!response.ok) {
+      reply.note = (await response.json()).error || 'Please try again.';
+      return;
+    }
+    const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+    let buffer = '';
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      const lines = (buffer + value).split('\n');
+      buffer = lines.pop();
+      for (const line of lines) {
+        if (!line) continue;
+        const event = JSON.parse(line);
+        if (event.text) reply.text += event.text;
+        if (event.truncated) reply.note = 'Length limit reached. Ask a follow-up to continue.';
+        if (event.error) reply.note = event.error;
+        if (event.done) ended = true;
+      }
+      if (visible()) {
+        const log = $('botLog'),
+          nearEnd = log.scrollHeight - log.scrollTop - log.clientHeight < 60;
+        log.lastElementChild.querySelector('span').innerHTML = replyHtml(reply.text);
+        if (nearEnd) log.scrollTop = log.scrollHeight;
+      }
+    }
+    if (ended && reply.text.trim()) user.complete = reply.complete = true;
+    else if (!reply.note) reply.note = 'No complete answer received. Please try again.';
+  } catch (e) {
+    reply.note = controller.signal.aborted
+      ? 'Reply stopped.'
+      : 'Connection interrupted. Please try again.';
+  } finally {
+    reply.pending = false;
+    const repaint = visible();
+    if (generating === controller) generating = null;
+    if (repaint) showBot();
+  }
+}
+A.stopReply = () => generating?.abort();
 A.wipe = () => {
-  clearBot();
-  A.ask();
+  drafts[chatMode] = '';
+  if (chatMode === 'general') {
+    A.stopReply();
+    generating = null;
+    generalLog.length = 0;
+  } else {
+    dialogue = [];
+    lastTasks = [];
+  }
+  showBot();
 };
 A.prompt = (i) => {
-  $('question').value = document.querySelector('[data-do="prompt:' + i + '"]').textContent;
+  $('question').value = prompts[chatMode][i];
   $('botForm').requestSubmit();
 };
 A.hideBot = () => assistant.close();
@@ -745,17 +877,27 @@ document.addEventListener('change', (e) => {
   if (e.target.id === 'date' && e.target.value) meetingDate = e.target.value;
 });
 
-Promise.all(['/metrics', '/misses', '/available'].map((p) => fetch(p).then((r) => r.json())))
+Promise.all(
+  ['/metrics', '/misses', '/available', '/visuals'].map((p) => fetch(p).then((r) => r.json())),
+)
   .then((data) => {
-    [stats, misses, available] = data;
+    [stats, misses, available, overviewData] = data;
+    if (view === 'overview' && D) overviewPage();
     if (view === 'study') studyView();
   })
-  .catch(() => note('Study files unavailable. Please reload.'));
+  .catch(() => {
+    studyFailed = true;
+    if (view === 'overview') overviewPage();
+    note('Study files unavailable. Please reload.');
+  });
 
 let savedDesk = null;
+view = currentPage();
 header();
-workspace();
-apply();
+paint('main', '<p class="pad">Opening PlanTrace…</p>');
+apply().then(() => {
+  if (D && view !== 'desk' && view !== 'overview') A.view(view);
+});
 A.demo = async () => {
   if (busy || !D) return;
   if (dlg.open) dlg.close();
@@ -793,7 +935,7 @@ A.demo = async () => {
     dialogue,
     lastTasks,
   };
-  view = 'desk';
+  if (view !== 'desk') A.view('desk');
   await apply(sample(8), {}, [], () => {
     savedDesk = prior;
     title = samples[8][0];
