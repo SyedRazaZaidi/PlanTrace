@@ -1,0 +1,190 @@
+{
+  "study": "PT08-12-b6b8256552de99fe",
+  "counts": {
+    "Both": {
+      "labels": [
+        {
+          "move2": 3,
+          "drop2": 2,
+          "drop1": 3,
+          "give2": 1,
+          "move1": 1,
+          "keep": 1,
+          "give1": 1
+        },
+        {
+          "keep": 5,
+          "drop1": 2,
+          "drop2": 1,
+          "give2": 1,
+          "move1": 1,
+          "move2": 1,
+          "give1": 1
+        }
+      ],
+      "same_action": 8,
+      "unsure_ratings": 5
+    },
+    "English": {
+      "labels": [
+        {
+          "move2": 1,
+          "drop2": 1,
+          "move1": 1,
+          "drop1": 1,
+          "keep": 1,
+          "give1": 1
+        },
+        {
+          "keep": 3,
+          "move1": 1,
+          "drop1": 1,
+          "give1": 1
+        }
+      ],
+      "same_action": 4,
+      "unsure_ratings": 3
+    },
+    "Roman Urdu": {
+      "labels": [
+        {
+          "drop1": 2,
+          "move2": 2,
+          "drop2": 1,
+          "give2": 1
+        },
+        {
+          "keep": 2,
+          "drop1": 1,
+          "drop2": 1,
+          "give2": 1,
+          "move2": 1
+        }
+      ],
+      "same_action": 4,
+      "unsure_ratings": 2
+    }
+  },
+  "cases": [
+    {
+      "id": "a75932e45",
+      "lang": "English",
+      "agreed": false,
+      "uncertain": true,
+      "matches": {
+        "old": null,
+        "new": null
+      }
+    },
+    {
+      "id": "2f45fb667",
+      "lang": "English",
+      "agreed": false,
+      "uncertain": true,
+      "matches": {
+        "old": null,
+        "new": null
+      }
+    },
+    {
+      "id": "5706fe494",
+      "lang": "Roman Urdu",
+      "agreed": false,
+      "uncertain": true,
+      "matches": {
+        "old": null,
+        "new": null
+      }
+    },
+    {
+      "id": "cee481399",
+      "lang": "Roman Urdu",
+      "agreed": false,
+      "uncertain": true,
+      "matches": {
+        "old": null,
+        "new": null
+      }
+    },
+    {
+      "id": "3c023239a",
+      "lang": "Roman Urdu",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": false,
+        "new": false
+      }
+    },
+    {
+      "id": "425f1998c",
+      "lang": "Roman Urdu",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": true,
+        "new": true
+      }
+    },
+    {
+      "id": "f2dee8faf",
+      "lang": "Roman Urdu",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": true,
+        "new": true
+      }
+    },
+    {
+      "id": "3a73dd3b8",
+      "lang": "English",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": true,
+        "new": true
+      }
+    },
+    {
+      "id": "bd817cd0f",
+      "lang": "English",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": true,
+        "new": true
+      }
+    },
+    {
+      "id": "37e60db19",
+      "lang": "English",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": true,
+        "new": true
+      }
+    },
+    {
+      "id": "3aff6e6cc",
+      "lang": "Roman Urdu",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": true,
+        "new": true
+      }
+    },
+    {
+      "id": "8d103e9f6",
+      "lang": "English",
+      "agreed": true,
+      "uncertain": false,
+      "matches": {
+        "old": true,
+        "new": true
+      }
+    }
+  ]
+}

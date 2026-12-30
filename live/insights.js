@@ -44,7 +44,7 @@ function renderCharts(){
  (cases.length?'<div class="statGrid">'+panel('board','Action matrix','<div id="matrix"></div><p class="muted micro">Rows show expected actions. Columns show predictions. Select a cell to see its messages. Freeform chats have no single focus turn.</p>','<button class="textBtn" id="resetGrid">Reset</button>')+panel('lab','Case explorer','<div id="cases"></div>','<select id="caseFilter" aria-label="Filter cases">'+opts({miss:'Board errors',ok:'Exact boards',all:'All chats'},filterBy)+'</select>')+'</div>':'')+
  panel('settings','When should the tracker ask?',coverageWidget(),'<select id="curveModel" aria-label="Linker in coverage study"><option value="State">PlanTrace 04</option><option value="Text">Text matching</option></select>','curveBox')+
  panel('stats','Training history',training(),'<span class="muted micro">Notebook 04</span>','trainCard')+
- '<div class="callout">'+ico('info',17)+'<span>These internal results describe constructed scenarios. Human validation is pending. Different sets can share scenarios and should not be added together.</span></div>');
+ '<div class="callout">'+ico('info',17)+'<span>These internal results describe constructed scenarios. For the separate 12-chat pilot, open Studio 08 and choose Review results. Different sets can share scenarios and should not be added together.</span></div>');
  $('lessResults').onclick=()=>{summaryResults()};
  $('cohort').onchange=e=>{cohort=e.target.value;algorithm=Object.keys(study[cohort].metrics).at(-1);cell=null;filterBy='miss';renderCharts()};
  $('measure').onchange=e=>{metric=e.target.value;renderCharts()};
@@ -103,7 +103,7 @@ function resource(key,label,icon='download',open=false,cl='soft'){
 }
 function reviewPage(){
  const parts=[['Training',92,'#229472'],['Development',32,'#9388d7'],['Test',36,'#e89a56']];
- html('study',heading('Human review','Independent checks for Roman Urdu and English',resource('/review','Open review form','rise',true,'primary'))+
+ html('study',heading('Earlier review · 05','For the current pilot, select Studio 08 → Review results',resource('/review','Open review form','rise',true,'primary'))+
  '<div class="statGrid">'+panel('users','Planned sample','<div class="overview">'+ring(160/792,'20.2%','Sample share')+'<div><h2>160 decisions</h2><p class="muted">One decision per chat, drawn from 792 original records. Every case comes from a different scenario family.</p></div></div><div class="strip">'+parts.map(([x,n,c])=>'<i style="width:'+n/1.6+'%;background:'+c+'"></i>').join('')+'</div><div class="row between wrap">'+parts.map(([x,n,c])=>'<span class="legend"><em style="background:'+c+'"></em>'+x+' <b>'+n+'</b></span>').join('')+'</div>','<span class="tag tag-review">Pending</span>')+
  panel('review','What reviewers decide','<h3>Which action does the speaker intend?</h3><p class="muted">Mark a creation, reassignment, date change, cancellation or no change. Pick the task in creation order, or request clarification if the target is ambiguous.</p><h3>Can the tracker handle new phrasing?</h3><p class="muted">Use the second part of the form to add original fictional examples. A second reviewer should label the same examples independently.</p>')+'</div>'+
  panel('list','Run a blind audit','<div class="steps">'+[['Work independently','Give two reviewers separate copies of the blank HTML form. Use distinct aliases. Keep the notebook and the model dashboard closed while reviewing.'],['Save both responses','Download the two JSON files. Name them reviewer_A.json and reviewer_B.json. Retain the originals. Use resolution.json for an independent adjudicator if needed.'],['Measure agreement','Choose Two reviews in Notebook 05. Report the number jointly reviewed, agreement and unresolved cases. Keep the new-chat results separate.']].map(([t,s],i)=>'<div><span>0'+(i+1)+'</span><h3>'+t+'</h3><p class="muted">'+s+'</p></div>').join('')+'</div>',resource('/PlanTrace-Review.html','Save form'))+
@@ -114,10 +114,10 @@ function renderFiles(){
  const row=(n,heading,desc,links)=>!links?'':'<div class="fileRow"><span class="tile a'+(n%4)+'">'+(typeof n==='number'?'0'+n:ico(n,20))+'</span><div><h3>'+heading+'</h3><p class="muted">'+desc+'</p></div><div class="row wrap">'+links+'</div></div>';
  const line=(idx,index,desc,links='')=>row(idx,index,desc,resource('/0'+idx,'Reader','book',true)+resource(find('0'+idx),'Notebook')+links);
  const data=resource('/PlanTrace-05-Data.zip','Input data');
- html('files',heading('Project files','PlanTrace · AIDC 3063 Natural Language Processing',resource('/PlanTrace-08-Pilot.zip','Download project 08','download',false,'primary')+resource('/backups','Earlier backup','folder',true))+
+ html('files',heading('Project files','PlanTrace · AIDC 3063 Natural Language Processing',resource('/PlanTrace-08-Results.zip','Download project 08','download',false,'primary')+resource('/backups','Earlier backup','folder',true))+
  '<div class="banner"><div class="bannerArt">'+mesh()+'</div><div><span class="overline">'+(offline?'OFFLINE REPLAY':'CLASSROOM DEMO')+'</span><h2>'+(offline?'60 conversations, ready to play':'Replay version 05 without Wi-Fi')+'</h2><p>'+(offline?'This page includes 540 saved runs. The review form, notebook and input archive are also included. Run python serve.py for new conversations.':'Save the interactive lab as a single HTML file. Replay all 60 conversations, compare trackers and inspect the saved charts in a browser.')+'</p></div>'+(offline?btn('how','lab','Run the app','lime'):resource('/PlanTrace-Replay.html','Save offline replay','download',false,'lime'))+'</div>'+
  panel('book','Notebooks and reports',
- line(8,'External validation and blind review','Compare domains, replay the context fix and measure agreement',resource('/PlanTrace-08-Data.zip','Input data')+resource('/PlanTrace-08-Run.zip','Saved run')+resource('/Review-08-12.html','12-chat review form')+resource('/PlanTrace-Review-12.zip','Form ZIP'))+
+ line(8,'External validation and reviewer agreement','Compare domains and explore the 12-chat pilot',resource('/review-summary.csv','Review results CSV')+resource('/PlanTrace-08-Data.zip','Input data')+resource('/PlanTrace-08-Run.zip','Saved run')+resource('/Review-08-12.html','12-chat review form')+resource('/PlanTrace-Review-12.zip','Form ZIP'))+
  line(7,'Robust task tracking','Title learning, spelling variants, safety checks and paired comparisons',resource('/PlanTrace-07-Data.zip','Input data')+resource('/decisions07.csv','Scores CSV')+resource('/PlanTrace-07-Run.zip','Saved run'))+
  line(6,'AI lab','Spelling stress tests and independent review',resource('/Review-06.html','Review form'))+
  line(5,'Evaluation and review','Language probes, error analysis and reviewer agreement',data+resource('/PlanTrace-05-Kit.zip','Full kit'))+
@@ -126,7 +126,7 @@ function renderFiles(){
  line(2,'Model training','Feature comparisons, development scores and error analysis',resource('/PlanTrace-Roman-Urdu.zip','Input data'))+
  line(1,'Data exploration','Cleaning, splits and descriptive statistics',resource('/PlanTrace-Roman-Urdu.zip','Input data'))+
  row('folder','Notebooks 01–03','Initial data, training and end-to-end project files',resource('/PlanTrace-Project.zip','Project 01–03'))+
- row('review','Human review','Independent offline form for two reviewers',btn('goReviews','review','Review guide')+resource('/PlanTrace-Review.html','Save form')),'','fileCard')+
+ row('review','Earlier review · 05','Original offline form for two reviewers',btn('goReviews','review','Review guide')+resource('/PlanTrace-Review.html','Save form')),'','fileCard')+
  '<div class="callout">'+ico('info')+'<span>For Colab, open the .ipynb file and supply its matching data archive when prompted. The reader shows the saved outputs without running any code.</span></div>');
  $('goReviews').onclick=()=>openTab('study');if($('how'))$('how').onclick=offlineInfo;
 }

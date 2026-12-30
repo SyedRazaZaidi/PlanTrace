@@ -36,13 +36,28 @@ class Tests08(unittest.TestCase):
         with zipfile.ZipFile(root/'notebooks/PlanTrace-08-Run.zip') as z:
             for name in ('chats.json','report.json','external.csv','controls.csv','regressions.csv'):
                 self.assertEqual(z.read(name),(root/'results/08'/name).read_bytes())
-            self.assertEqual(json.loads(z.read('human.json')),{'status':'pending','pilot_chats':12,'required_reviewers':2})
+            for name in ('human.json','review-summary.csv','run.json'):
+                self.assertEqual(z.read(name),(root/'results/08'/name).read_bytes())
+            summary=json.loads(z.read('human.json'))
+            saved=json.loads((root/'data08/review_counts.json').read_text())
+            self.assertEqual(human08.calculate(saved),summary)
+            self.assertNotIn('"alias"',json.dumps(saved))
+            self.assertNotIn('"answers"',json.dumps(saved))
+            self.assertEqual(summary['Both']['exact'],dict(n=12,agree=8,rate=8/12,kappa=.616))
+            self.assertAlmostEqual(summary['Both']['action']['kappa'],4/7)
+            for lang,n,m in (('Both',8,7),('English',4,4),('Roman Urdu',4,3)):
+                r=summary[lang]
+                self.assertEqual(r['agreed'],n)
+                self.assertEqual(r['matches'],dict(old=m,new=m))
+                self.assertEqual(r['low_confidence'],n//2)
+                self.assertEqual(len(r['disagreements']),n//2)
+            self.assertEqual({x['id'] for x in saved['cases'] if x['uncertain']},set(summary['Both']['disagreements']))
             self.assertEqual(hashlib.sha256((root/'notebooks/PlanTrace-08-Data.zip').read_bytes()).hexdigest(),json.loads(z.read('run.json'))['input_sha256'])
         with (root/'results/08/controls.csv').open() as f:
             rows=list(csv.DictReader(f))
         self.assertEqual(len(rows),1419)
         self.assertEqual(sum(int(r['new_edit']) for r in rows),9)
-        for k in ('/08','/08_PlanTrace.ipynb','/Review-08.html','/report08.json','/chats08.json'):
+        for k in ('/08','/PlanTrace-08-Review.pdf','/human08.json','/review-summary.csv','/08_PlanTrace.ipynb','/Review-08.html','/report08.json','/chats08.json'):
             self.assertTrue(serve.files(root)[k].is_file())
 
     def test_short_pilot_and_full_benchmark(self):

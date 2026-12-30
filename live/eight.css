@@ -72,3 +72,16 @@
 #field8 .upper8 #formTop8{grid-column:1/-1;font-size:14px;min-height:42px}
 #field8 .upper8>.set7 .btn{padding:9px 5px}}
 @media(max-width:370px){#field8 .upper8>.set7 #zip8 svg{display:none}#field8 .upper8>.set7 .btn{font-size:11px}}
+
+.studyCard{scroll-margin-top:85px}.studyCard h2{display:block}.reviewGrid,.prCases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.prSide,.prOne,.prExample{padding:19px;border-radius:15px;background:var(--soft);overflow-wrap:anywhere}
+.prSide:first-child{background:linear-gradient(116deg,#0c3933,#155746);color:white}
+.prSide:first-child>span{color:#d4efdf}.prSide>strong{display:block;font-size:43px;font-weight:630;letter-spacing:-1.4px}.prSide>span,.prOne>small{display:block;font-size:13px;font-weight:640;color:var(--teal)}
+.prBlocks,.prLegend{display:flex;justify-content:space-between;gap:5px;margin:6px 0 10px}.prBlocks i{height:15px;flex:1;border-radius:5px;background:#ffd094}.prBlocks i.yes{background:#cdf788}.prLegend{margin-bottom:0;font-size:13px;font-weight:600;color:#cdf788}.prLegend span:last-child{color:#ffd094}
+.prMeter{display:grid;gap:10px;align-items:center;margin:14px 0;grid-template-columns:35px 1fr 47px;font-size:14px}.prTrack{border-radius:10px;height:11px;background:var(--line);overflow:hidden}.prTrack i{display:block;height:100%;border-radius:10px;background:var(--chart);transform-origin:left;animation:fill07 .65s both}.prMeter:first-of-type i{background:#8a84d4}
+.prExample{background:var(--tint);border:1px solid var(--mintLine);margin-top:17px}.prExample p{margin-top:5px;color:var(--ink)}.prOne b,.prOne span{display:block;margin-top:6px;font-size:14px}.prOne span{font-size:13px;color:var(--muted)}.reportTools{margin-top:19px}
+@media(max-width:660px){.reviewGrid,.prCases{grid-template-columns:1fr}.prSide{padding:15px}.prSide>strong{font-size:34px}}
+@media print{body.printReviewer header,body.printReviewer .scene8,body.printReviewer .switch8,body.printReviewer .set7,body.printReviewer .bottom7,body.printReviewer #body8>.pair7,body.printReviewer .upper8,body.printReviewer #rail{display:none!important}
+body.printReviewer *{animation:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body.printReviewer .center,body.printReviewer .studyCard{padding:0!important;margin:0!important;border:0;box-shadow:none}body.printReviewer .prCases,body.printReviewer .reviewGrid{grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}body.printReviewer .prSide,body.printReviewer .prOne,body.printReviewer .prExample{padding:10px;break-inside:avoid}body.printReviewer .stats7{grid-template-columns:repeat(4,1fr)}
+body.printReviewer .studyCard:before{content:"PLANTRACE   /   08     •     REVIEW REPORT";display:block;font-size:12px;letter-spacing:2px;margin-bottom:8px}body.printReviewer .prOne span{font-size:12px}}

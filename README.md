@@ -1,8 +1,8 @@
 # PlanTrace 08 · Bilingual task tracking
 
-[Start the demo](START_HERE.md) · [Notebook 08](notebooks/08_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-08-Data.zip) · [Saved experiment](notebooks/PlanTrace-08-Run.zip) · [Review form](Review-08-12.html)
+[Start the demo](START_HERE.md) · [One-page PDF](results/08/PlanTrace-08-Review.pdf) · [Notebook 08](notebooks/08_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-08-Data.zip) · [Saved experiment](notebooks/PlanTrace-08-Run.zip) · [Review form](Review-08-12.html)
 
-PlanTrace turns a Roman Urdu and English group chat into a live task board. Studio 08 shows what happens when a news update and a task share a date. Explore mistakes, compare tracker decisions and judge a six-message practice round. For the human pilot, give both reviewers the same [12-chat form](Review-08-12.html) or [form-only ZIP](PlanTrace-Review-12.zip). Each person reviews the final message of 12 conversations independently, then exports a JSON file. Load both completed JSON files in **Studio 08 → Human review**. Only this short version works with the updated importer. The automated challenge still scores all 48 examples.
+PlanTrace turns a Roman Urdu and English group chat into a live task board. Studio 08 shows what happens when a news update and a task share a date. Explore mistakes, compare tracker decisions and judge a six-message practice round. Select **Review results** to explore the [12-chat pilot](results/08/review-summary.csv) in English and Roman Urdu. The automated challenge still scores all 48 examples.
 
 On Windows, extract the ZIP and launch **Start PlanTrace 08.bat**. On other systems run `python3 serve.py` and visit http://127.0.0.1:8014/. The live app requires Python 3.10 or newer. Open [the saved study](PlanTrace-08-Reader.html) to read it offline.
 
@@ -16,7 +16,10 @@ On Windows, extract the ZIP and launch **Start PlanTrace 08.bat**. On other syst
 | Background probes | 9 edits in 1,419 messages | Two scripted boards, proxy labels only |
 | Earlier regression chats | 887 → 888 of 888 | Includes the concert error used for development |
 | New authored challenge | 43 → 48 of 48 | 12 starting boards, 24 chats per language |
-| Independent human review | Pending | 12 chats · two independent readers · six chats per language |
+| Reviewer agreement | 8 / 12 (66.7%) | Same action and target, Cohen’s κ = 0.616 |
+| Match with shared decisions | 7 / 8 (87.5%) for each tracker | 07+ and 08 both matched 4 of 4 in English and 3 of 4 in Roman Urdu |
+
+**How to read the pilot.** The two submissions contain 24 judgments on 12 scripted chats. Four disputed chats had no shared reference and were left out of the tracker comparison. The shared Friday deadline prompted both trackers to ask for clarification while both submissions chose to cancel the room map. The pilot is too small to establish a difference between versions. Section 06 of Notebook 08 reproduces the figures from [anonymized counts](data08/review_counts.json). The two files cannot establish whether the responses were completed independently.
 
 Never pool these different measures into one score. The external classifications do not measure final task board accuracy. [Study notes and source credits](docs/08/SOURCES.md) cover filtering, licensing and limitations. [Notebook 07](README-07.md) records the earlier milestone.
 

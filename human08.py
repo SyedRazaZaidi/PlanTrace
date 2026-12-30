@@ -33,3 +33,50 @@ def evaluate(doc1,doc2,observed):
           low_confidence=sum('low' in (a[k]['confidence'],b[k]['confidence']) for k in ids),
           matches={m:sum(idx[k][m]['action']==a[k]['choice'] for k in common) for m in ('old','new')})
     return {lang:study([x['id'] for x in PILOT if lang=='Both' or x['lang']==lang]) for lang in ('Both','English','Roman Urdu')}
+
+def aggregate(doc1,doc2,observed):
+    """Store anonymous counts and audit categories without individual decisions."""
+    report=evaluate(doc1,doc2,observed)
+    a,b=[parse(x)[1] for x in (doc1,doc2)]
+    model={x['id']:x for x in observed}
+    counts={}
+    cases=[]
+    for lang in report:
+        ids=[x['id'] for x in PILOT if lang=='Both' or x['lang']==lang]
+        totals=dict(labels=[dict(collections.Counter(d[k]['choice'] for k in ids)) for d in (a,b)],
+                    same_action=report[lang]['action']['agree'],
+                    unsure_ratings=sum(d[k]['confidence']=='low' for d in (a,b) for k in ids))
+        counts[lang]=totals
+    for x in PILOT:
+        k=x['id']
+        same=a[k]['choice']==b[k]['choice']
+        matches={m:(model[k][m]['action']==a[k]['choice'] if same else None) for m in ('old','new')}
+        cases.append(dict(id=k,lang=x['lang'],agreed=same,uncertain=any(d[k]['confidence']=='low' for d in (a,b)),matches=matches))
+    return dict(study=TOKEN,counts=counts,cases=cases)
+
+def calculate(data):
+    """Recalculate chance-corrected agreement from marginal totals and shared counts."""
+    if data['study']!=TOKEN:raise ValueError('Study mismatch')
+    cases=data['cases']
+    if len(cases)!=len(IDS) or {(r['id'],r['lang']) for r in cases}!={(x['id'],x['lang']) for x in PILOT}:raise ValueError('Mismatched pilot')
+    report={}
+    for group in ['Both','English','Roman Urdu']:
+        rows=[r for r in cases if group=='Both' or r['lang']==group]
+        n=len(rows)
+        equal=sum(r['agreed'] for r in rows)
+        c=data['counts'][group]
+        left,right=c['labels']
+        assert sum(left.values())==sum(right.values())==n
+        def stat(agree,grouped):
+            def reduce_counts(counts):
+                out=collections.Counter()
+                for k,v in counts.items():out[k.rstrip('12') if grouped else k]+=v
+                return out
+            u,v=reduce_counts(left),reduce_counts(right)
+            pe=sum(u[k]*v[k] for k in u)/n**2
+            return dict(n=n,agree=agree,rate=agree/n,kappa=None if pe==1 else (agree/n-pe)/(1-pe))
+        report[group]=dict(exact=stat(equal,False),action=stat(c['same_action'],True),agreed=equal,
+            disagreements=[r['id'] for r in rows if not r['agreed']],
+            low_confidence=sum(r['uncertain'] for r in rows),
+            matches={m:sum(r['matches'][m] is True for r in rows if r['agreed']) for m in ('old','new')})
+    return report
