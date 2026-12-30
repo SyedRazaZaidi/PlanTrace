@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "transfer-1",
+  "family": "handoff",
+  "group": "English",
+  "style": "handoff",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain will print the name tags by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Give the name tags to Noor."
+    }
+   ]
+  },
+  "want": [
+   [
+    "name tags",
+    "Noor",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-2",
+  "family": "handoff",
+  "group": "Roman Urdu",
+  "style": "handoff",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain name tags budh tak print karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Name tags Noor ko de do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "name tags",
+    "Noor",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-3",
+  "family": "speaker",
+  "group": "English",
+  "style": "speaker",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "I will send the studio photos by tomorrow."
+    }
+   ]
+  },
+  "want": [
+   [
+    "studio photos",
+    "Noor",
+    "TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-4",
+  "family": "speaker",
+  "group": "Roman Urdu",
+  "style": "speaker",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Main studio photos kal tak bhej dungi."
+    }
+   ]
+  },
+  "want": [
+   [
+    "studio photos",
+    "Noor",
+    "TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-5",
+  "family": "order",
+  "group": "English",
+  "style": "order",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Tomorrow, Areeba will upload the lab manual."
+    }
+   ]
+  },
+  "want": [
+   [
+    "lab manual",
+    "Areeba",
+    "TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-6",
+  "family": "order",
+  "group": "Roman Urdu",
+  "style": "order",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Kal tak lab manual upload karna, Areeba."
+    }
+   ]
+  },
+  "want": [
+   [
+    "lab manual",
+    "Areeba",
+    "TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-7",
+  "family": "negation",
+  "group": "English",
+  "style": "negation",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Hassan will prepare the rough cut by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Do not cancel the rough cut."
+    }
+   ]
+  },
+  "want": [
+   [
+    "rough cut",
+    "Hassan",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-8",
+  "family": "negation",
+  "group": "Roman Urdu",
+  "style": "negation",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Hassan rough cut Jumma tak prepare karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Rough cut cancel mat karna."
+    }
+   ]
+  },
+  "want": [
+   [
+    "rough cut",
+    "Hassan",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-9",
+  "family": "relative",
+  "group": "English",
+  "style": "relative",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Please send the press note the day after tomorrow, Noor."
+    }
+   ]
+  },
+  "want": [
+   [
+    "press note",
+    "Noor",
+    "AFTER_TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-10",
+  "family": "relative",
+  "group": "Roman Urdu",
+  "style": "relative",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Parson tak press note send karna, Noor."
+    }
+   ]
+  },
+  "want": [
+   [
+    "press note",
+    "Noor",
+    "AFTER_TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-11",
+  "family": "reference",
+  "group": "English",
+  "style": "reference",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Noor will share the signup link by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Move it to next Tuesday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "signup link",
+    "Noor",
+    "NEXT_TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-12",
+  "family": "reference",
+  "group": "Roman Urdu",
+  "style": "reference",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Noor signup link Jumma tak share karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Uska deadline aglay mangal kar do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "signup link",
+    "Noor",
+    "NEXT_TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-13",
+  "family": "noise",
+  "group": "English",
+  "style": "noise",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain will uplod the reading list by Tuesday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "reading list",
+    "Zain",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-14",
+  "family": "noise",
+  "group": "Roman Urdu",
+  "style": "noise",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain reading list mangal tak uplod karega."
+    }
+   ]
+  },
+  "want": [
+   [
+    "reading list",
+    "Zain",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-15",
+  "family": "hypothesis",
+  "group": "English",
+  "style": "hypothesis",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Maybe Noor could print the revised map tomorrow?"
+    }
+   ]
+  },
+  "want": [],
+  "ask": false
+ },
+ {
+  "id": "transfer-16",
+  "family": "hypothesis",
+  "group": "Roman Urdu",
+  "style": "hypothesis",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Shayad Noor revised map kal print kar de?"
+    }
+   ]
+  },
+  "want": [],
+  "ask": false
+ },
+ {
+  "id": "transfer-17",
+  "family": "done",
+  "group": "English",
+  "style": "done",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Areeba will send the welcome letter by Sunday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Welcome letter is done."
+    }
+   ]
+  },
+  "want": [
+   [
+    "welcome letter",
+    "Areeba",
+    "SUN",
+    "DONE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-18",
+  "family": "done",
+  "group": "Roman Urdu",
+  "style": "done",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Areeba welcome letter itwaar tak send karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Welcome letter ho gaya."
+    }
+   ]
+  },
+  "want": [
+   [
+    "welcome letter",
+    "Areeba",
+    "SUN",
+    "DONE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-19",
+  "family": "correction",
+  "group": "English",
+  "style": "correction",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain will prepare the risk table by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Move the risk table to Thursday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "risk table",
+    "Zain",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-20",
+  "family": "correction",
+  "group": "Roman Urdu",
+  "style": "correction",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain risk table peer tak prepare karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Risk table peer nahi, jumeraat."
+    }
+   ]
+  },
+  "want": [
+   [
+    "risk table",
+    "Zain",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-21",
+  "family": "question",
+  "group": "English",
+  "style": "question",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Hassan will print the cue cards by Thursday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Who has the cue cards?"
+    }
+   ]
+  },
+  "want": [
+   [
+    "cue cards",
+    "Hassan",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-22",
+  "family": "question",
+  "group": "Roman Urdu",
+  "style": "question",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Hassan cue cards jumeraat tak print karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Cue cards kis ke paas hain?"
+    }
+   ]
+  },
+  "want": [
+   [
+    "cue cards",
+    "Hassan",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-23",
+  "family": "ambiguity",
+  "group": "English",
+  "style": "ambiguity",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Areeba will prepare the floor plan by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Noor will prepare the site plan by Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Noor",
+     "text": "Cancel the Monday task."
+    }
+   ]
+  },
+  "want": [
+   [
+    "floor plan",
+    "Areeba",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "site plan",
+    "Noor",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "transfer-24",
+  "family": "ambiguity",
+  "group": "Roman Urdu",
+  "style": "ambiguity",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Areeba floor plan peer tak prepare karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Noor site plan peer tak prepare karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Noor",
+     "text": "Peer wala kaam hata do."
+    }
+   ]
+  },
+  "want": [
+   [
+    "floor plan",
+    "Areeba",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "site plan",
+    "Noor",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "transfer-25",
+  "family": "polite",
+  "group": "English",
+  "style": "polite",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Hassan, please prepare the volunteer rota by Saturday."
+    }
+   ]
+  },
+  "want": [
+   [
+    "volunteer rota",
+    "Hassan",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-26",
+  "family": "polite",
+  "group": "Roman Urdu",
+  "style": "polite",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Hassan, volunteer rota hafta tak bana dena."
+    }
+   ]
+  },
+  "want": [
+   [
+    "volunteer rota",
+    "Hassan",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-27",
+  "family": "news",
+  "group": "English",
+  "style": "news",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain will send the booth list by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Friday practice was called off."
+    }
+   ]
+  },
+  "want": [
+   [
+    "booth list",
+    "Zain",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-28",
+  "family": "news",
+  "group": "Roman Urdu",
+  "style": "news",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Zain booth list Jumma tak send karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Noor",
+     "text": "Jumma ki practice cancel ho gayi."
+    }
+   ]
+  },
+  "want": [
+   [
+    "booth list",
+    "Zain",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-29",
+  "family": "slang",
+  "group": "English",
+  "style": "slang",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Noor is handling the cost sheet for tomorrow."
+    }
+   ]
+  },
+  "want": [
+   [
+    "cost sheet",
+    "Noor",
+    "TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-30",
+  "family": "slang",
+  "group": "Roman Urdu",
+  "style": "slang",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Kal wali cost sheet Noor ke zimme hai."
+    }
+   ]
+  },
+  "want": [
+   [
+    "cost sheet",
+    "Noor",
+    "TOMORROW",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "transfer-31",
+  "family": "unconfirmed",
+  "group": "English",
+  "style": "unconfirmed",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "We might send the rehearsal clip tomorrow."
+    }
+   ]
+  },
+  "want": [],
+  "ask": false
+ },
+ {
+  "id": "transfer-32",
+  "family": "unconfirmed",
+  "group": "Roman Urdu",
+  "style": "unconfirmed",
+  "inp": {
+   "speakers": {
+    "Noor": "Noor",
+    "Zain": "Zain",
+    "Areeba": "Areeba",
+    "Hassan": "Hassan"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Noor",
+     "text": "Ho sakta hai kal rehearsal clip bhej dein."
+    }
+   ]
+  },
+  "want": [],
+  "ask": false
+ }
+]
