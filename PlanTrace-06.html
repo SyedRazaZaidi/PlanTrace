@@ -1,0 +1,403 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PlanTrace · One word changes the plan.</title><style>*{box-sizing:border-box}html{--fg:#133932;--soft:#e7f4eb;--green:#106d50;--border:#d6e4de;--paper:#fff;--sub:#49645d;--lime:#d0ff83;--mint:#eff6f3;font-family:'Segoe UI',system-ui,sans-serif;background:var(--mint);color:var(--fg);font-size:15px;line-height:1.5}body{margin:0}main{width:min(1100px,94%);margin:32px auto 64px}header{background:#0b3933;color:white;padding:clamp(20px,4vw,46px);border-radius:24px;position:relative;overflow:hidden}header:after{content:'';position:absolute;width:200px;height:200px;right:-60px;top:0;border-radius:50%;border:1px solid #cfff8240;box-shadow:0 0 0 25px #cfff8214,0 0 0 50px #cfff8210,0 0 0 75px #cfff8208;pointer-events:none}header span{letter-spacing:.16em;color:var(--lime);font-weight:700;font-size:12px}header p{max-width:600px;color:#d3e9e3;margin-bottom:0}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(28px,5.8vw,54px);letter-spacing:-.045em;line-height:1.12;margin-top:14px}h2{font-size:24px;letter-spacing:-.025em}h3{font-size:18px}nav,.viz-row,.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{margin:20px 0}button,.btn,select,input,textarea{font:inherit;border:1px solid var(--border);border-radius:10px;background:var(--paper);padding:10px 13px;color:var(--fg);max-width:100%}button,.btn{font-size:14px;font-weight:600;cursor:pointer}button:hover,.btn:hover,summary:hover{background:var(--soft)}.btn-primary,nav button[aria-pressed=true]{background:#104e41;color:#fff;border-color:#104e41}.btn-primary:hover{color:var(--fg)}:focus-visible{outline:3px solid #cc931f;outline-offset:3px}textarea,select,.form-control{display:block;width:100%;margin-top:6px;resize:vertical;font-weight:400}input[type=checkbox]{accent-color:var(--green)}.form-label{font-size:14px;font-weight:600}textarea,input[type=text],select{font-size:16px}.surface{background:var(--paper);padding:clamp(16px,3.6vw,38px);border:1px solid var(--border);border-radius:20px;box-shadow:0 8px 32px #123d3006}details{border-top:1px solid var(--border);padding:14px 0 2px}summary{cursor:pointer;font-weight:600;margin-bottom:9px}.text-small,small{font-size:13px;color:var(--sub)}.viz-badge{font-size:12px;font-weight:650;background:var(--soft);color:var(--green);padding:5px 10px;border-radius:8px}.progress{height:8px;border-radius:12px;background:#e8efeb;overflow:hidden}.progress-bar{height:100%;background:#299573;border-radius:12px;animation:grow .4s ease;transform-origin:left}.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:12px}.card{background:#f3f8f5;padding:17px;border-radius:14px;overflow-wrap:anywhere}.muted{color:var(--sub)}.note{background:#f6f5ed;border-left:3px solid #dfb044;padding:14px 18px;margin:15px 0 0}.value{font-size:1.6rem;letter-spacing:-.04em;font-weight:700}hr{margin:20px 0;border:0;border-top:1px solid var(--border)}[hidden]{display:none!important}footer{font-size:12px;color:var(--sub);margin:18px 0;padding:0 6px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{vertical-align:top;text-align:left;padding:9px;border-bottom:1px solid var(--border);overflow-wrap:anywhere}mark{background:#daf5bf;color:#163e30;padding:2px 3px;border-radius:4px}a{color:var(--green)}.actions{margin:18px 0 0}@keyframes grow{from{transform:scaleX(0)}to{transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}@media(max-width:520px){main{margin-top:12px}td,th{padding:5px;font-size:12px}nav button{flex:1 0 40%}.surface{padding:16px}button{min-height:44px}}@media print{html{background:white;color:black}main{width:100%;margin:0}main>*:not(#paper){display:none!important}#paper{display:block!important}#paper tr,.card{break-inside:avoid}#paper{box-shadow:none;border:0;padding:0}header{background:white;color:black;padding:10px 0}header span,header p{color:#163e30}header:after{display:none}#paper .actions{display:none}@page{size:A4;margin:17mm}}nav button[aria-pressed=true],#flavors button[aria-pressed=true]{background:#104e41;color:white}#pt-online .ptg{gap:clamp(12px,4vw,44px)}@media(min-width:850px){#pt-online .ptg{grid-template-columns:1.1fr 1fr}}</style></head><body><main><header><span>PLANTRACE　/　06　　 NLP STUDIO</span><h1>One word changes the plan.</h1><p>Choose Monday, Friday or Woh. See which task changes and when a person needs to decide.</p></header><nav id="nav" aria-label="Lab">
+<button aria-pressed="true" data-pane="board">01　Task board</button>
+<button data-pane="match">02　Model comparison</button>
+<button data-pane="spell">03　Spelling test</button>
+<button data-pane="study">04　Human study</button>
+<button data-pane="paper">Report</button></nav>
+<section class="surface" id="board"><div id="pt-online">
+<style>
+#pt-online .ptg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+#pt-online .ptspace{display:grid;gap:12px;align-content:start;min-width:0}
+#pt-online .pttask{padding:12px 0;border-bottom:1px solid var(--border);display:grid;gap:6px;overflow-wrap:anywhere}
+#pt-online .pthead{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#pt-online .ptaccent{color:var(--green);font-weight:600}
+#pt-online .ptstatus{font-size:12px;letter-spacing:1px;font-weight:600}
+#pt-online .ptsplit{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+#pt-online .ptem{background:color-mix(in srgb,var(--green) 12%,transparent);border-radius:10px;padding:12px}
+#pt-online .ptmsg{overflow-wrap:anywhere}
+#pt-online .ptpop{animation:ptshow .28s ease both}
+@keyframes ptshow{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#pt-online .ptpop{animation:none}}
+</style>
+<div class="ptspace">
+<div class="viz-row"><span class="viz-badge">06</span><span class="ptstatus">INTERACTIVE LAB　/　LOCAL RULES</span></div>
+<div class="ptg">
+<div class="ptspace">
+<label class="form-label">Example<select id="pts" class="form-select"><option>Change one word</option><option>Same deadline</option><option>A new owner</option><option>Overloaded team</option><option>Mixed spelling</option><option>Conflicting edit</option></select></label>
+<label class="form-label">Group chat<textarea id="pttext" rows="4" aria-label="Group chat" class="form-control">Hina: Ali slides Monday tak submit karega.
+Hina: Ayesha report Friday tak submit karegi.</textarea></label>
+<div class="viz-row"><button class="btn" data-key="0">Monday</button><button class="btn" data-key="1">Friday</button><button class="btn" data-key="2">Woh</button></div>
+<label class="form-label">Last message<input id="ptlast" class="form-control" maxlength="600" value="Monday wala kaam cancel kar do."></label>
+<label class="form-check"><input type="checkbox" class="form-check-input" id="ptclean" checked><span class="form-check-label">Normalize Roman Urdu spelling</span></label>
+<div class="viz-row"><button id="ptgo" class="btn btn-primary">Analyze chat</button><button id="ptreset" class="btn">Reset</button></div>
+<details><summary>Participants</summary><input id="ptnames" class="form-control" aria-label="Participant names" value="Ali, Ayesha, Hina, Hasan, Sana, Noman, Zoya, Amna"></details>
+</div>
+<div class="ptspace" id="ptout" aria-live="polite"></div>
+</div>
+<details id="ptdetails"><summary>Compare decisions and see the evidence</summary><div class="ptspace" id="ptwhy"></div></details>
+<details><summary>Workload and missing details</summary><div id="ptload" class="ptspace"></div></details>
+</div>
+</div>
+<div class="actions"><button data-go="match" class="btn-primary">Compare methods →</button><button data-go="paper">Export report</button></div></section>
+<section class="surface" id="match" hidden>
+<h2>Which method gets it right?</h2>
+<p class="muted">Use the last message on the task board. Choose the expected decision before revealing predictions.</p>
+<div id="question" class="card"></div>
+<div class="split" style="margin:14px 0">
+<label>Correct task<select id="answer"></select></label><label>Expected action<select id="action"><option>Cancel</option><option>Move</option><option>Reassign</option><option>Review</option><option>Keep</option><option>Update</option><option>Create</option></select></label>
+<label>Expected final owner (optional)<input class="form-control" id="own" placeholder="Ayesha"></label><label>Expected final deadline (optional)<select id="when"><option value="">Any deadline</option></select></label></div>
+<div class="actions"><button class="btn-primary" id="compare">Reveal comparison</button><button data-go="board">Edit chat</button></div>
+<div id="scores" aria-live="polite"></div><p id="status" class="note"></p></section>
+<section class="surface" id="spell" hidden><h2>Does the meaning survive?</h2>
+<p class="muted">Compare four ways of writing the same request. The date words are mapped to English weekdays for the rule parser.</p>
+<label>Test family<select id="family"></select></label>
+<div class="actions" id="flavors"><button data-case="A">First task</button><button data-case="B">Second task</button><button data-case="C">Unclear</button></div>
+<div id="spellout" aria-live="polite"></div>
+<hr><label>Try your own spelling<input id="free" class="form-control" value="Kl sbmit krna h"></label><div id="cleans" class="note"></div>
+<p class="text-small">Kal can mean yesterday or tomorrow. The spelling view does not assign a calendar date.</p>
+<div class="actions"><button id="bench">Run the 288 rule checks</button><button id="json">Save challenge JSON</button></div><div id="benchout" aria-live="polite"></div>
+</section>
+<section class="surface" id="study" hidden><h2>Independent review</h2>
+<p>Send only <b>Review-06.html</b> to two independent reviewers. Each annotates the same 72 fictional chats. They can save a draft and resume it later.</p>
+<p class="muted">For a fresh study, use 50–100 new fictional or consented, de-identified chats. Give both reviewers the identical input file. Do not share model predictions or answer keys.</p>
+<div class="actions"><a class="btn" href="Review-06.html" download>Get blank form</a><button id="sample">Example input format</button></div>
+<hr><div class="split"><label>First review<input id="ra" class="form-control" type="file" accept=".json"></label><label>Second review<input id="rb" class="form-control" type="file" accept=".json"></label></div>
+<div class="actions"><button class="btn-primary" id="agree">Measure agreement</button></div><div id="agreement" aria-live="polite" class="note">No human responses loaded.</div></section>
+<section class="surface" id="paper" hidden><div class="actions"><button id="print" class="btn-primary">Print / Save PDF</button><button data-go="board">Return to the board</button></div><div id="report"></div></section><footer>AIDC 3063　·　Roman Urdu and English　　/　　Use fictional chats only</footer></main><!--CONNECTION--><script>
+(()=>{
+
+const DAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const dayCode=x=>x.slice(0,3).toUpperCase();
+const dict={kl:'kal',kall:'kal',sbmit:'submit',krna:'karna',h:'hai',hy:'hai',krdo:'kar do',kro:'karo',kr:'kar',nhi:'nahi',nhiin:'nahi',nai:'nahi',wla:'wala',tk:'tak',woh:'woh',wo:'woh',cncl:'cancel',cncel:'cancel',cancell:'cancel',slids:'slides',sldes:'slides',rprt:'report',repot:'report',jumma:'Friday',juma:'Friday',jummah:'Friday',jumaa:'Friday',peer:'Monday',pir:'Monday',mangal:'Tuesday',budh:'Wednesday',jumerat:'Thursday',hafta:'Saturday',itwar:'Sunday',mon:'Monday',tue:'Tuesday',wed:'Wednesday',thu:'Thursday',fri:'Friday',sat:'Saturday',sun:'Sunday',mnday:'Monday',frdy:'Friday',fridayy:'Friday',mndy:'Monday',mngal:'Tuesday',kaam:'kaam',kam:'kaam',zimma:'zimma'};
+const normalize=text=>text.replace(/[a-z]+/gi,t=>Object.hasOwn(dict,t.toLowerCase())?dict[t.toLowerCase()]:t);
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const normDay=d=>d?DAYS.find(x=>x.toLowerCase()===String(d).toLowerCase()||dayCode(x)===d)||d:'';
+const peopleDefault='Ali, Ayesha, Hina, Hasan, Sana, Noman, Zoya, Amna';
+const parse=(raw,roster)=>{
+ const people=roster.split(',').map(x=>x.trim()).filter(Boolean);
+ const messages=raw.trim().split(/\r?\n/).filter(x=>x.trim()).map(s=>{
+  const m=s.match(/^([^:]{1,36}):\s*(.+)$/);const speaker=m?m[1].trim():'';
+  if(speaker&&!people.includes(speaker))people.push(speaker);
+  return {speaker,text:(m?m[2]:s).trim()}
+ });
+ if(messages.length<1||messages.length>45||messages.some(m=>m.text.length>600)||people.length>40)throw Error('Use 1–45 messages of up to 600 characters, and at most 40 names.');
+ return {messages,roster:people};
+};
+const dayPattern=/\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday|tomorrow|kal)\b/gi;
+const labels=['slides','report','poster','demo','budget','video','design','outline','survey','proposal','presentation','prototype','script','dataset','website','abstract','summary','invoice','logo','home page','help page','notes'];
+const cancelRE=/\b(cancel|drop|remove|hata|hatao|choro)\b/;
+function rules(req,mode='Board',fix={},clean=true){
+ const tasks=[],events=[];
+ for(let i=0;i<req.messages.length;i++){
+  let msg=req.messages[i],text=clean?normalize(msg.text):msg.text;
+  let low=text.toLowerCase(),words=low.match(/[a-z]+/g)||[],days=(text.match(dayPattern)||[]).map(x=>/kal|tomorrow/i.test(x)?'Tomorrow':normDay(x));
+  let names=req.roster.filter(n=>words.includes(n.toLowerCase())),owner=names.at(-1)||(/\b(i|main|mein)\b/.test(low)?msg.speaker:'');
+  let titles=labels.filter(t=>(' '+words.join(' ')+' ').includes(' '+t+' ')).sort((a,b)=>low.indexOf(a)-low.indexOf(b));
+  let id='M'+String(i+1).padStart(2,'0'),ev={id,text:msg.text,clean:text,why:'No supported instruction',rank:[],kind:'Skip',targets:[]};events.push(ev);
+  if(/\?|(?:\b(?:maybe|should|shayad|dont|mat|do not|don.t|never)\b)|\bcancel (?:nahi|nahin)\b|\b(?:nahi|nahin) cancel\b/.test(low)){ev.why='Question, proposal or negation';continue}
+  let active=tasks.filter(t=>t.status==='Active'),old=days.length>1?days[0]:days.length===1&&(/\b(wala|wali|due on|due|one|task|job)\b/.test(low)&&cancelRE.test(low)||/\b(wala|wali|one)\b/.test(low))?days[0]:'';
+  if(days.length===1&&/\b(woh|that|us)\b/.test(low)&&!/\bcancel\b/.test(low))old='';
+  let due=days.length&&(!old||days.length>1)?days.at(-1):'';
+  if(/\b(yesterday|guzra|guzray|tha|thi)\b/.test(low)&&days.includes('Tomorrow')){ev.why='Past or ambiguous use of kal';continue}
+  let drop=cancelRE.test(low),named=titles.map(title=>active.find(t=>t.title.toLowerCase()===title)).filter(Boolean);
+  let change=/\b(move|shift|instead|reschedule|nahi|change|replace|transfer|mujhe|assign|reassign|de do|handle|lega|legi)\b/.test(low);
+  if(!drop&&!named.length&&titles.length===1&&!tasks.some(t=>t.title.toLowerCase()===titles[0])&&(due||owner||/\b(due|submit|task|banana|prepare)\b/.test(low))){
+   let task={title:cap(titles[0]),id:'T'+String(tasks.length+1).padStart(2,'0'),owner:owner||'',due:due||days.at(-1)||'',status:'Active',source:id,history:[id]};
+   tasks.push(task);Object.assign(ev,{kind:'Create',targets:[task.id],why:'New task name'});continue
+  }
+  if(!active.length||(!drop&&!due&&!owner)||(!drop&&!titles.length&&!change&&!days.length&&!/take|mine|zimma/.test(low)))continue;
+  if(titles.some(x=>!active.find(t=>t.title.toLowerCase()===x))){ev.why='Title outside active board';continue}
+  if(!drop&&!change&&!titles.length&&!old&&!/take|mine|zimma|today|wala|that task/.test(low))continue;
+  if(!drop&&!due&&(!owner||owner===msg.speaker&&/\b(main|mein|i)\b/.test(low)===false&&old&&!change))continue;
+  if(!drop&&old&&days.length===1&&/\b(shift|move|reschedule)\b/.test(low)){ev.why='Needs a new deadline';continue}
+  if(!drop&&owner&&active.some(t=>t.owner===owner)&&!named.length&&!/assign|transfer|mujhe|take|handle|submit|mine|zimma|naam|de do/.test(low))owner='';
+  if(!drop&&!due&&!owner)continue;
+  const rank=active.map(t=>{
+   let why=[],score=0;
+   if(named.includes(t)){why.push('title +6');score+=6}
+   if(mode==='Board'&&old&&t.due===old){why.push('old date +3');score+=3}
+   if(mode==='Board'&&t.owner&&names.includes(t.owner)&&(/\b(ka|ki|ke|from|wala)\b/.test(low)||drop)){why.push('owner +2');score+=2}
+   return {id:t.id,title:t.title,why:why.join(', ')||'No direct clue',score}
+  }).sort((a,b)=>b.score-a.score);
+  ev.rank=rank;
+  let pick=active.filter(t=>rank.some(r=>r.id===t.id&&r.score===rank[0].score));
+  if(mode==='Recent'&&named.length!==1)pick=active.slice(-1);
+  else if(rank[0].score===0&&active.length>1)pick=active;
+  if(mode==='Board'&&old&&named.length===1&&named[0].due&&named[0].due!==old){pick=active;ev.conflict=true}
+  if(mode==='Board'&&old&&!named.length&&!active.some(t=>t.due===old)){pick=active;ev.conflict=true}
+  if(mode==='Board'&&named.length>1)pick=named;
+  if(drop&&/\b(both|dono)\b/.test(low)&&active.length===2)pick=active;
+  if(pick.length!==1||ev.conflict){
+   ev.options=active.map(t=>({id:t.id,title:t.title}));ev.kind='Clarify';
+   ev.why=ev.conflict?'The named task and date disagree.':'Multiple possible tasks. No automatic edit.';
+   if(!fix[id])continue;
+   pick=fix[id]==='all'?active:active.filter(t=>t.id===fix[id]);
+   if(!pick.length){ev.kind='Keep';ev.why='Human chose no change';ev.human=true;continue}
+   ev.human=true;
+  }
+  ev.kind=drop?'Cancel':due&&owner?'Update':due?'Move':'Reassign';
+  ev.why=ev.human?'Human clarification':mode==='Recent'&&!named.length?'Last active task':rank[0].score?rank[0].why:'Only active task';
+  for(let t of pick){
+   if(drop)t.status='Cancelled';else{if(due)t.due=due;if(owner)t.owner=owner}
+   t.history.push(id+(ev.human?' · confirmed':''));ev.targets.push(t.id)
+  }
+ }
+ return {tasks,events};
+}
+function issues(tasks){
+ let active=tasks.filter(t=>t.status==='Active'),problems=[],load=new Map(),dates=new Map();
+ for(let t of active){
+  if(!t.owner)problems.push(t.title+' needs an owner. Ask for a volunteer.');
+  if(!t.due)problems.push(t.title+' needs a due date. Confirm it with the team.');
+  let who=t.owner||'Unassigned';load.set(who,(load.get(who)||0)+1);
+  if(t.owner&&t.due){let key=t.owner+' · '+t.due;dates.set(key,[...(dates.get(key)||[]),t.title])}
+ }
+ for(let [k,v] of dates)if(v.length>1)problems.push(k+' · '+v.join(' and ')+'. Check capacity or split the work.');
+ return {load:[...load],problems};
+}
+function probes(){
+ const out=[];
+ const packs=[['slides','report','Ali','Ayesha'],['poster','demo','Hasan','Sana'],['budget','video','Amna','Noman'],['survey','proposal','Zoya','Hina']];
+ const dd=[['Monday','Friday','Tuesday'],['Friday','Monday','Wednesday'],['Tuesday','Friday','Thursday'],['Wednesday','Tuesday','Friday'],['Thursday','Monday','Saturday'],['Friday','Thursday','Monday']];
+ const ru={Monday:'Peer',Tuesday:'Mangal',Wednesday:'Budh',Thursday:'Jumerat',Friday:'Jumma',Saturday:'Hafta'};
+ const tiny={Monday:'mndy',Tuesday:'tue',Wednesday:'wed',Thursday:'thu',Friday:'frdy',Saturday:'sat'};
+ for(let i=0;i<24;i++){
+  let [a,b,x,y]=packs[i%4], [d1,d2,d3]=dd[Math.floor(i/4)];
+  if((i%4===1||i%4===2)) [a,b,x,y]=[b,a,y,x];
+  const family='F'+String(i+1).padStart(2,'0'), action=(i+Math.floor(i/4))%2?'Cancel':'Move';
+  for(let v of ['A','B','C']){
+   const d=v==='A'?d1:v==='B'?d2:null;
+   for(let style of ['English','Roman Urdu','Short','Noisy']){
+    const en=style==='English',short=style==='Short',noisy=style==='Noisy',day=z=>!z?'Woh':short?tiny[z]:noisy?(z==='Friday'?'Jumaa':z==='Tuesday'?'Mngal':z==='Monday'?'Mnday':ru[z]):en?z:ru[z];
+    const first=(name,title,date)=>en?name+' will submit '+title+' by '+date+'.':name+' '+title+' '+day(date)+(short?' tk sbmit ':' tak submit ')+(['Amna','Hina','Ayesha','Sana','Zoya'].includes(name)?'karegi.':'karega.');
+    const q=en?(action==='Move'?'Move ':'Cancel ')+(d?'the '+d+' task':'that task')+(action==='Move'?' to '+d3:'')+'.':day(d)+(short?' wla kam ':' wala kaam ')+(action==='Move'?day(d3)+(short?' tk ': ' tak '):'')+(action==='Cancel'?(noisy?'cncel ':short?'cncl ':'cancel '):'')+(short||noisy?'krdo.':'kar do.');
+    out.push({family,variant:v,style,action,expected:v==='C'?'Review':cap(v==='A'?a:b),next:action==='Cancel'?'Cancelled':d3,prior:[[cap(a),x,d1],[cap(b),y,d2]],messages:[first(x,a,d1),first(y,b,d2),q],roster:[x,y,'Moderator']});
+   }
+  }
+ }
+ return out
+}
+
+
+const root=document.getElementById('pt-online');
+const get=id=>root.querySelector('#pt'+id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const demos=[
+['Hina: Ali slides Monday tak submit karega.\nHina: Ayesha report Friday tak submit karegi.','Monday wala kaam cancel kar do.'],
+['Hina: Ali slides Friday tak submit karega.\nHina: Ayesha report Friday tak submit karegi.','Jumma wala kaam Mangal tak kar do.'],
+['Hina: Ali slides Friday tak submit karega.\nHina: Report bhi Friday ko due hai.','Slides Friday nahi, Monday. Ayesha submit karegi.'],
+['Hina: Ali slides Friday tak submit karega.\nHina: Ali report Monday tak submit karega.\nHina: Ayesha will prepare poster.','Report Monday nahi, Friday.'],
+['Hina: Ali slids mndy tk sbmit karega.\nHina: Ayesha rprt frdy tk sbmit karegi.','Jumaa wla kam Mngal tk krdo.'],
+['Hina: Ali slides Monday tak submit karega.\nHina: Ayesha report Friday tak submit karegi.','Slides Friday nahi, Tuesday.']
+];
+let fixed={},current;
+function selectDemo(i){get('s').selectedIndex=i;get('text').value=demos[i][0];get('last').value=demos[i][1];get('clean').checked=true;get('names').value=peopleDefault;draw()}
+function decision(p){
+ let e=p.events.at(-1);
+ return e.kind+' '+e.targets.map(k=>p.tasks.find(t=>t.id===k)?.title||k).join(' + ')
+}
+function draw(keep=false){
+ if(keep!==true)fixed={};
+ current=null;
+ try{
+ let last=get('last').value.trim();if(!last)throw Error('Enter a last message.');
+ let req=parse(get('text').value.trim()+'\n'+last,get('names').value),clean=get('clean').checked;
+ let p=rules(req,'Board',fixed,clean),end=p.events.at(-1),original=rules(req,'Board',{},clean);
+ let active=p.tasks.filter(t=>t.status==='Active').length;
+ let ask=p.events.find(e=>e.kind==='Clarify');
+ let out='<div class="pthead"><h3>Task board</h3><span class="viz-badge">'+active+' active</span></div><div class="ptpop">';
+ for(let t of p.tasks){
+  let touched=end.targets.includes(t.id),cancel=t.status==='Cancelled';
+  out+='<div class="pttask"><div class="pthead"><strong>'+(cancel?'<s>'+esc(t.title)+'</s>':esc(t.title))+'</strong><span class="viz-badge">'+(cancel?'Cancelled':touched?'Updated':'Active')+'</span></div><div>'+esc(t.owner||'Unassigned')+'　·　'+esc(t.due||'No deadline')+'</div><span class="text-small">Evidence　'+esc(t.history.join(' → '))+'</span></div>';
+ }
+ out+='</div>'+(p.tasks.length?'':'<div class="text-small">Try a named task such as slides, report, poster or demo with a weekday and owner.</div>');
+ out+='<div class="ptem ptmsg"><strong>'+esc(ask?'Which task did you mean?':decision(p))+'</strong><div class="text-small">'+esc(ask?ask.id+' · '+ask.why:end.why)+'</div>';
+ if(ask)out+='<div class="viz-row">'+ask.options.concat(ask.options.length===2?[{id:'all',title:'Both'}]:[],[{id:'none',title:'Neither'}]).map(o=>'<button class="btn" data-fix="'+o.id+'">'+esc(o.title)+'</button>').join('')+'</div>';
+ if(Object.keys(fixed).length)out+='<div class="viz-row"><span class="text-small">Human input recorded</span><button id="ptundo" class="btn">Undo</button></div>';
+ out+='</div>';
+ get('out').innerHTML=out;
+ get('out').querySelectorAll('[data-fix]').forEach(b=>b.onclick=()=>{fixed[ask.id]=b.dataset.fix;draw(true)});
+ if(get('undo'))get('undo').onclick=()=>draw();
+ let why='<div class="ptmsg text-small">Read as　'+esc(end.clean)+'</div><div class="text-small">Rule points rank candidates. They are not probabilities.</div>';
+ for(let r of end.rank)why+='<div class="ptsplit"><span>'+esc(r.title)+' · '+esc(r.why)+'</span><strong>'+r.score+' pts</strong></div><div class="progress" role="progressbar" aria-label="'+esc(r.title)+'" aria-valuenow="'+r.score+'" aria-valuemin="0" aria-valuemax="11"><div class="progress-bar" style="width:'+(100*r.score/11)+'%"></div></div>';
+ why+='<div class="ptstatus">AUTOMATIC DECISIONS　/　BEFORE CLARIFICATION</div>';
+ for(let [name,m] of [['Most recent','Recent'],['Title only','Text'],['Current board','Board']]){
+  let comp=rules(req,m,{},clean);
+  why+='<div class="pthead"><span>'+name+'</span><strong>'+esc(decision(comp))+'</strong></div>';
+ }
+ why+=p.events.map(e=>'<div class="pttask text-small">'+esc(e.id+' · '+e.text)+'<br>'+esc(e.kind+' · '+e.why)+'</div>').join('');
+ get('why').innerHTML=why;
+ const stats=issues(p.tasks);
+ get('load').innerHTML=stats.load.map(([name,n])=>'<div class="pthead"><span>'+esc(name)+'</span><strong>'+n+' active</strong></div><div class="progress" role="progressbar" aria-label="'+esc(name)+'" aria-valuenow="'+n+'" aria-valuemin="0" aria-valuemax="'+active+'"><div class="progress-bar" style="width:'+100*n/active+'%"></div></div>').join('')+'<div>'+([...stats.problems,...p.events.filter(e=>e.conflict).map(e=>e.id+' · Check contradictory dates.')].map(esc).join('<br>')||'No capacity warnings for active tasks.')+'</div>';
+ current={p,req,original,stats,clean};
+ }catch(err){get('out').innerHTML='<div role="alert">'+esc(err.message)+'</div>';get('load').innerHTML=get('why').innerHTML=''}
+ if(typeof onBoard==='function')onBoard();
+}
+get('go').onclick=()=>draw();
+get('s').onchange=()=>selectDemo(get('s').selectedIndex);
+get('reset').onclick=()=>selectDemo(0);
+get('clean').onchange=()=>draw();
+get('last').oninput=()=>draw();
+get('text').oninput=()=>draw();
+get('names').oninput=()=>draw();
+root.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>{selectDemo(0);get('last').value=b.textContent+' wala kaam cancel kar do.';draw()});
+
+
+function kappa(a,b){
+ const tags=['First','Second','Review','Neither'];let m=Array.from({length:4},()=>[0,0,0,0]);
+ if(!a||!b||!a.alias||!b.alias||a.alias.toLowerCase()===b.alias.toLowerCase()||a.set!==b.set||!a.set||a.total!==b.total||!Number.isInteger(a.total)||a.total<1||a.total>1000)throw Error('Use two different aliases on the same set.');
+ let n=0,same=0,diff=[];
+ for(let i=0;i<a.total;i++){
+  const x=tags.indexOf(a.answers?.[i]),y=tags.indexOf(b.answers?.[i]);if(x<0||y<0)continue;
+  n++;m[x][y]++;if(x===y)same++;else diff.push(i+1)
+ }
+ if(!n)throw Error('No overlapping answers. Import reviews with matching completed items.');
+ let expected=m.reduce((s,row,i)=>s+row.reduce((a,b)=>a+b,0)*m.reduce((a,b)=>a+b[i],0),0)/(n*n);
+ return {n,same,total:a.total,diff,m,tags,score:expected===1?null:(same/n-expected)/(1-expected)}
+}
+function saveFile(name,body,type='application/json'){
+ let a=document.createElement('a'),u=URL.createObjectURL(new Blob([body],{type}));a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),8000)
+}
+function identify(data){
+ let a=2166136261,b=5381;
+ for(let t of JSON.stringify(data)){a=Math.imul(a^t.charCodeAt(0),16777619)>>>0;b=(Math.imul(b,33)^t.charCodeAt(0))>>>0}
+ return a.toString(16)+'-'+b.toString(16)
+}
+
+
+const templates=[["Cancel","please cancel the $ work","drop $ job","remove the $ task","the $ job is cancelled","cancel the $ deadline item","stop work on $ task","$ wala project cancel karo","$ ka kaam hata do","$ wali cheez cncl kro","cancel kro $ wala","cancel that one","cancel the $ item","$ ka plan cancel kr do","drop the $ one","$ wala choro"],["Move","move the $ job to Saturday","shift $ to Thursday","the $ task is now due Sunday","extend $ deadline to Wednesday","change due date from $ to Friday","make it Tuesday instead of $","$ ka kaam Saturday tak karo","$ se Tuesday par shift kar do","$ wali cheez Mangal tk krdo","$ nahi ab Monday","delay that one until Wednesday","move it to Friday","$ ko nahi Thursday ko","shift $ job to Mangal","push $ deadline to next week"],["Reassign","assign $ to Hina","Ayesha will handle $ now","give $ to Ali","Hina takes over $","I will do the $ work","Amna ab $ karegi","$ ka kaam mujhe de do","$ ki zimmedari Sana ko","let me take $","I am taking over $","transfer $ to Hasan","Zoya is responsible for $","main $ karungi","reassign the $ one","$ is mine starting today"],["Keep","do not cancel $","should we cancel $","maybe change $","keep the $ task as is","thanks for the $ update","okay $ is fine","is $ still due Friday","$ cancel mat karo","$ ka kya hua","$ theek hai","please keep $ unchanged","no changes for $","do not move $","$ ke liye shukriya","leave $ alone"]];
+const samples=templates.flatMap(([y,...arr])=>arr.flatMap(p=>['Thursday','Sunday','design','outline'].map(t=>({text:p.replace('$',t),y}))));
+function grams(t){
+ let s=' '+t.toLowerCase().replace(/[^a-z]+/g,' ').trim()+' ',a=[];
+ for(let k=2;k<=4;k++)for(let i=0;i+k<=s.length;i++)a.push(s.slice(i,i+k));return a;
+}
+function train(rows){
+ const counts=new Map(),V=new Set();
+ for(const r of rows){
+  if(!counts.has(r.y))counts.set(r.y,{n:0,v:new Map(),docs:0});
+  let z=counts.get(r.y);z.docs++;
+  for(let w of grams(r.text)){V.add(w);z.n++;z.v.set(w,(z.v.get(w)||0)+1)}
+ }
+ return text=>Array.from(counts,([name,z])=>{
+  let hits=grams(text).filter(t=>V.has(t));
+  let value=Math.log(z.docs/rows.length)+hits.reduce((s,t)=>s+Math.log(((z.v.get(t)||0)+1)/(z.n+V.size)),0);
+  return {name,value,hits:hits.length}
+ }).sort((a,b)=>b.value-a.value)
+}
+const predictAction=train(samples);
+function learned(req,clean){
+ let raw=req.messages.at(-1).text;
+ let cls=predictAction(clean?normalize(raw):raw);
+ let out=runRule(req,'Board',clean);
+ return {...out,act:out.act==='Review'?'Review':!cls[0].hits?'Unknown':cls[0].name,modelEvidence:'Action only · '+cls[0].hits+' matched n-grams. Raw class log-score gap '+(cls[0].value-cls[1].value).toFixed(2)+'. Target and fields use board rules.'};
+}
+const $=x=>document.getElementById(x);
+const P=probes(),connected=window.PT_CONNECTED===true;
+let currentCase='A',lastRace=[],epoch=0;
+function go(id){
+ for(let b of document.querySelectorAll('[data-pane]')){let match=b.dataset.pane===id;$(b.dataset.pane).hidden=!match;b.setAttribute('aria-pressed',String(match))}
+ if(id==='paper')report();
+}
+for(let b of document.querySelectorAll('[data-go],[data-pane]'))b.onclick=()=>go(b.dataset.go||b.dataset.pane);
+$('when').innerHTML+=DAYS.map(x=>'<option>'+x+'</option>').join('');
+$('status').textContent=connected?'Connected to the local Python app. The comparison uses the original text for all trained models.':'Offline rule demonstration. Run start06.py with the original project for the trained models. The new character classifier learns actions from 240 synthetic training rows. Target and field decisions use rules.';
+function onBoard(){
+ epoch++;lastRace=[];$('scores').innerHTML='';$('own').value='';$('when').value='';
+ $('question').textContent=current?.req.messages.at(-1)?.text||'Enter a valid chat.';
+ $('answer').innerHTML='<option value="">Select a target</option>'+[...new Set([...(current?.p.tasks||[]).map(x=>x.title),...labels.map(cap),'Review','No change'])].map(x=>'<option>'+esc(x)+'</option>').join('');
+}
+function table(head,rows){
+ return '<table><thead><tr>'+head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+}
+function classify(before,after,review){
+ const key=t=>t.title.toLowerCase(),diff=[],kinds=new Set();
+ for(let t of after){
+  const old=before.find(q=>q.id===t.id);
+  let changed=false;
+  if(!old){kinds.add('Create');changed=true}
+  else{
+   if(t.status!==old.status){kinds.add('Cancel');changed=true}
+   if((t.owner||'')!==(old.owner||'')){kinds.add('Reassign');changed=true}
+   if(t.due!==old.due){kinds.add('Move');changed=true}
+  }
+  if(changed)diff.push(t)
+ }
+ let act=kinds.size>1?'Update':[...kinds][0]||(review?'Review':'Keep');
+ return {act,target:diff.map(t=>cap(key(t))).join(' + ')||(review?'Review':'No change'),obj:diff[0]||{}};
+}
+function runRule(req,mode,clean){
+ let start=performance.now(),a=rules({...req,messages:req.messages.slice(0,-1)},mode,{},clean),b=rules(req,mode,{},clean);
+ return {...classify(a.tasks,b.tasks,b.events.at(-1).kind==='Clarify'),ms:performance.now()-start};
+}
+async function runModel(req,version,method){
+ const send=async messages=>{
+  if(!messages.length)return {tasks:[],events:[]};
+  let x=await fetch('/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...req,messages,version,method})});
+  if(!x.ok)throw Error('Prediction failed. Check the Python app.');
+  return x.json()
+ };
+ let prev=await send(req.messages.slice(0,-1)),start=performance.now(),p=await send(req.messages),elapsed=performance.now()-start;
+ const map=out=>out.tasks.map(t=>({id:t.task_id,title:t.title,owner:t.owner||'',due:normDay(t.deadline),status:t.status}));
+ const ev=p.events.filter(e=>e.turn_id==='m'+String(req.messages.length).padStart(2,'0')&&e.op!=='NONE');
+ return {...classify(map(prev),map(p),ev.some(e=>e.resolution==='UNRESOLVED')),ms:elapsed,modelEvidence:ev.map(e=>[e.op,e.raw,e.reason,Number.isFinite(e.score)?'score '+e.score.toFixed(3):''].filter(Boolean).join(' · ')).join(' / ')};
+}
+function races(results){
+ return results.map(r=>'<div class="card"><div class="text-small">'+esc(r.label)+'</div><h3>'+esc(r.target)+'</h3>'+esc(r.act)+' · '+esc(r.obj.owner||'—')+' · '+esc(r.obj.due||'—')+'<hr><strong>'+(r.ok?'Matches your answer':'Different answer')+'</strong><br><small>'+r.ms.toFixed(2)+' ms</small>'+(r.modelEvidence?'<p class="text-small">'+esc(r.modelEvidence)+'</p>':'')+'</div>').join('')
+}
+$('answer').onchange=()=>{if($('answer').value==='Review')$('action').value='Review';if($('answer').value==='No change')$('action').value='Keep'};
+for(let k of ['answer','action','when','own'])$(k).addEventListener('input',()=>{epoch++;lastRace=[];$('scores').innerHTML=''});
+$('compare').onclick=async()=>{
+ let target=$('answer').value,act=$('action').value,own=$('own').value.trim().toLowerCase(),date=$('when').value,request=++epoch;
+ if(!current||!target){$('scores').textContent='Choose the intended result and check the conversation.';return}
+ const {req,clean}=current;
+ $('scores').textContent='Comparing the same chat…';lastRace=[];
+ try{
+ let vals=[];
+ if(connected){
+  for(let [label,v,m] of [['Recency · 04','updated','Recency'],['Text · 04','updated','Text'],['PlanTrace 04','updated','State'],['PlanTrace 05','latest','State']])vals.push({label,...await runModel(req,v,m)})
+ }else for(let m of ['Recent','Text','Board'])vals.push({label:'Rule · '+m,...runRule(req,m,clean)});
+ if(!connected){const st=performance.now(),pred=learned(req,clean);vals.push({...pred,label:'Character NB + rules',ms:performance.now()-st})}
+ if(request!==epoch)return;
+ lastRace=vals.map(r=>({...r,ok:r.target===target&&r.act===act&&(!own||(r.obj.owner||'').toLowerCase()===own)&&(!date||date===r.obj.due)}));
+ $('scores').innerHTML='<hr><div class="split">'+races(lastRace)+'</div><p class="text-small">Timing covers one browser prediction. The connected time includes local communication. Scores are model outputs, not calibrated confidence. Human corrections are excluded.</p>';
+ }catch(e){if(request===epoch)$('scores').textContent=e.message}
+};
+const promptReq=r=>({roster:r.roster,messages:r.messages.map(text=>({speaker:'Moderator',text}))});
+const refOK=(r,o)=>o.target===r.expected&&o.act===(r.variant==='C'?'Review':r.action)&&(r.variant==='C'||r.action==='Cancel'||o.obj.due===r.next);
+$('family').innerHTML=P.filter((r,i)=>!(i%12)).map(r=>'<option value="'+r.family+'">'+r.family+' · '+r.prior.map(t=>t[0]).join(' / ')+' · '+r.action+'</option>').join('');
+function showSpell(){
+ let set=P.filter(r=>r.family===$('family').value&&r.variant===currentCase);
+ $('spellout').innerHTML='<hr><div class="split">'+set.map((r,i)=>{
+ let p=runRule(promptReq(r),'Board',true);
+ return '<div class="card"><div class="text-small">'+r.style+'</div><strong>'+esc(r.messages[2])+'</strong><p class="muted">'+esc(normalize(r.messages[2]))+'</p><div>'+esc(p.act+' · '+p.target)+'</div><button data-open="'+i+'">Open chat</button></div>'}).join('')+'</div>';
+ $('spellout').querySelectorAll('button').forEach(b=>b.onclick=()=>{let r=set[+b.dataset.open];get('names').value=r.roster.join(', ');get('text').value=r.messages.slice(0,2).join('\n');get('last').value=r.messages[2];get('clean').checked=true;get('s').selectedIndex=-1;draw();go('board')});
+ $('flavors').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.case===currentCase)))
+}
+$('family').onchange=showSpell;
+$('flavors').querySelectorAll('button').forEach(b=>b.onclick=()=>{currentCase=b.dataset.case;showSpell()});
+$('free').oninput=()=>{$('cleans').innerHTML=$('free').value.split(/([A-Za-z]+)/).map(w=>w===normalize(w)?esc(w):'<mark>'+esc(normalize(w))+'</mark>').join('')};
+$('free').oninput();showSpell();
+$('bench').onclick=()=>{
+ let rows=[...new Set(P.map(r=>r.style))].map(s=>{
+ let data=P.filter(r=>r.style===s);return [s,...[false,true].map(c=>data.filter(r=>refOK(r,runRule(promptReq(r),'Board',c))).length+' / '+data.length),data.filter(r=>refOK(r,learned(promptReq(r),true))).length+' / '+data.length]
+ });
+ $('benchout').innerHTML=table(['Style','Raw rules','Clean rules','NB + rules'],rows)+'<p class="text-small">The rule vocabulary covers these synthetic templates by design. This checks code behavior only. The same 24 families recur across styles.</p>'
+};
+$('json').onclick=()=>saveFile('PlanTrace-06-probes.json',JSON.stringify(P,null,2));
+$('sample').onclick=()=>saveFile('example-study.json',JSON.stringify([{messages:['Ali will submit slides by Friday.','Ayesha will submit the report by Monday.','Monday wala kaam cancel kar do.'],titles:['Slides','Report']}],null,2));
+$('agree').onclick=async()=>{
+ try{
+  let docs=await Promise.all(['ra','rb'].map(async k=>JSON.parse(await $(k).files[0].text()))),q=kappa(...docs);
+  $('agreement').innerHTML='<strong>'+q.same+' / '+q.n+' agree · Cohen’s κ '+(q.score===null?'undefined':q.score.toFixed(3))+'</strong><p>Paired coverage '+q.n+' / '+q.total+' · '+(q.n===q.total?'Complete':'Partial')+'</p>'+table(['A by B',...q.tags],q.m.map((r,i)=>[q.tags[i],...r]))+'<p>Discuss items '+(q.diff.join(', ')||'–')+'</p>'
+ }catch(e){$('agreement').textContent='Choose two valid JSON exports. '+e.message}
+};
+function report(){
+ if(!current){$('report').textContent='Enter a valid chat first.';return}
+ const {p,stats}=current;
+ $('report').innerHTML='<hr><div class="viz-badge">PLANTRACE 06　/　DECISION REPORT</div><h2>Team plan</h2><p>'+p.tasks.length+' tasks · '+p.events.filter(e=>e.kind==='Clarify').length+' awaiting clarification · '+p.events.filter(e=>e.human).length+' human decisions</p><p class="muted">Local rule board. Dates are relative weekdays. A cancellation keeps the original assignment visible for audit.</p>'+table(['Task','Owner','Deadline','State','Evidence'],p.tasks.map(t=>[t.title,t.owner||'Open',t.due||'Open',t.status,t.history.join(' → ')]))+'<hr><h3>Workload and risks</h3><p>'+stats.load.map(([n,c])=>esc(n)+' · '+c).join('　')+'</p><p>'+[...stats.problems,...p.events.filter(e=>e.conflict).map(e=>e.id+' · Date conflict')].map(esc).join('<br>')+'</p><hr><h3>Decision history</h3>'+table(['Source','Message','Decision','Reason'],p.events.map((e,i)=>[e.id,(current.req.messages[i].speaker||'')+' · '+e.text,e.kind+' '+e.targets.join(', '),e.why]))+(lastRace.length?'<hr><h3>Last-message comparison</h3><div class="split">'+races(lastRace)+'</div>':'')+'<hr><small>AIDC 3063 · PlanTrace · Classroom exercise</small>'
+}
+$('print').onclick=()=>{report();window.print()};
+draw();
+
+})();
+</script></body></html>

@@ -34,3 +34,15 @@ plantrace-analysis*.json
 # Generated notebook outputs
 trial/
 PlanTrace-*-Results.zip
+
+# Private exports, drafts and local upload tools
+PT08-*-review-*.json
+PT08-*-draft-*.json
+review_A.json
+review_B.json
+PlanTrace-Trace.json
+PlanTrace-Minutes.*
+PlanTrace-Tasks.csv
+PlanTrace.ics
+*.bundle
+.env.local
