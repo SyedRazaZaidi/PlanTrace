@@ -1,3 +1,7 @@
+# PlanTrace 09 · Intelligence Studio
+
+[Start here](START_09.md) · [Executed notebook](notebooks/09_PlanTrace.ipynb) · [Read offline](PlanTrace-09-Reader.html)
+
 # PlanTrace 08 · Bilingual task tracking
 
 [Start the demo](START_HERE.md) · [One-page PDF](results/08/PlanTrace-08-Review.pdf) · [Notebook 08](notebooks/08_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-08-Data.zip) · [Saved experiment](notebooks/PlanTrace-08-Run.zip) · [Review form](Review-08-12.html)

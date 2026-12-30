@@ -1,0 +1,331 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PlanTrace · Intelligence Studio</title><link rel="icon" href="data:,"><style>
+@font-face{font-family:DM;src:url(/dm.woff2);font-weight:100 1000;font-display:swap}
+:root{font:15px/1.5 DM,system-ui,sans-serif;--bg:#f5f6fb;--card:white;--ink:#191a31;--muted:#606b80;--rule:#e6e7ef;--violet:#583bd3;--tint:#f3f0ff;--mint:#0b815e;--sand:#fff5de;--warn:#8d5816;color-scheme:light}
+:root.night{--bg:#101120;--card:#1a1c31;--ink:#f0efff;--muted:#b6bed0;--rule:#383753;--violet:#bdadff;--tint:#2d2853;--mint:#66e0b5;--sand:#403221;--warn:#ffda99;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}a,button,input,select,textarea{color:inherit;font:inherit}button,a{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:var(--card);border:1px solid var(--rule);text-decoration:none;cursor:pointer;padding:10px 14px;border-radius:11px;font-weight:580;font-size:14px;line-height:1.3;transition:.2s}button:disabled{opacity:.5;cursor:default}button:hover,a:hover{color:var(--violet);border-color:var(--violet);transform:translateY(-1px)}button:active{transform:scale(.98)}:focus-visible{outline:3px solid #9482fc;outline-offset:2px}svg{vertical-align:middle;flex:none}b,strong{font-weight:670}h1,h2,h3,p{margin:0;line-height:1.3}h1{font-size:clamp(24px,3vw,32px);letter-spacing:-1.3px}h2{font-size:19px;letter-spacing:-.5px}h3{font-size:16px}p,small{color:var(--muted);line-height:1.55}p{font-size:14px;margin-top:6px}small{font-size:12px}textarea,input,select{min-width:0;border:1px solid var(--rule);background:var(--card);border-radius:11px;padding:11px 12px;width:100%}textarea{min-height:70px;resize:vertical}label{display:block;font-weight:600;font-size:14px;margin:14px 0}label>*{margin-top:6px;font-weight:420}select{width:auto;max-width:100%}main,.top,footer{width:min(1220px,93vw);margin:auto}.row,.top,.group,nav,.brand,.tabs,.identity,.task,.msg,.topbar,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row,.top,footer{justify-content:space-between}.group{gap:8px}header{background:var(--card);border-bottom:1px solid var(--rule)}.top{min-height:72px;padding:10px 0}.brand{font-size:23px;font-weight:780;letter-spacing:-1px}.symbol,.avatar,.glyph{display:inline-grid;place-items:center;flex:none;height:37px;width:37px;border-radius:12px;background:#6246ee;color:white;font-weight:680}.symbol{background:linear-gradient(145deg,#9477ff,#4f32dc)}.avatar{border-radius:50%;font-size:14px}.c0{background:#e7e0ff;color:#583bbe}.c1{background:#d8f5e9;color:#077659}.c2{background:#ffe6d2;color:#a14b17}.c3{background:#dfeaff;color:#2e5caa}.c4{background:#ffdeec;color:#a64672}
+nav,.tabs{gap:4px}nav button,.tabs button,.plain,footer a,footer button{color:var(--muted);background:none;border-color:transparent}.chosen,.soft,.tabs .chosen{background:var(--tint);color:var(--violet);border-color:transparent}.primary,.primary:hover{background:#6144e7;color:#fff;border-color:#6144e7;box-shadow:0 3px 5px #4e3cbd20}.primary:hover{background:#5030ce}.slim{padding:7px 10px;font-size:13px}.heading{margin:29px 0 22px}.heading p{display:flex;align-items:center;gap:9px}.live{width:8px;height:8px;border-radius:99px;background:#13be88;box-shadow:0 0 0 4px #13be881b}.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.panel,.hero{border:1px solid var(--rule);border-radius:20px;background:var(--card);overflow:hidden;box-shadow:0 6px 22px #1a164705}.pad{padding:23px}.paneltop{padding:17px 21px;border-bottom:1px solid var(--rule)}.paneltop h2{display:flex;align-items:center;gap:10px}.paneltop h2 svg{color:var(--violet)}.chat,.stack{display:flex;flex-direction:column}.chat{min-height:553px}.stack{gap:16px;min-width:0}.stack>.panel{flex:1}.thread{position:relative;flex:1 1 0;overflow:auto;padding:12px;scrollbar-width:thin;min-height:315px}.msg{background:none;flex-wrap:nowrap;justify-content:start;align-items:start;text-align:left;width:100%;padding:13px;gap:13px;border:1px solid transparent;border-radius:15px;margin-bottom:5px;font-weight:430}.msg.active,.task.active{border-color:color-mix(in srgb,var(--violet) 32%,transparent);background:var(--tint)}.flex{flex:1;min-width:0;overflow-wrap:anywhere}.msg .text{display:block;font-size:15.5px;margin-top:6px;line-height:1.5}.msg.active small,.violet{color:var(--violet)}.compose{margin:5px 18px 18px;border:1px solid var(--rule);border-radius:15px;padding:10px 13px}.compose:focus-within{border-color:var(--violet)}.compose textarea{min-height:48px;border:0;padding:0;outline:none;resize:none}.compose button{padding:8px 10px}.compose input{width:115px;padding:7px 10px;font-size:14px}.hero{position:relative;isolation:isolate;overflow:hidden;padding:25px 28px;background:radial-gradient(ellipse at 85% 72%,#6440c3,transparent 60%),linear-gradient(125deg,#151431,#32275e);color:#fff;border:none}.hero p{color:#dcd5ff;max-width:72%;overflow-wrap:anywhere}.hero h2{font-size:clamp(23px,2.1vw,29px);letter-spacing:-1px;margin-top:18px}.hero button{background:#ffffff13;color:#fff;border-color:#ffffff38;margin-top:18px;padding:8px 12px;font-size:13px}.hero canvas{position:absolute;z-index:-1;inset:0;width:100%;height:100%;pointer-events:none}.over{color:var(--violet);font-size:11.5px;letter-spacing:1.45px;font-weight:720;text-transform:uppercase}.hero .over{color:#d3c7ff}.tabs{border-bottom:1px solid var(--rule);padding:11px 14px}.tabs button{padding:9px 12px}.list{display:grid;gap:10px}.results{max-height:490px;overflow:auto;padding:16px}.task{width:100%;padding:13px;gap:13px;text-align:left;flex-wrap:nowrap;border-radius:14px}.task b{font-size:15.5px;letter-spacing:-.3px}.task small{display:flex;align-items:center;gap:6px;font-weight:490;margin-top:5px;font-size:13px}.task .avatar{height:21px;width:21px;font-size:11px}.task.closed b{text-decoration:line-through}.closed{opacity:.65}.box,.callout{background:var(--bg);padding:16px;border-radius:14px;overflow-wrap:anywhere}.callout{color:var(--warn);background:var(--sand);margin-bottom:12px}.callout p,.callout button{margin-top:8px}.callout button{font-size:13px;padding:8px}.gap{margin-top:16px}.lines{display:grid;gap:11px}.lines>*{overflow-wrap:anywhere}.lines>p{margin:0}.lines button{justify-content:start;text-align:left}.lines h3{margin-top:9px}.step{display:grid;grid-template-columns:34px auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--rule);animation:appear .4s both}.step .glyph{width:30px;height:30px;border-radius:10px}.quote{font-size:18px;line-height:1.9}.quote mark,mark{padding:3px;border-radius:5px}.orb{animation:appear .35s both}.task{animation:appear .3s both}footer{padding:16px 0 23px;color:var(--muted);font-size:13px}footer a,footer button{font-size:13px;padding:8px 4px}.graph{position:relative;border-radius:14px;background:radial-gradient(var(--rule) 1px,transparent 1.3px) 0 0/16px 16px;min-height:200px;overflow:hidden}.graph>svg{position:absolute;width:100%;height:100%;inset:0}.graph path{stroke:var(--violet);stroke-width:1.7;fill:none;stroke-dasharray:6 6;animation:flow 1.2s linear infinite;pointer-events:stroke;cursor:pointer}.node{position:absolute;touch-action:none;font-size:13px;min-height:39px;padding:8px 3px;overflow-wrap:anywhere;cursor:grab;transition:opacity .4s;box-shadow:0 3px 8px #33216a0c}.node.mid{color:var(--violet);background:var(--tint)}.node:active{transform:none;cursor:grabbing}.track{width:100%;height:11px;background:var(--rule);border-radius:9px;overflow:hidden;margin:7px 0 16px}.track>i{display:block;height:100%;background:#8664ff;border-radius:9px;animation:fill .65s both;transform-origin:left}.track>.before{background:#7890ad}.big{font-size:36px;letter-spacing:-1.4px}.levels{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.thin{font-size:13px}.large{font-size:19px;font-weight:640;line-height:1.45}.boardText{white-space:pre-line;line-height:1.75;overflow-wrap:anywhere}.timeline{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;margin:14px 0}.timeline button{padding:10px 0}.good{color:var(--mint)}.wave{display:flex;gap:4px;align-items:center;height:44px}.wave i{flex:1;background:var(--violet);height:4px;border-radius:5px}.wave.active i{animation:listen .62s alternate infinite}.conf{position:fixed;width:7px;height:11px;top:37%;left:54%;border-radius:2px;z-index:800;pointer-events:none;animation:fly 1.1s both}.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.compare>div{min-width:0}.focal{outline:2px solid var(--violet)}
+dialog{padding:0;width:min(570px,94vw);border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:20px;max-height:90dvh;box-shadow:0 30px 100px #100d332d}dialog[open]{animation:appear .24s both}dialog::backdrop{background:#15123770;backdrop-filter:blur(6px)}#notice{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);border-radius:14px;max-width:92vw;background:#241e49;color:white;padding:12px 20px;z-index:990}#notice:empty,#print{display:none}.present .top nav,.present footer{display:none}.present main{width:min(96vw,1510px)}.present .msg .text,.present .task b{font-size:19px}.present .chat{min-height:70vh}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}}@keyframes flow{to{stroke-dashoffset:-24}}@keyframes fill{from{transform:scaleX(.05)}}@keyframes listen{to{height:38px}}@keyframes fly{to{transform:translate(var(--dx),var(--dy)) rotate(340deg);opacity:0}}
+@media(max-width:1050px){.top nav{order:3;width:100%;justify-content:space-around}.top nav button{flex:1}.split{gap:13px}.tabs button{padding:9px;font-size:13px}.tabs{gap:2px}.chat .paneltop{padding:13px}.hero{padding:20px}}
+@media(max-width:840px){.split{grid-template-columns:1fr}.thread{flex-basis:355px}.chat{min-height:auto}.top nav{gap:0}.heading{margin:21px 0 16px}.heading .group{margin-top:4px}.top nav button{font-size:13px;padding:9px 5px}.task{padding:11px;gap:8px}.pad{padding:17px}.timeline{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:570px){.top nav button{flex-direction:column;gap:5px;font-size:11px}.top .group{gap:2px}.brand{font-size:19px}.top .group button{padding:8px}.hideS,.task>svg,.tabs svg{display:none}.chat h2{font-size:16px}.compare{grid-template-columns:1fr}.heading button{font-size:13px;padding:9px 11px}.tabs{justify-content:space-around;padding:10px 4px}.tabs button{padding:8px 7px}.msg{gap:10px;padding:10px}.msg .text{font-size:15px}.node{font-size:11px}.task .glyph{width:31px;height:31px}.results{padding:11px}.hero p{max-width:85%}.compose{margin:3px 10px 10px}.task small{font-size:12px}.compose textarea,.compose input{font-size:16px}.thread{padding:8px}.avatar{width:30px;height:30px}}
+@media(max-width:375px){.top nav button{font-size:10px}.task>.glyph{display:none}.paneltop{padding:11px}.paneltop .group{gap:2px}.tabs button{padding:7px 5px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{body>*:not(#print){display:none!important}body{background:white;color:#192038}#print{display:block;font-size:12pt}#print h2{margin-top:20px}#print p{color:#222;break-inside:avoid}}
+</style></head><body><header><div class="top"><div class="brand"><span id="logo" class="symbol"></span>PlanTrace</div><nav id="nav" aria-label="Studio"></nav><div class="group" id="tools"></div></div></header><main id="main" class="orb"></main><footer><span>PlanTrace 09　 /　 English &amp; Roman Urdu</span><div class="group"><a href="/studio08" target="_blank">Studio 08 ↗</a><a href="/09" target="_blank">Notebook 09 ↗</a><button data-do="files">Project files ↓</button></div></footer><dialog id="modal" aria-labelledby="dialogTitle"></dialog><div id="notice" role="status"></div><div id="print"></div><script src="/icons.js"></script><script>
+'use strict';
+Object.assign(paths,{mic:'M9 6a3 3 0 016 0v6a3 3 0 01-6 0zM5 10v2a7 7 0 0014 0v-2M12 19v3',flask:'M9 3h6M10 3v7l-6 9q-1 2 2 2h12q3 0 2-2l-6-9V3 M8 14h8',net:'M9 5a3 3 0 106 0a3 3 0 10-6 0 M2 18a3 3 0 106 0a3 3 0 10-6 0 M16 18a3 3 0 106 0a3 3 0 10-6 0 M10 8l-4 7M14 8l4 7M8 18h8',spark:'M10 4c1.4 7 2 7.5 8 9-6 1.5-6.6 2-8 9-1.6-7-2-7.5-8-9 6-1.5 6.4-2 8-9ZM19 2v6M16 5h6',pause:'M7 5h3v14H7zM14 5h3v14h-3z',send9:'M12 20V4m-7 7 7-7 7 7',stack9:'M3 7l9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4'})
+const $=id=>document.getElementById(id),esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),cap=t=>t?t[0].toUpperCase()+t.slice(1):'—',paint=(id,s)=>$(id).innerHTML=s;
+const b=(k,i,s='',cl='',title='')=>`<button type="button" data-do="${esc(k)}" class="${cl}" ${title?'aria-label="'+esc(title)+'" title="'+esc(title)+'"':''}>${i?ico(i,17):''}${s}</button>`;
+const link=(url,name,view=false)=>`<a href="${url}" ${view?'target="_blank" rel="noopener"':'download'}>${ico(view?'book':'download',16)}${name}</a>`;
+const tint=n=>Math.abs([...n].reduce((a,c)=>a+c.charCodeAt(0),0))%5;
+const avatar=n=>`<span class="avatar c${tint(n||'?')}">${esc((n||'?')[0].toUpperCase())}</span>`;
+const motion=matchMedia('(prefers-reduced-motion: reduce)'),dlg=$('modal'),A={},day=d=>({MON:'Monday',TUE:'Tuesday',WED:'Wednesday',THU:'Thursday',FRI:'Friday',SAT:'Saturday',SUN:'Sunday',TODAY:'Today',TOMORROW:'Tomorrow'}[d]||'No date');
+const tabs=[['desk','grid','Workspace'],['lab','flask','Experiments'],['game','cup','Challenge'],['study','book','Research']];
+const samples=[['Product launch','Zara: Ali will prepare the pitch deck by Friday.','Sara: Main brand kit Jumma tak submit karungi.','Ali: Zara will share the budget by Thursday.','Zara: Move the pitch deck to Monday.'],['Two Friday deadlines','Omar: Ali will submit the room map by Friday.','Sara: Sara ticket design Friday tak submit karegi.','Omar: Jumma wala kaam hata do.'],['Campus festival','Sara: Zara will prepare the poster by Monday.','Zara: Ali guest list Friday tak submit karega.','Omar: Give the poster to Ali.','Ali: Guest list is done.'],['A mixed message','Ali: Sara kl report submit kry gi.','Sara: Ali will prepare the slides by tomorrow.'],['Unrelated news','Sara: Ali will submit the poster by Sunday.','Sara: Zara safety guide Monday tak submit karegi.','Omar: The Sunday concert was cancelled.'],['Change of plans','Sara: Ali will submit the report by Friday.','Omar: Sara will prepare the survey by Thursday.','Ali: Do not cancel the report.','Zara: Cancel the survey.'],['Unclear deadline','Sara: Ali will submit the survey by Monday.','Ali: Zara will prepare the timetable by Tuesday.','Sara: Move that one to Saturday.'],['Team handoff','Ali: Zara will submit the poster by Monday.','Sara: Give the poster to Ali.','Ali: Poster is done.']];
+const lines=text=>text.split('\n').map(x=>x.trim()).filter(Boolean).map(x=>{let m=x.match(/^([^:\n]{1,36}):\s*(.+)$/);return m?{speaker:m[1].trim(),text:m[2]}:{speaker:'You',text:x}});
+const sample=i=>lines(samples[i].slice(1).join('\n'));
+function roster(messages){
+ const names=new Map(messages.map(m=>[m.speaker.toLowerCase(),m.speaker]));
+ for(let {text} of messages){
+  let n=text.match(/^([A-Za-z]{2,25})[ ,]+(?:will\b|(?:\w+ ){0,5}(?:kal|kl|kall|aaj|monday|tuesday|wednesday|thursday|friday|saturday|sunday|jumma|budh|somwar|mangal|itwaar|hafta|tomorrow|today)\b.*(?:karega|karegi|submit|dena|kry|krega|kregi))/i)?.[1]||text.match(/(?:give|assign|transfer).*\bto ([A-Za-z]+)[.!]?$/i)?.[1];
+  if(n&&!/^(the|you|he|she|they|we|main|mai|aliens|kal|kl|tomorrow|today|move|what|that|this|please|can|will|do|it|my|me|our|is|who|cancel)$/i.test(n)&&!names.has(n.toLowerCase()))names.set(n.toLowerCase(),cap(n))
+ }
+ return [...names.values()]
+}
+let title=samples[0][0],chat=sample(0),speaker='You',names=[],draft='',D=null,sel=3,board='tasks',view='desk',choices={},timer=0,busy=false,rev=0,replay=null,noteTimer,stats=null;
+function modal(t,s){paint('modal',`<div class="row paneltop"><h2 id="dialogTitle">${esc(t)}</h2>${b('close','x','','plain slim','Close')}</div><div class="pad">${s}</div>`);if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+function note(s){if(dlg.open){let tip=$('modalMsg');if(!tip){tip=document.createElement('p');tip.id='modalMsg';tip.setAttribute('role','status');dlg.lastElementChild.append(tip)}tip.textContent=s;return}
+ $('notice').textContent=s;clearTimeout(noteTimer);noteTimer=setTimeout(()=>$('notice').textContent='',3400)}
+A.close=()=>dlg.close();
+document.addEventListener('click',async e=>{const el=e.target.closest('[data-do]');if(!el)return;let [k,...args]=el.dataset.do.split(':');try{await A[k]?.(...args)}catch(error){note(error.message)}});
+async function run(messages,version='nine',decisions={},members=[]){
+ if(!messages.length)return {tasks:[],events:[],ms:0};
+ let r=await fetch('/predict9',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({version,messages,decisions,roster:[...new Set([...roster(messages),...members])]})});
+ if(!r.ok)throw Error('Use up to 45 messages of 600 characters each. Check the roster and selections.');
+ return r.json()
+}
+const actionable=e=>e.resolution==='UNRESOLVED'&&!e.answered,targets=e=>e?.target_ids||[e?.target_task_id].filter(Boolean),events=i=>D.events.filter(e=>Number(e.turn_id.slice(1))===i+1),focus=()=>events(sel).at(-1);
+const action=e=>!e?'Ready for your chat':e.answered?'Clarified':actionable(e)?'Clarification needed':e.resolution==='IGNORED'?'No change':({CREATE:'Task created',SET_DEADLINE:'Deadline updated',CANCEL:'Task cancelled',NONE:'No change',REASSIGN:'Owner changed',COMPLETE:'Task completed'}[e.op]||e.op);
+function describe(e,d){
+ if(!e)return 'Add a message to begin.';
+ if(targets(e).length>1)return targets(e).length+' tasks updated';
+ let t=d.tasks.find(t=>t.task_id===e.target_task_id);
+ if(!t)return e.reason||action(e);
+ let prev=e.previous?.[t.task_id];
+ return cap(t.title)+(e.op==='SET_DEADLINE'?' · '+day(prev?.deadline)+' → '+day(e.value.deadline):e.op==='REASSIGN'?' · '+(prev?.owner||'Unassigned')+' → '+e.value.owner:e.op==='CREATE'?' · '+(e.value.owner||'Unassigned')+' · '+day(e.value.deadline):'')
+}
+async function apply(m=chat,c=choices,n=names,after=null){
+ const id=++rev;busy=true;
+ try{let result=await run(m,'nine',c,n);if(id!==rev)return;D=result;choices=c;names=n;chat=m;sel=m.length-1;after?.();if(view==='desk')workspace();if(D.events.at(-1)?.op==='COMPLETE'&&D.events.at(-1).resolution==='RESOLVED')party()}
+ catch(err){note(err.message);if(!D)paint('main',b('refresh','restart','Retry','primary gap'))}
+ finally{if(id===rev)busy=false}
+}
+function wave(){
+ const cv=$('wave');if(!cv)return;const ctx=cv.getContext('2d');let last=-100;
+ function frame(t){
+  if(!cv.isConnected)return;
+  if(!motion.matches)requestAnimationFrame(frame);
+  if(t-last<48||document.hidden)return;last=t;
+  const w=cv.clientWidth,h=cv.clientHeight,k=Math.min(devicePixelRatio||1,2);
+  if(cv.width!==Math.round(w*k)||cv.height!==Math.round(h*k)){cv.width=w*k;cv.height=h*k;ctx.setTransform(k,0,0,k,0,0)}
+  ctx.clearRect(0,0,w,h);
+  for(let j=0;j<46;j++){
+   const f=j/45;ctx.beginPath();
+   for(let i=0;i<=135;i++){const u=i/135,x=w*(.36+.74*u),y=h*(.72-.21*u+.13*Math.sin(u*6+f*4)+(.24*Math.sin(9*u+1.9*f+.65*Math.sin(t/1700))+.12*Math.cos(10*u-2*f+t/2500))*Math.sin(u*2.8)+.29*(f-.4));if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)}
+   let grad=ctx.createLinearGradient(.4*w,0,w,0);grad.addColorStop(0,'#afa7ff00');grad.addColorStop(.55,'hsla('+(265-56*f)+',100%,78%,.29)');grad.addColorStop(1,'hsla('+(185+72*f)+',100%,85%,.72)');ctx.strokeStyle=grad;ctx.lineWidth=.88;ctx.stroke()
+  }
+  for(let i=0;i<33;i++){let x=(.56+(i*.17)% .46)*w,y=h*(.11+.77*((i*.313)%1)+.018*Math.sin(i+t/2400));ctx.fillStyle='rgba(240,238,255,'+(.4+.3*Math.sin(i+t/1000))+')';ctx.fillRect(x,y,i%6===0?2.3:1.2,i%6===0?2.3:1.2)}
+ }frame(0)
+}
+function party(){if(motion.matches)return;for(let i=0;i<38;i++){let p=document.createElement('i');p.className='conf c'+i%5;p.style.cssText='--dx:'+(Math.random()-.5)*74+'vw;--dy:'+(Math.random()-.32)*82+'vh;background:currentColor';document.body.append(p);setTimeout(()=>p.remove(),1200)}}
+function header(){
+ paint('logo',ico('stack9',24));paint('nav',tabs.map(([k,i,s])=>b('view:'+k,i,s,k===view?'chosen':'')).join(''));
+ paint('tools',b('palette','search','<span class="hideS">Ctrl K</span>','slim','Search tools')+b('theme',document.documentElement.classList.contains('night')?'sun':'moon','','plain slim','Switch theme')+b('present','present','<span class="hideS">'+(document.body.classList.contains('present')?'Exit':'Present')+'</span>','slim','Presentation mode'))
+}
+const heading=(t,desc,options='')=>`<div class="row heading"><div class="flex"><h1>${esc(t)}</h1><p>${desc}</p></div><div class="group">${options}</div></div>`;
+function workspace(){
+ if(!D){paint('main','<p class="pad">Loading the tracker…</p>');return}
+ paint('main',heading(title,`<i class="live"></i> Live analysis · ${chat.length} messages`,b('replay',replay?'pause':'restart',replay?'Stop':'Replay')+b('export','download','Export')+b('new','plus','New chat','primary'))+
+ `<div class="split"><section class="panel chat"><div class="row paneltop"><h2>${ico('lab',20)} Conversation</h2><div class="group">${b('samples','stack9','Examples','slim soft')+b('options','dots','','plain slim','Edit chat')}</div></div>
+ <div id="thread" class="thread"></div><div class="compose"><textarea id="draft" maxlength="600" rows="2" aria-label="New message" placeholder="Write in English or Roman Urdu…">${esc(draft)}</textarea><div class="row"><input id="speaker" value="${esc(speaker)}" placeholder="Speaker" maxlength="36" aria-label="Speaker"><div class="group">${b('voice','mic','','plain','Dictate')+b('send','send9','','primary','Send message')}</div></div></div></section>
+ <div class="stack"><section class="hero"><canvas id="wave" aria-hidden="true"></canvas><div id="trace" aria-live="polite"></div></section><section class="panel"><div class="tabs" id="boardTabs"></div><div class="results" id="out"></div></section></div></div>`);
+ $('draft').oninput=e=>draft=e.target.value;$('draft').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();A.send()}};
+ $('speaker').oninput=e=>speaker=e.target.value;redraw();wave()
+}
+function redraw(){
+ paint('thread',chat.map((r,i)=>`<button data-do="select:${i}" class="msg ${sel===i?'active':''}" aria-pressed="${i===sel}">${avatar(r.speaker)}<span class="flex"><span class="row"><b>${esc(r.speaker)}</b><small>${sel===i?'✧ Tracing　':''}#${i+1}</small></span><span class="text">${esc(r.text)}</span></span></button>`).join('')||'<div class="pad"><h3>Start with one task</h3><p>Try “Ali kl report submit kry ga”.</p></div>');
+ const t=$('thread'),m=t.querySelector('.active');if(m)t.scrollTop=Math.max(0,m.offsetTop+m.offsetHeight-t.clientHeight+10);
+ const e=focus();paint('trace',`<div class="orb"><div class="over">${ico('spark')}　PlanTrace AI　 /　${e?'Message '+(sel+1):'Studio 09'}</div><h2>${esc(action(e))}</h2><p>${esc(describe(e,D))}</p>${e?b('why','pulse','See reasoning '+ico('right',14)):b('samples','stack9','Explore examples')}</div>`);right()
+}
+function right(){
+ paint('boardTabs',[['tasks','board','Task board · '+D.tasks.length],['graph','net','Graph'],['minutes','doc','Minutes']].map(([k,i,s])=>b('tab:'+k,i,s,k===board?'chosen':'')).join(''));
+ if(board==='graph')return graph();
+ if(board==='minutes')return paint('out',renderMinutes());
+ const asks=D.events.map((e,i)=>{if(!actionable(e))return '';let opts=e.options||[];
+ return `<div class="callout"><h3>${opts.length?'Which task should I '+({CANCEL:'cancel',SET_DEADLINE:'move',COMPLETE:'complete',REASSIGN:'reassign'}[e.op]||'update')+'?':'More detail needed'}</h3><p>${esc(e.reason)} · Message ${+e.turn_id.slice(1)}</p><div class="group">${opts.map(t=>b('pick:'+i+':'+t.task_id,'',esc(cap(t.title))+' · '+esc(t.owner||t.task_id))).join('')}${opts.length>1?b('pick:'+i+':all','',opts.length===2?'Both tasks':'All listed'):''}${opts.length?b('pick:'+i+':skip','','Keep unchanged'):b('fix:'+e.turn_id.slice(1),'edit','Edit message')}</div></div>`}).join('');
+ paint('out',asks+'<div class="list">'+(D.tasks.map((t,i)=>`<button data-do="task:${i}" class="task ${targets(focus()).includes(t.task_id)?'active':''} ${t.status!=='ACTIVE'?'closed':''}"><span class="glyph c${i%4}">${ico(t.status==='DONE'?'check':['slides','poster','doc','folder'][i%4],20)}</span><span class="flex"><b>${esc(cap(t.title))}</b><small>${avatar(t.owner)}${esc(t.owner||'Unassigned')}</small></span><small>${ico('date',15)} ${t.status==='ACTIVE'?day(t.deadline):cap(t.status.toLowerCase())}</small>${ico('right',16)}</button>`).join('')||'<p>New tasks will appear here.</p>')+'</div>')
+}
+A.refresh=()=>apply();A.tab=k=>{board=k;right()};
+A.select=i=>{if(replay)stop();sel=+i;redraw();if(innerWidth<=840)$('trace').scrollIntoView({block:'center'})};
+A.send=async()=>{if(replay||busy||!draft.trim())return;await apply([...chat,{speaker:speaker.trim()||'You',text:draft.trim()}],choices,names,()=>{draft='';board='tasks'});if($('draft')&&innerWidth>840)$('draft').focus()};
+A.pick=async(i,k)=>{
+ if(replay||busy)return;let e=D.events[i];
+ if(e===D.events.at(-1)&&Number(e.turn_id.slice(1))===chat.length&&chat.length<45&&e.options){
+ let t=e.options.find(x=>x.task_id===k),reply=k==='skip'?'Keep all':k==='all'?'All':t&&e.options.filter(x=>x.title===t.title).length===1?t.title:k;
+ return apply([...chat,{speaker:speaker.trim()||'You',text:reply}])}
+ return apply(chat,{...choices,[e.event_id]:k})
+};
+function stop(){if(!replay)return;clearTimeout(timer);rev++;busy=false;({chat,D,sel}=replay);replay=null;if(view==='desk')workspace()}
+A.replay=async()=>{if(replay)return stop();if(busy||!chat.length)return;let saved=replay={chat,D,sel};
+ async function step(i){if(replay!==saved)return;if(i>saved.chat.length)return stop();await apply(saved.chat.slice(0,i));if(replay===saved)timer=setTimeout(()=>step(i+1),1700)}
+ await step(1)};
+A.samples=()=>{stop();modal('Choose an example','<div class="lines">'+samples.map(([t,...a],i)=>b('sample:'+i,'','<span class="glyph c'+i%4+'">'+ico('lab')+'</span><span class="flex"><b>'+esc(t)+'</b><br><small>'+esc(a.at(-1))+'</small></span>'+ico('right'))).join('')+link('/studio08','Earlier library · 60 chats',true)+'</div>')};
+A.sample=i=>{dlg.close();apply(sample(i),{},[],()=>{title=samples[i][0];speaker='You';draft='';board='tasks'})};
+function editor(fresh){
+ stop();modal(fresh?'New conversation':'Conversation settings',`<label>Name<input id="cname" maxlength="64" value="${fresh?'':esc(title)}" placeholder="Project meeting"></label><label>Additional participant names<input id="members" value="${fresh?'':esc(names.join(', '))}" placeholder="Ali, Sara, Omar"></label><label>One message per line<textarea id="chatEdit" rows="7" placeholder="Zara: Ali will prepare the slides by Friday.">${fresh?'':esc(chat.map(r=>r.speaker+': '+r.text).join('\n'))}</textarea></label><p>Applying this replaces the current chat and clears manual overrides. Export anything you need first.</p><div class="group gap">${b('start','check',fresh?'Start chat':'Apply edits','primary')+(fresh?'':b('undo','prev','Undo last message'))}</div>`)
+}
+A.new=()=>editor(true);A.options=()=>editor(false);A.fix=i=>{sel=+i-1;editor(false);const t=$('chatEdit'),start=t.value.split('\n').slice(0,sel).reduce((a,x)=>a+x.length+1,0);t.focus();t.setSelectionRange(start,start+t.value.split('\n')[sel].length)};
+A.start=async()=>{let m=lines($('chatEdit').value),n=$('members').value.split(',').map(x=>x.trim()).filter(Boolean),t=$('cname').value.trim();await apply(m,{},n,()=>{dlg.close();title=t||'Project meeting';board='tasks';draft='';speaker='You'})};
+A.undo=()=>{dlg.close();apply(chat.slice(0,-1),Object.fromEntries(Object.entries(choices).filter(([k])=>+k.slice(1,3)<chat.length)))}
+
+
+function cues(t){
+ const ur=/\b(kal|kl|kall|aaj|main|mai|tak|tk|karega|karegi|jumma|mangal|hata|kry|krega|kaam|wala|wali|kardo|kar|bhej|nahi|bana|karo|dono|rehne|doosra|pehla|karungi)\b/i.test(t);
+ const en=/\b(the|will|by|until|tomorrow|today|to|can|please|is|should|was|move|give|that|my|i|we|do not)\b/i.test(t);
+ return ur?(en?'Mixed English and Roman Urdu':'Roman Urdu'):en?'English':'Uncertain'
+}
+function trace(e,d){
+ if(!e)return '<p>No event detected.</p>';
+ const task=d.tasks.find(x=>targets(e).includes(x.task_id)),title=e.value.title||task?.title,owner=e.value.owner,deadline=e.value.deadline;
+ let terms=(title||'').toLowerCase().split(' ');
+ const quote=e.raw.split(/(\b[\w'-]+\b)/).map(w=>{
+ let a=w.toLowerCase(),k=owner?.toLowerCase()===a?0:terms.includes(a)&&a?1:/^(mon(day)?|tue(sday)?|wed(nesday)?|thu(rsday)?|fri(day)?|sat(urday)?|sun(day)?|tomorrow|tmrw|today|kal|kl|kall|aaj|jumma|mangal|somwar|budh|jumeraat|hafta|itwaar)$/i.test(a)?2:/^(move|send|submit|hata|share|prepare|done|cancel|finish|give|not|nahi|complete|remove|shift)$/i.test(a)?3:-1;
+ return k<0?esc(w):'<mark class="c'+k+'">'+esc(w)+'</mark>'}).join('');
+ let steps=[['Language clues',cues(e.raw)+' · word-based estimate'],['Read as',e.read_as||e.raw],['Initial classifier',e.classifier||'No label'],['Task and people',[title&&cap(title),owner&&'Owner '+owner,deadline&&day(deadline),e.clarifies&&'Reply to '+e.clarifies].filter(Boolean).join(' · ')||'No new task fields'],[action(e),e.reason]];
+ return `<div class="box quote">${quote}</div><p class="thin"><mark class="c0">Person</mark>　<mark class="c1">Task</mark>　<mark class="c2">Date</mark>　<mark class="c3">Cue</mark></p><div>${steps.map(([a,v],i)=>`<div class="step" style="animation-delay:${i*.09}s"><span class="glyph c${i%4}">${i+1}</span><div class="flex"><b>${esc(a)}</b><p>${esc(v)}</p></div></div>`).join('')}</div><p class="thin">Highlights show matching words. The final decision also uses the active board and context rules. The language estimate does not select a model.</p>`
+}
+A.why=()=>{const i=sel;stop();sel=i;redraw();modal('Message '+(sel+1)+' · decision trace',events(sel).map(e=>trace(e,D)).join('<hr>')+'<div class="group gap">'+b('fix:'+(sel+1),'edit','Edit message')+b('simulate','flask','Try a change','primary')+'</div>')};
+A.task=i=>{
+ let t=D.tasks[i];if(!t)return;
+ modal(cap(t.title),`<div class="row box">${avatar(t.owner)}<b class="flex">${esc(t.owner||'Unassigned')}</b>${day(t.deadline)} · ${esc(t.status)}</div><h3 class="gap">Source messages</h3><div class="lines gap">${D.events.filter(e=>targets(e).includes(t.task_id)).map(e=>b('inspect:'+e.turn_id.slice(1),'','<span><b>'+esc(action(e))+'</b><br>'+esc(e.raw)+'</span>')).join('')}</div>`)
+};
+A.inspect=i=>{dlg.close();A.select(+i-1);A.why()};
+function graph(){
+ if(!D.tasks.length)return paint('out','<p>Add a task to connect an owner to a deadline.</p>');
+ paint('out','<div class="row"><small>Drag nodes. Select a task or link for evidence.</small>'+b('tab:graph','restart','','plain slim','Reset layout')+'</div><div class="graph" id="graph"><svg id="edges" aria-hidden="true"></svg></div>');
+ const box=$('graph'),nodes=[],edges=[],group=new Map(),n=D.tasks.length;box.style.height=Math.max(215,76*n+34)+'px';
+ function node(label,c,key,i){
+  let id=c+'-'+key;if(group.has(id)){const v=group.get(id);v.rows.push(i);return v}
+  const el=document.createElement('button');el.className='node'+(c===1?' mid':'');el.textContent=label;
+  const o={el,rows:[i],c,x:0,y:0,dx:0,dy:0};box.append(el);nodes.push(o);group.set(id,o);
+  let drag=null,ignore=false;
+  el.onpointerdown=e=>{drag=[e.clientX-o.dx,e.clientY-o.dy,e.clientX,e.clientY];ignore=false;el.setPointerCapture(e.pointerId)};
+  el.onpointermove=e=>{if(!drag)return;if(Math.hypot(e.clientX-drag[2],e.clientY-drag[3])>4)ignore=true;if(ignore){o.dx=e.clientX-drag[0];o.dy=e.clientY-drag[1];draw()}};
+  el.onpointercancel=el.onpointerup=()=>drag=null;
+  el.onclick=e=>{if(ignore&&e.detail){ignore=false;return}if(o.rows.length===1)return A.task(i);modal(label,'<div class="lines">'+o.rows.map(j=>b('task:'+j,'doc',esc(cap(D.tasks[j].title)))).join('')+'</div>')};
+  return o
+ }
+ function edge(a,b,i){
+  let path=document.createElementNS('http://www.w3.org/2000/svg','path');path.onclick=()=>A.task(i);$('edges').append(path);edges.push({a,b,path,i})
+ }
+ D.tasks.forEach((t,i)=>{
+ let a=node(t.owner||'Unassigned',0,t.owner,i),m=node(cap(t.title),1,t.task_id,i),z=node(day(t.deadline),2,t.deadline,i);edge(a,m,i);edge(m,z,i);
+ if(t.status!=='ACTIVE'){m.el.classList.add('closed');m.el.textContent+=' · '+t.status}
+ });
+ function draw(){
+ let w=box.clientWidth,h=box.clientHeight;
+ for(let c=0;c<3;c++){let col=nodes.filter(x=>x.c===c);col.forEach((v,i)=>{
+  v.el.style.width=w*(c===1?.35:.245)+'px';v.x=Math.max(0,Math.min(w-v.el.offsetWidth,[.005,.325,.75][c]*w+v.dx));v.y=Math.max(0,Math.min(h-v.el.offsetHeight,(i+.5)*h/col.length-v.el.offsetHeight/2+v.dy));v.el.style.left=v.x+'px';v.el.style.top=v.y+'px'
+ })}
+ for(let {a,b,path,i} of edges){
+  let x=a.x+a.el.offsetWidth,y=a.y+a.el.offsetHeight/2,z=b.x,v=b.y+b.el.offsetHeight/2,m=(x+z)/2;
+  path.setAttribute('d',`M${x} ${y} C${m} ${y},${m} ${v},${z} ${v}`);path.style.opacity=D.tasks[i].status==='ACTIVE'?1:.22
+ }}
+ draw();if(window.ResizeObserver){let watcher=new ResizeObserver(()=>{if(!box.isConnected)watcher.disconnect();else draw()});watcher.observe(box)}
+}
+function minutes(){
+ let open=D.tasks.filter(x=>x.status==='ACTIVE'),asks=D.events.filter(actionable);
+ let rows=[['h',title+' · Meeting minutes'],['p',chat.length+' messages · '+D.tasks.length+' tasks · '+open.length+' active · '+asks.length+' open questions'],['p','Participants · '+[...new Set(chat.map(x=>x.speaker).concat(D.tasks.map(x=>x.owner).filter(Boolean)))].join(', ')]];
+ for(let [key,head] of [['ACTIVE','Pending work'],['DONE','Completed'],['CANCELLED','Cancelled']]){
+  let a=D.tasks.filter(t=>t.status===key);
+  if(a.length){rows.push(['s',head]);for(let t of a)rows.push(['p',cap(t.title)+' — '+(t.owner||'Unassigned')+' · '+day(t.deadline)])}
+ }
+ rows.push(['s','Open questions']);if(!asks.length)rows.push(['p','No unresolved tracker decisions.']);
+ for(let e of asks)rows.push(['p','“'+e.raw+'” — '+e.reason]);
+ let changes=D.events.filter(e=>e.resolution==='RESOLVED'&&e.op!=='CREATE');
+ if(changes.length){rows.push(['s','Decision history']);for(let e of changes)rows.push(['p',action(e)+' · '+describe(e,D)+' — “'+e.raw+'”'])}
+ return rows
+}
+function renderMinutes(){return '<div class="lines">'+minutes().map(([tag,text])=>{let k=({h:'h2',s:'h3',p:'p'})[tag];return '<'+k+'>'+esc(text)+'</'+k+'>'}).join('')+'</div>'}
+function download(name,body,type='text/plain;charset=utf-8'){let a=document.createElement('a');a.href=URL.createObjectURL(body instanceof Blob?body:new Blob([body],{type}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),45000)}
+const localdate=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+function dateFor(t,date){
+ let d=new Date(date+'T12:00:00');if(!Number.isFinite(d.valueOf()))throw Error('Select a valid meeting date.');
+ let idx=['SUN','MON','TUE','WED','THU','FRI','SAT'].indexOf(t.deadline);let shift=t.deadline==='TODAY'?0:t.deadline==='TOMORROW'?1:idx<0?null:(7+idx-d.getDay())%7;
+ if(shift===null)return null;d.setDate(d.getDate()+shift);return localdate(d).replaceAll('-','')
+}
+function csv(x){let s=String(x??'');return '"'+(/^\s*[=+\-@]/.test(s)?"'":'')+s.replaceAll('"','""')+'"'}
+function icstext(v){return String(v).replace(/\\/g,'\\\\').replace(/\r?\n|\r/g,'\\n').replace(/[,;]/g,s=>'\\'+s)}
+function fold(line){const enc=new TextEncoder();let part='',pieces=[];for(let ch of line){if(enc.encode(part+ch).length>74){pieces.push(part);part=' '}part+=ch}return pieces.concat(part).join('\r\n')}
+function calendar(d,date){
+ let a=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//PlanTrace//Studio09//EN'],n=0;
+ for(let t of d.tasks){if(t.status!=='ACTIVE')continue;let when=dateFor(t,date);if(!when)continue;n++;
+ a.push('BEGIN:VEVENT','UID:'+crypto.randomUUID()+'@plantrace.local','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART;VALUE=DATE:'+when,'SUMMARY:'+icstext(cap(t.title)+' · '+(t.owner||'Unassigned')),'END:VEVENT')}
+ if(!n)throw Error('No active tasks have a supported deadline.');return a.concat('END:VCALENDAR','').map(fold).join('\r\n')
+}
+A.export=()=>{stop();modal('Export meeting notes',`<div class="lines">${b('save:pdf','doc','Print or save as PDF')+b('save:word','book','Word document (.docx)')+b('save:csv','grid','Task table (.csv)')+b('save:json','trace','Full trace (.json)')}</div><label>Meeting date<input type="date" id="date" value="${localdate(new Date())}"></label><p>Calendar entries include active tasks with dates. A weekday means its next occurrence including the selected day. Future commitments interpret “kal” as tomorrow.</p><div class="gap">${b('save:ics','date','Calendar (.ics)','primary')}</div>`)};
+A.save=async kind=>{
+ if(kind==='pdf'){paint('print',renderMinutes());dlg.close();window.print();return}
+ if(kind==='word'){const r=await fetch('/minutes.docx',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({rows:minutes()})});if(!r.ok)throw Error('Word export unavailable.');download('PlanTrace-Minutes.docx',await r.blob())}
+ if(kind==='csv')download('PlanTrace-Tasks.csv','\ufeff'+[['Task','Owner','Deadline','Status'],...D.tasks.map(t=>[t.title,t.owner,day(t.deadline),t.status])].map(r=>r.map(csv).join(',')).join('\r\n'),'text/csv;charset=utf-8');
+ if(kind==='json')download('PlanTrace-Trace.json',JSON.stringify({title,messages:chat,names,choices,analysis:D},null,2),'application/json');
+ if(kind==='ics')download('PlanTrace.ics',calendar(D,$('date').value),'text/calendar');dlg.close()
+};
+let listening=null;
+A.voice=()=>{stop();let ready=window.SpeechRecognition||window.webkitSpeechRecognition;
+ modal('Dictate a message',`<p>${ready?'Your browser may process speech online. Use a practice sentence without private information. Check the transcript before sending.':'Speech recognition is unavailable here. Use keyboard dictation or type the transcript below.'}</p><label>Recognition language <select id="spoken"><option value="en-PK">English · Pakistan</option><option value="en-US">English · US</option><option value="ur-PK">Urdu · Pakistan</option></select></label><div class="wave" id="sound">${Array.from({length:36},(_,i)=>'<i style="animation-delay:-'+(i*17%36)/40+'s"></i>').join('')}</div><p id="speech" role="status">Listening indicator · Urdu script needs manual romanization.</p><label>Transcript<textarea id="transcript" maxlength="600">${esc(draft)}</textarea></label><div class="group">${ready?b('listen','mic','Start / stop'):''}${b('useVoice','check','Use transcript','primary')}</div>`)
+};
+function stopVoice(){if(listening){let rec=listening;listening=null;rec.abort()}$('sound')?.classList.remove('active')}
+dlg.addEventListener('close',stopVoice);
+A.listen=()=>{
+ if(listening)return listening.stop();
+ const rec=new (window.SpeechRecognition||window.webkitSpeechRecognition)();listening=rec;rec.lang=$('spoken').value;rec.interimResults=true;
+ rec.onstart=()=>{if(rec===listening){$('speech').textContent='Listening…';$('sound').classList.add('active')}};
+ rec.onresult=e=>{if(rec===listening)$('transcript').value=Array.from(e.results,r=>r[0].transcript).join(' ').slice(0,600)};
+ rec.onerror=e=>{if(rec===listening)$('speech').textContent='Speech unavailable · '+e.error+'. You can type instead.'};
+ rec.onend=()=>{if(rec===listening){listening=null;$('sound').classList.remove('active');if($('speech').textContent==='Listening…')$('speech').textContent='Check the transcript.'}};
+ try{rec.start()}catch(e){stopVoice();note(e.message)}
+};
+A.useVoice=()=>{let v=$('transcript').value;if(/[\u0600-\u06ff]/.test(v))return note('Please convert the Urdu transcript to Latin letters first.');draft=v.trim();dlg.close();$('draft').value=draft;$('draft').focus()};
+
+
+let lab='pair',prefix=[],left='Ali will submit the report by Friday.',rightText='Ali will submit the report by Monday.',labToken=0;
+const shape=d=>JSON.stringify([d.tasks.map(t=>[t.title.toLowerCase(),t.owner,t.deadline,t.status]),d.events.filter(actionable).length]);
+const concise=d=>d.tasks.map(t=>[cap(t.title),t.owner||'Unassigned',day(t.deadline),t.status].join(' · ')).join('\n')||'No tasks';
+function diff(a,b){
+ const words=new Set(b.toLowerCase().split(/\W+/));
+ return a.split(/(\b\w+\b)/g).map(x=>/\w/.test(x)&&!words.has(x.toLowerCase())?'<mark class="c0">'+esc(x)+'</mark>':esc(x)).join('')
+}
+function tableBoard(d){let e=d.events.at(-1);return `<div class="large">${esc(action(e))}</div><div class="boardText gap">${esc(concise(d))}</div><p>${esc(e?.reason||'')}</p>`}
+function meter(title,value,total,alt=false){return `<div class="row thin"><b>${esc(title)}</b><span>${value} / ${total} · ${(100*value/total).toFixed(1)}%</span></div><div class="track"><i class="${alt?'before':''}" style="width:${100*value/total}%"></i></div>`}
+A.simulate=()=>{dlg.close();prefix=chat.slice(0,sel);left=chat[sel].text;rightText=left.replace(/\b(friday|thursday|jumma|saturday)\b/i,'Monday');if(rightText===left)rightText=left.replace(/\bMonday\b/i,'Tuesday');if(rightText===left)rightText=left+' Please confirm.';lab='pair';A.view('lab')};
+const labKinds=[['pair','What if?'],['variants','Roman Urdu'],['compare','08 vs 09']];
+function labView(){
+ let ex=lab==='pair'?`<div class="group gap">${b('preset:0','','Change date','slim')+b('preset:1','','Change owner','slim')+b('preset:2','','Negate','slim')}</div>`:'';
+ paint('main',heading('Experiments','Change the wording and inspect what the tracker does.')+
+ `<section class="panel pad"><div class="group">${labKinds.map(([k,t])=>b('lab:'+k,'',t,k===lab?'chosen':'')).join('')}</div>${ex}<div id="labForm"></div><div id="labOutput" class="gap" aria-live="polite"></div></section>`);
+ let help=prefix.length?'<p>Replaying '+prefix.length+' earlier messages for context.</p>':'';
+ let variants=['Ali kal report submit karega','Ali kl report submit kry ga','Ali kall reprt submit krega','Ali will submit report kal','Ali will submit the report tomorrow'];
+ paint('labForm',help+(lab==='pair'?`<div class="compare"><label>Original<textarea id="original" maxlength="600">${esc(left)}</textarea></label><label>Revision<textarea id="variant" maxlength="600">${esc(rightText)}</textarea></label></div>`:lab==='variants'?`<label>One equivalent sentence per line<textarea id="variant" rows="5">${variants.join('\n')}</textarea></label>`:`<label>One conversation, run by both versions<textarea id="variant" rows="4">${esc(samples[1].slice(1).join('\n')+'\nOmar: dono')}</textarea></label>`)+b('runLab','play','Run comparison','primary'));
+ A.runLab().catch(e=>note(e.message))
+}
+A.lab=k=>{lab=k;prefix=[];left='Ali will submit the report by Friday.';rightText=left.replace('Friday','Monday');labView()};
+A.preset=i=>{prefix=[];left='Ali will submit the report by Friday.';rightText=[left.replace('Friday','Monday'),left.replace('Ali','Sara'),left.replace('will','will not')][i];labView()};
+A.runLab=async()=>{
+ const id=++labToken,k=lab;let msg=$('variant').value.trim();if(!msg)throw Error('Enter a comparison.');
+ const out=$('labOutput');out.innerHTML='Running the tracker…';
+ if(k==='variants'){
+  let rows=msg.split('\n').map(x=>x.trim()).filter(Boolean);if(rows.length<2||rows.length>12){out.innerHTML='Use 2 to 12 lines.';return}
+  let ds=await Promise.all(rows.map(v=>run([{speaker:'Omar',text:v}],'nine',{},names)));
+  if(id!==labToken)return;const same=ds.filter(d=>shape(d)===shape(ds[0])).length;
+  out.innerHTML=meter('Same board and open-question count as line 1',same,ds.length)+'<p>Consistency includes the reference line. Matching predictions can all be wrong.</p><div class="lines gap">'+ds.map((d,i)=>`<div class="box"><div class="row"><b>${esc(rows[i])}</b><span class="${shape(d)===shape(ds[0])?'good':'violet'}">${i===0?'Reference':shape(d)===shape(ds[0])?'Matches':'Different'}</span></div><p>${esc(concise(d))} · ${esc(action(d.events.at(-1)))}</p></div>`).join('')+'</div>';return
+ }
+ let msg1=k==='pair'?$('original').value.trim():msg;
+ if(!msg1){out.innerHTML='Enter the original sentence.';return}
+ if(k==='pair'){left=msg1;rightText=msg}
+ const input=t=>k==='pair'?[...prefix,{speaker:prefix.length?chat[sel]?.speaker||'Omar':'Omar',text:t}]:lines(t);
+ const [d,e]=await Promise.all([run(input(msg1),k==='pair'?'nine':'eight',{},names),run(input(msg),'nine',{},names)]);if(id!==labToken)return;
+ const render=(label,txt,d)=>`<div class="box"><div class="over">${label}</div><p class="boardText">${txt}</p><div class="gap">${tableBoard(d)}</div></div>`;
+ out.innerHTML=`<h3>${shape(d)===shape(e)?'Same board and open-question count':'The result changed'}</h3><div class="compare" id="side">${render(k==='pair'?'Original':'Version 08',k==='pair'?diff(msg1,msg):'',d)}${render(k==='pair'?'Revision':'Version 09',k==='pair'?diff(msg,msg1):'',e)}</div><label>Focus on either side<input type="range" min="30" max="70" value="50" id="splitter"></label>`;
+ $('splitter').oninput=()=>{let v=+$('splitter').value,s=$('side');if(innerWidth>570)s.style.gridTemplateColumns=v+'fr '+(100-v)+'fr';[...s.children].forEach((o,i)=>o.classList.toggle('focal',i?v<48:v>52))}
+};
+const levels=[['Easy','Sara: Ali will submit the budget by Friday.'],['Medium','Omar: Sara kl report submit kry gi.'],['Hard',samples[5].slice(1).join('\n')],['Expert',samples[1].slice(1).join('\n')],['Teacher’s chat','']];
+let level=0,correct=0,missed=0,rounds=[],challengeId=0;
+function score(){return `<div class="row"><div><small>Accepted</small><div class="big good">${correct}</div></div><div><small>Teacher caught</small><div class="big">${missed}</div></div><div><small>Rounds</small><div class="big">${rounds.length}</div></div></div>`}
+function gameView(){
+ challengeId++;
+ paint('main',heading('Teacher vs AI','Let the class judge the final board before revealing the evidence.',b('resetGame','restart','Reset score'))+
+ `<div class="split"><section class="panel pad"><div class="over">Round ${rounds.length+1}</div><div class="levels">${levels.map(([n],i)=>b('level:'+i,'',n,'slim '+(level===i?'chosen':''))).join('')}</div>
+ <label>Conversation<textarea rows="7" id="testchat" placeholder="Omar: Give the class your hardest example.">${esc(levels[level][1])}</textarea></label>${b('solve','play','Reveal prediction','primary')}<p>Each round accepts one classroom vote. Scores stay separate from evaluation results.</p></section>
+ <section class="panel pad"><div id="scores">${score()}</div><div id="solution" class="gap" aria-live="polite"><div class="box">Predict who owns each task, when it is due and whether clarification is needed.</div></div></section></div>`)
+}
+A.level=i=>{level=+i;gameView()};A.resetGame=()=>{rounds=[];correct=0;missed=0;level=0;gameView()};
+A.solve=async()=>{
+ let t=$('testchat').value.trim();if(!t)return note('Enter a chat first.');
+ let id=++challengeId,d=await run(lines(t),'nine',{},names);
+ if(id!==challengeId||!$('solution'))return;
+ $('testchat').readOnly=true;document.querySelector('[data-do="solve"]').disabled=true;
+ const e=d.events.at(-1);
+ paint('solution',`<div class="box orb">${tableBoard(d)}</div><div id="vote" class="group gap">${b('vote:yes','check','Accept','primary')+b('vote:no','x','Found an error')}</div><details class="gap"><summary>Inspect the last decision</summary>${trace(e,d)}</details>`);
+ A.vote=verdict=>{if(!id||id!==challengeId||!$('vote'))return;id=0;
+ rounds.push({level,verdict});if(verdict==='yes')correct++;else missed++;
+ paint('scores',score());paint('vote',b('level:'+((level+1)%5),'arrow','Next challenge','primary'));party()}
+};
+const history09=[['Prepare conversations','01','Prepare English and Roman Urdu text and inspect labels.'],['Train classifiers','02','Learn message-level intent labels and compare feature sets.'],['Build task boards',null,'Use prior messages to follow changes across a conversation.'],['Optimise the models','04','Compare alternatives and inspect classification errors.'],['Evaluate updates','05','Test full task lists instead of individual labels alone.'],['Interactive lab','06','Trace decisions in a live replay.'],['Robust references','07','Learn task titles and test spelling variants and ambiguous targets.'],['External checks','08','Agreement was 8/12. Each tracker matched 7 of those 8 shared decisions.'],['Short replies','09','Recheck deadlines, negation and follow-up answers using matched families.']];
+function studyView(){
+ paint('main',heading('Research','Reproducible diagnostics · English and Roman Urdu',b('files','folder','Project files')+link('/09','Notebook 09',true))+`<div class="split"><section class="panel pad" id="numbers"></section><section class="panel pad"><div class="over">Project timeline</div><div class="timeline">${history09.map((_,i)=>b('era:'+i,'',String(i+1).padStart(2,'0'),'slim')).join('')}</div><div id="era"></div><div class="box gap"><h3>Why one date can be ambiguous</h3><p>Two tasks were due Friday. Both 08 reviews chose the room map. The tracker asked which one. Show the next turn with an explicit choice.</p><div class="group gap">${b('friday','play','Try the example','primary')+link('/PlanTrace-08-Review.pdf','08 pilot PDF')}</div></div></section></div>`);
+ A.era('8');A.group('All')
+}
+A.era=i=>{const [title,n,txt]=history09[i];document.querySelectorAll('.timeline button').forEach((el,j)=>el.classList.toggle('chosen',j===+i));paint('era','<h2>'+title+'</h2><p>'+txt+'</p><div class="gap">'+(n?link('/'+n,'Open '+n,true):link('/03_End_to_End_PlanTrace.ipynb','Notebook 03'))+'</div>')};
+A.group=k=>{
+ if(!stats)return paint('numbers','<p>Metrics have not loaded. Open Notebook 09 for the experiment.</p>');
+ const t=stats.total,r=k==='All'?t:stats.groups[k];
+ paint('numbers',`<div class="over">Exact task board and open decisions</div><div class="levels">${['All',...Object.keys(stats.groups)].map(x=>b('group:'+x,'',x,'slim '+(k===x?'chosen':''))).join('')}</div>${Object.keys(t).filter(m=>m!=='n').sort((a,b)=>a==='08'?-1:b==='08'?1:a==='09'?1:b==='09'?-1:a.localeCompare(b)).map(m=>meter(m,r[m],r.n,m!=='09')).join('')}<p>These are related scripted cases from 24 families. Each “No” row disables one feature. The shared weights are frozen.</p><div class="group gap">${link('/scores09.csv','Inspect all scores')}</div>`)
+};
+A.friday=()=>{A.view('desk');A.sample(1)};
+A.files=()=>modal('Project files',`<div class="lines">${link('/09','Read Notebook 09',true)+link('/09_PlanTrace.ipynb','Colab notebook')+link('/PlanTrace-09-Data.zip','Colab inputs')+link('/PlanTrace-09-Run.zip','Saved run')+link('/scores09.csv','Diagnostic scores')+link('/studio08','Previous studio and notebooks',true)}</div>`);
+A.theme=()=>{document.documentElement.classList.toggle('night');header()};
+A.present=()=>{document.body.classList.toggle('present');header()};
+A.palette=()=>{let items=[...tabs.map(([k,i,n])=>['view:'+k,i,n]),['friday','date','Try two Friday tasks'],['files','folder','Project files'],['present','present','Toggle presentation'],['theme','moon','Change theme']];if(view==='desk'&&D)items.push(['samples','stack9','Examples'],['new','plus','New conversation'],['export','download','Export minutes']);
+ modal('Quick commands','<input id="term" placeholder="Search tools…" aria-label="Find a tool"><div id="commands" class="lines gap"></div>');
+ const f=$('term');f.oninput=()=>paint('commands',items.filter(([,i,n])=>n.toLowerCase().includes(f.value.toLowerCase())).map(([k,i,n])=>b('cmd:'+k,i,n)).join(''));f.onkeydown=e=>{if(e.key==='Enter')$('commands').querySelector('button')?.click()};f.oninput();f.focus()
+};
+A.cmd=(k,...args)=>{dlg.close();return A[k](...args)};
+A.view=id=>{stop();labToken++;challengeId++;view=id;header();({desk:workspace,lab:labView,game:gameView,study:studyView})[view]();window.scrollTo(0,0)};
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();stopVoice();A.palette()}if(e.key==='Escape'&&!dlg.open){if(replay)stop();else if(document.body.classList.contains('present'))A.present()}});
+header();workspace();apply();
+fetch('/numbers09').then(r=>r.json()).then(data=>{stats=data;if(view==='study')A.group('All')}).catch(()=>{});
+
+
+</script></body></html>

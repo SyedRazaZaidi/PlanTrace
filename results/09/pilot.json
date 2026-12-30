@@ -1,0 +1,76 @@
+{
+ "Both": {
+  "exact": {
+   "n": 12,
+   "agree": 8,
+   "rate": 0.6666666666666666,
+   "kappa": 0.616
+  },
+  "action": {
+   "n": 12,
+   "agree": 8,
+   "rate": 0.6666666666666666,
+   "kappa": 0.5714285714285714
+  },
+  "agreed": 8,
+  "disagreements": [
+   "a75932e45",
+   "2f45fb667",
+   "5706fe494",
+   "cee481399"
+  ],
+  "low_confidence": 4,
+  "matches": {
+   "old": 7,
+   "new": 7
+  }
+ },
+ "English": {
+  "exact": {
+   "n": 6,
+   "agree": 4,
+   "rate": 0.6666666666666666,
+   "kappa": 0.6
+  },
+  "action": {
+   "n": 6,
+   "agree": 4,
+   "rate": 0.6666666666666666,
+   "kappa": 0.5714285714285714
+  },
+  "agreed": 4,
+  "disagreements": [
+   "a75932e45",
+   "2f45fb667"
+  ],
+  "low_confidence": 2,
+  "matches": {
+   "old": 4,
+   "new": 4
+  }
+ },
+ "Roman Urdu": {
+  "exact": {
+   "n": 6,
+   "agree": 4,
+   "rate": 0.6666666666666666,
+   "kappa": 0.6
+  },
+  "action": {
+   "n": 6,
+   "agree": 4,
+   "rate": 0.6666666666666666,
+   "kappa": 0.5555555555555555
+  },
+  "agreed": 4,
+  "disagreements": [
+   "5706fe494",
+   "cee481399"
+  ],
+  "low_confidence": 2,
+  "matches": {
+   "old": 3,
+   "new": 3
+  }
+ }
+}

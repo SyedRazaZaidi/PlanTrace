@@ -1,0 +1,17 @@
+{
+ "python": "3.12.14",
+ "input_sha256": "0a8ecd4e65a82ed688694e445e7e908bd9acdf051443da1b25b786f5cb412efb",
+ "switches": {
+  "08": {},
+  "No phrases": {
+   "phrases": false
+  },
+  "No replies": {
+   "follow": false
+  },
+  "No spelling": {
+   "typos": false
+  },
+  "09": {}
+ }
+}

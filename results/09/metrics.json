@@ -1,0 +1,209 @@
+{
+ "total": {
+  "n": 360,
+  "08": 90,
+  "No phrases": 162,
+  "No replies": 263,
+  "No spelling": 299,
+  "09": 335
+ },
+ "groups": {
+  "Spelling": {
+   "n": 144,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 120,
+   "No spelling": 84,
+   "09": 120
+  },
+  "What-if": {
+   "n": 72,
+   "08": 42,
+   "No phrases": 42,
+   "No replies": 71,
+   "No spelling": 71,
+   "09": 71
+  },
+  "Dialogue": {
+   "n": 144,
+   "08": 48,
+   "No phrases": 120,
+   "No replies": 72,
+   "No spelling": 144,
+   "09": 144
+  }
+ },
+ "variants": {
+  "English": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Roman Urdu": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Short forms": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 24,
+   "No spelling": 0,
+   "09": 24
+  },
+  "Typos": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 12,
+   "No spelling": 0,
+   "09": 12
+  },
+  "Code-switch": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Free order": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 12,
+   "No spelling": 12,
+   "09": 12
+  },
+  "Owner": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Date": {
+   "n": 24,
+   "08": 18,
+   "No phrases": 18,
+   "No replies": 23,
+   "No spelling": 23,
+   "09": 23
+  },
+  "Negation": {
+   "n": 24,
+   "08": 24,
+   "No phrases": 24,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Ask": {
+   "n": 24,
+   "08": 24,
+   "No phrases": 24,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Select one": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 24,
+   "No replies": 0,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Select both": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 24,
+   "No replies": 0,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Keep both": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 24,
+   "No replies": 0,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Complete": {
+   "n": 24,
+   "08": 0,
+   "No phrases": 0,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  },
+  "Keep": {
+   "n": 24,
+   "08": 24,
+   "No phrases": 24,
+   "No replies": 24,
+   "No spelling": 24,
+   "09": 24
+  }
+ },
+ "paired": {
+  "change": 68.05555555555556,
+  "low": 66.66666666666667,
+  "high": 69.44444444444444,
+  "wins": 24,
+  "losses": 0,
+  "ties": 0,
+  "sign_p": 1.1920928955078125e-07
+ },
+ "time": {
+  "No phrases": {
+   "median": 1.36,
+   "p95": 5.454
+  },
+  "No spelling": {
+   "median": 1.372,
+   "p95": 5.542
+  },
+  "09": {
+   "median": 1.352,
+   "p95": 5.58
+  },
+  "No replies": {
+   "median": 1.357,
+   "p95": 5.678
+  },
+  "08": {
+   "median": 1.356,
+   "p95": 5.645
+  }
+ },
+ "consistent": {
+  "08": 24,
+  "09": 6
+ },
+ "all_correct": {
+  "08": 0,
+  "09": 6
+ },
+ "archive": {
+  "Legacy": {
+   "n": 888,
+   "08": 888,
+   "09": 888
+  },
+  "Challenge": {
+   "n": 48,
+   "08": 48,
+   "09": 48
+  }
+ }
+}
