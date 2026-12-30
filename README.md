@@ -1,31 +1,35 @@
-# PlanTrace 09 · Intelligence Studio
+# PlanTrace · Roman Urdu and English task tracking
 
-[Start here](START_09.md) · [Executed notebook](notebooks/09_PlanTrace.ipynb) · [Read offline](PlanTrace-09-Reader.html)
+PlanTrace turns group chats into a task board. It tracks who agreed to do what, which deadlines changed and when to ask for clarification. Select a task to see the messages behind it.
 
-# PlanTrace 08 · Bilingual task tracking
+[Classroom walkthrough](START_09.md) · [Open Notebook 09 in Colab](https://colab.research.google.com/github/SyedRazaZaidi/PlanTrace/blob/main/notebooks/09_PlanTrace.ipynb) · [Colab input ZIP](notebooks/PlanTrace-09-Data.zip) · [Saved run](notebooks/PlanTrace-09-Run.zip)
 
-[Start the demo](START_HERE.md) · [One-page PDF](results/08/PlanTrace-08-Review.pdf) · [Notebook 08](notebooks/08_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-08-Data.zip) · [Saved experiment](notebooks/PlanTrace-08-Run.zip) · [Review form](Review-08-12.html)
+![PlanTrace Studio 09 showing a bilingual conversation and the pitch deck deadline moving from Friday to Monday](docs/studio09.png)
 
-PlanTrace turns a Roman Urdu and English group chat into a live task board. Studio 08 shows what happens when a news update and a task share a date. Explore mistakes, compare tracker decisions and judge a six-message practice round. Select **Review results** to explore the [12-chat pilot](results/08/review-summary.csv) in English and Roman Urdu. The automated challenge still scores all 48 examples.
+## Run Studio 09
 
-On Windows, extract the ZIP and launch **Start PlanTrace 08.bat**. On other systems run `python3 serve.py` and visit http://127.0.0.1:8014/. The live app requires Python 3.10 or newer. Open [the saved study](PlanTrace-08-Reader.html) to read it offline.
+1. [Download the project](https://github.com/SyedRazaZaidi/PlanTrace/archive/refs/heads/main.zip) and extract it. The text tracker uses Python 3.10 or newer and runs offline with the standard library.
+2. On Windows, double-click **Start PlanTrace 09.bat**. On macOS or Linux, run `python3 start09.py` in the extracted folder.
+3. Open [the local studio](http://127.0.0.1:8019/) and keep the terminal open. Select **Replay** to follow the deadline change. In **Examples**, try **Two Friday deadlines** and answer `dono` to see how a short reply resolves an ambiguous request.
 
-## Evidence and limits
+## What changed in 09
 
-| Evaluation | Outcome | Scope |
-| --- | ---: | --- |
-| LORU-ED | 1,476 / 1,526 | Original Roman Urdu event labels |
-| MASSIVE English | 594 / 634 | Three action types |
-| MASSIVE automatically romanized Urdu | 386 / 414 | Three action types on covered vocabulary |
-| Background probes | 9 edits in 1,419 messages | Two scripted boards, proxy labels only |
-| Earlier regression chats | 887 → 888 of 888 | Includes the concert error used for development |
-| New authored challenge | 43 → 48 of 48 | 12 starting boards, 24 chats per language |
-| Reviewer agreement | 8 / 12 (66.7%) | Same action and target, Cohen’s κ = 0.616 |
-| Match with shared decisions | 7 / 8 (87.5%) for each tracker | 07+ and 08 both matched 4 of 4 in English and 3 of 4 in Roman Urdu |
+Studio 09 keeps the trained 08 models fixed and adds rules for short assignments, spelling variants, dates and follow-up answers. In **Experiments** you can compare the two versions on the same conversation. **Graph** traces a decision back to its source. **Minutes** collects the decisions for export.
 
-**How to read the pilot.** The two submissions contain 24 judgments on 12 scripted chats. Four disputed chats had no shared reference and were left out of the tracker comparison. The shared Friday deadline prompted both trackers to ask for clarification while both submissions chose to cancel the room map. The pilot is too small to establish a difference between versions. Section 06 of Notebook 08 reproduces the figures from [anonymized counts](data08/review_counts.json). The two files cannot establish whether the responses were completed independently.
+| Scripted diagnostic | Studio 09 passes |
+| --- | ---: |
+| Spelling variants | 120 / 144 |
+| Changes to a message | 71 / 72 |
+| Follow-up dialogue | 144 / 144 |
+| **Total** | **335 / 360** |
 
-Never pool these different measures into one score. The external classifications do not measure final task board accuracy. [Study notes and source credits](docs/08/SOURCES.md) cover filtering, licensing and limitations. [Notebook 07](README-07.md) records the earlier milestone.
+These examples target the new rules. They measure performance on constructed cases and cannot estimate accuracy in everyday chats. Spelling accounts for 24 of the 25 failures. See [test cases](results/09/cases.json), [errors](results/09/failures.json) and [comparison with individual rules disabled](results/09/metrics.json).
+
+In a separate [Studio 08 pilot](README-08.md), the two sets of judgments agreed on the action and target for 8 of 12 chats. Both earlier trackers matched 7 of those 8 shared decisions. The public project includes aggregate counts and omits personal submissions.
+
+## Project history
+
+The [first Git commit](https://github.com/SyedRazaZaidi/PlanTrace/commit/2323ad39d373feef5651b1a5307bbe0c3864ca6d) contains stages 01–05. The [commit history](https://github.com/SyedRazaZaidi/PlanTrace/commits/main/) also includes saved snapshots from stages 06–09, with separate imports for the 12-chat pilot and its results. Dates on those imports record when the snapshots entered Git. The notebooks contain the saved experiment outputs.
 
 ## Notebooks
 
@@ -41,8 +45,9 @@ Each notebook includes saved outputs. To reproduce a stage, download its matchin
 | 06 | [Spelling and review](notebooks/06_PlanTrace.ipynb) | [Earlier lab](PlanTrace-06.html) |
 | 07 | [Title learning and safer edits](notebooks/07_PlanTrace.ipynb) | [Stage 07 data](notebooks/PlanTrace-07-Data.zip) |
 | 08 | [External validation and human review](notebooks/08_PlanTrace.ipynb) | [Stage 08 data](notebooks/PlanTrace-08-Data.zip) |
+| 09 | [Dialogue, spelling and controlled comparisons](notebooks/09_PlanTrace.ipynb) | [Stage 09 data](notebooks/PlanTrace-09-Data.zip) |
 
-Run `python -m unittest discover -s tests -v` for the standard-library tests. Run `python study08.py` in an environment with scikit-learn to regenerate the numerical study. Read [the first-run instructions](START_HERE.md) for the human study workflow and demo script.
+Run `python check09.py` for Studio 09 and `python -m unittest discover -s tests -v` for the standard-library tests. Run `python study08.py` in an environment with scikit-learn to regenerate the numerical study. Read [the first-run instructions](START_HERE.md) for the human study workflow and demo script.
 
 ## Credits
 
