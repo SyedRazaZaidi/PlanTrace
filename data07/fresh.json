@@ -1,0 +1,5090 @@
+[
+ {
+  "id": "new01-A",
+  "family": "new01",
+  "style": "English",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the travel itinerary by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the packing checklist on Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Move the Monday task to Saturday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "travel itinerary",
+    "Sami",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "packing checklist",
+    "Mira",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new01-B",
+  "family": "new01",
+  "style": "English",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the travel itinerary by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the packing checklist on Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Move the Thursday task to Saturday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "travel itinerary",
+    "Sami",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "packing checklist",
+    "Mira",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new01-C",
+  "family": "new01",
+  "style": "English",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the travel itinerary by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the packing checklist on Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Move that task to Saturday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "travel itinerary",
+    "Sami",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "packing checklist",
+    "Mira",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new01-D",
+  "family": "new01",
+  "style": "English",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the travel itinerary by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the packing checklist on Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Maybe we should cancel it?"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "travel itinerary",
+    "Sami",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "packing checklist",
+    "Mira",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new02-A",
+  "family": "new02",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid gallery captions Mangal tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran museum tickets Jumma tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Mangal wala kaam Itwar tak kar do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "gallery captions",
+    "Hamid",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "museum tickets",
+    "Kiran",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new02-B",
+  "family": "new02",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid gallery captions Mangal tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran museum tickets Jumma tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Jumma wala kaam Itwar tak kar do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "gallery captions",
+    "Hamid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "museum tickets",
+    "Kiran",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new02-C",
+  "family": "new02",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid gallery captions Mangal tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran museum tickets Jumma tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Woh wala kaam Itwar tak kar do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "gallery captions",
+    "Hamid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "museum tickets",
+    "Kiran",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new02-D",
+  "family": "new02",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid gallery captions Mangal tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran museum tickets Jumma tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Abhi koi kaam cancel mat karna."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "gallery captions",
+    "Hamid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "museum tickets",
+    "Kiran",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new03-A",
+  "family": "new03",
+  "style": "Short",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid audio cleanup wed tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra subtitle draft sat tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "wed wla kaam mndy tk krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "audio cleanup",
+    "Farid",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "subtitle draft",
+    "Yusra",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new03-B",
+  "family": "new03",
+  "style": "Short",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid audio cleanup wed tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra subtitle draft sat tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "sat wla kaam mndy tk krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "audio cleanup",
+    "Farid",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "subtitle draft",
+    "Yusra",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new03-C",
+  "family": "new03",
+  "style": "Short",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid audio cleanup wed tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra subtitle draft sat tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Wo wla kaam mndy tk krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "audio cleanup",
+    "Farid",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "subtitle draft",
+    "Yusra",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new03-D",
+  "family": "new03",
+  "style": "Short",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid audio cleanup wed tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra subtitle draft sat tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "abhi cncl mt krna"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "audio cleanup",
+    "Farid",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "subtitle draft",
+    "Yusra",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new04-A",
+  "family": "new04",
+  "style": "Mixed",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the ticket inventory by Jumerat."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua volunteer timetable Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Shift Thursday wala task to Mangal."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "ticket inventory",
+    "Bilal",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "volunteer timetable",
+    "Dua",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new04-B",
+  "family": "new04",
+  "style": "Mixed",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the ticket inventory by Jumerat."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua volunteer timetable Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Shift Sunday wala task to Mangal."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "ticket inventory",
+    "Bilal",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "volunteer timetable",
+    "Dua",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new04-C",
+  "family": "new04",
+  "style": "Mixed",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the ticket inventory by Jumerat."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua volunteer timetable Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Shift that task to Mangal."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "ticket inventory",
+    "Bilal",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "volunteer timetable",
+    "Dua",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new04-D",
+  "family": "new04",
+  "style": "Mixed",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the ticket inventory by Jumerat."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua volunteer timetable Sunday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The train was cancelled again."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "ticket inventory",
+    "Bilal",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "volunteer timetable",
+    "Dua",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new05-A",
+  "family": "new05",
+  "style": "English",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the route sketch by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the room bookings on Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please drop the job due on Friday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "route sketch",
+    "Hamid",
+    "FRI",
+    "CANCELLED"
+   ],
+   [
+    "room bookings",
+    "Kiran",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new05-B",
+  "family": "new05",
+  "style": "English",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the route sketch by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the room bookings on Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please drop the job due on Monday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "route sketch",
+    "Hamid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "room bookings",
+    "Kiran",
+    "MON",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new05-C",
+  "family": "new05",
+  "style": "English",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the route sketch by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the room bookings on Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please drop that job."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "route sketch",
+    "Hamid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "room bookings",
+    "Kiran",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new05-D",
+  "family": "new05",
+  "style": "English",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the route sketch by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the room bookings on Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Maybe we should cancel it?"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "route sketch",
+    "Hamid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "room bookings",
+    "Kiran",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new06-A",
+  "family": "new06",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid workshop agenda Hafta tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra exhibit inventory Mangal tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Hafta wala kaam hata do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "workshop agenda",
+    "Farid",
+    "SAT",
+    "CANCELLED"
+   ],
+   [
+    "exhibit inventory",
+    "Yusra",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new06-B",
+  "family": "new06",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid workshop agenda Hafta tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra exhibit inventory Mangal tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Mangal wala kaam hata do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "workshop agenda",
+    "Farid",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "exhibit inventory",
+    "Yusra",
+    "TUE",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new06-C",
+  "family": "new06",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid workshop agenda Hafta tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra exhibit inventory Mangal tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Woh wala kaam hata do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "workshop agenda",
+    "Farid",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "exhibit inventory",
+    "Yusra",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new06-D",
+  "family": "new06",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid workshop agenda Hafta tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra exhibit inventory Mangal tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Abhi koi kaam cancel mat karna."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "workshop agenda",
+    "Farid",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "exhibit inventory",
+    "Yusra",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new07-A",
+  "family": "new07",
+  "style": "Short",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal equipment log sun tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua lab journal wed tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "sun wla kaam cncl krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "equipment log",
+    "Bilal",
+    "SUN",
+    "CANCELLED"
+   ],
+   [
+    "lab journal",
+    "Dua",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new07-B",
+  "family": "new07",
+  "style": "Short",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal equipment log sun tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua lab journal wed tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "wed wla kaam cncl krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "equipment log",
+    "Bilal",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "lab journal",
+    "Dua",
+    "WED",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new07-C",
+  "family": "new07",
+  "style": "Short",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal equipment log sun tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua lab journal wed tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Wo wla kaam cncl krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "equipment log",
+    "Bilal",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "lab journal",
+    "Dua",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new07-D",
+  "family": "new07",
+  "style": "Short",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal equipment log sun tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua lab journal wed tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "abhi cncl mt krna"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "equipment log",
+    "Bilal",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "lab journal",
+    "Dua",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new08-A",
+  "family": "new08",
+  "style": "Mixed",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the launch email by Peer."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira registration guide Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please cancel Peer wala kaam."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "launch email",
+    "Sami",
+    "MON",
+    "CANCELLED"
+   ],
+   [
+    "registration guide",
+    "Mira",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new08-B",
+  "family": "new08",
+  "style": "Mixed",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the launch email by Peer."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira registration guide Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please cancel Jumerat wala kaam."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "launch email",
+    "Sami",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "registration guide",
+    "Mira",
+    "THU",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new08-C",
+  "family": "new08",
+  "style": "Mixed",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the launch email by Peer."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira registration guide Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please cancel Woh wala kaam."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "launch email",
+    "Sami",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "registration guide",
+    "Mira",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new08-D",
+  "family": "new08",
+  "style": "Mixed",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the launch email by Peer."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira registration guide Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The train was cancelled again."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "launch email",
+    "Sami",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "registration guide",
+    "Mira",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new09-A",
+  "family": "new09",
+  "style": "English",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will prepare the artwork proofs by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra will finish the printing quote on Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The Tuesday assignment is mine now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "artwork proofs",
+    "Rida",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "printing quote",
+    "Yusra",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new09-B",
+  "family": "new09",
+  "style": "English",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will prepare the artwork proofs by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra will finish the printing quote on Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The Friday assignment is mine now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "artwork proofs",
+    "Farid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "printing quote",
+    "Rida",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new09-C",
+  "family": "new09",
+  "style": "English",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will prepare the artwork proofs by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra will finish the printing quote on Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "That assignment is mine now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "artwork proofs",
+    "Farid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "printing quote",
+    "Yusra",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new09-D",
+  "family": "new09",
+  "style": "English",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will prepare the artwork proofs by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra will finish the printing quote on Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Maybe we should cancel it?"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "artwork proofs",
+    "Farid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "printing quote",
+    "Yusra",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new10-A",
+  "family": "new10",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal stage layout Budh tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua camera settings Hafta tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Budh wala kaam mere zimmay hai."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "stage layout",
+    "Rida",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "camera settings",
+    "Dua",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new10-B",
+  "family": "new10",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal stage layout Budh tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua camera settings Hafta tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Hafta wala kaam mere zimmay hai."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "stage layout",
+    "Bilal",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "camera settings",
+    "Rida",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new10-C",
+  "family": "new10",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal stage layout Budh tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua camera settings Hafta tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Woh wala kaam mere zimmay hai."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "stage layout",
+    "Bilal",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "camera settings",
+    "Dua",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new10-D",
+  "family": "new10",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal stage layout Budh tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua camera settings Hafta tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Abhi koi kaam cancel mat karna."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "stage layout",
+    "Bilal",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "camera settings",
+    "Dua",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new11-A",
+  "family": "new11",
+  "style": "Short",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami guest seating thu tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira entry stickers sun tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "thu wla kaam mujhe de do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "guest seating",
+    "Rida",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "entry stickers",
+    "Mira",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new11-B",
+  "family": "new11",
+  "style": "Short",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami guest seating thu tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira entry stickers sun tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "sun wla kaam mujhe de do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "guest seating",
+    "Sami",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "entry stickers",
+    "Rida",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new11-C",
+  "family": "new11",
+  "style": "Short",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami guest seating thu tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira entry stickers sun tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Wo wla kaam mujhe de do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "guest seating",
+    "Sami",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "entry stickers",
+    "Mira",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new11-D",
+  "family": "new11",
+  "style": "Short",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami guest seating thu tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira entry stickers sun tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "abhi cncl mt krna"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "guest seating",
+    "Sami",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "entry stickers",
+    "Mira",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new12-A",
+  "family": "new12",
+  "style": "Mixed",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will upload the fuel vouchers by Jumma."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran rental estimate Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Friday wala task is my responsibility now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "fuel vouchers",
+    "Rida",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "rental estimate",
+    "Kiran",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new12-B",
+  "family": "new12",
+  "style": "Mixed",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will upload the fuel vouchers by Jumma."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran rental estimate Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Monday wala task is my responsibility now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "fuel vouchers",
+    "Hamid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "rental estimate",
+    "Rida",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new12-C",
+  "family": "new12",
+  "style": "Mixed",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will upload the fuel vouchers by Jumma."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran rental estimate Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Woh task is my responsibility now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "fuel vouchers",
+    "Hamid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "rental estimate",
+    "Kiran",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new12-D",
+  "family": "new12",
+  "style": "Mixed",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will upload the fuel vouchers by Jumma."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran rental estimate Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The train was cancelled again."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "fuel vouchers",
+    "Hamid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "rental estimate",
+    "Kiran",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new13-A",
+  "family": "new13",
+  "style": "English",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will prepare the garden map by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua will finish the trail markers on Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Reschedule garden map to Thursday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "garden map",
+    "Bilal",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "trail markers",
+    "Dua",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new13-B",
+  "family": "new13",
+  "style": "English",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will prepare the garden map by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua will finish the trail markers on Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Reschedule trail markers to Thursday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "garden map",
+    "Bilal",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "trail markers",
+    "Dua",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new13-C",
+  "family": "new13",
+  "style": "English",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will prepare the garden map by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua will finish the trail markers on Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Reschedule that one to Thursday."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "garden map",
+    "Bilal",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "trail markers",
+    "Dua",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new13-D",
+  "family": "new13",
+  "style": "English",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will prepare the garden map by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua will finish the trail markers on Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Maybe we should cancel it?"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "garden map",
+    "Bilal",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "trail markers",
+    "Dua",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new14-A",
+  "family": "new14",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami welcome leaflet Itwar tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira campus directions Budh tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "welcome leaflet Jumma tak shift kar do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "welcome leaflet",
+    "Sami",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "campus directions",
+    "Mira",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new14-B",
+  "family": "new14",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami welcome leaflet Itwar tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira campus directions Budh tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "campus directions Jumma tak shift kar do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "welcome leaflet",
+    "Sami",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "campus directions",
+    "Mira",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new14-C",
+  "family": "new14",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami welcome leaflet Itwar tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira campus directions Budh tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Woh wala Jumma tak shift kar do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "welcome leaflet",
+    "Sami",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "campus directions",
+    "Mira",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new14-D",
+  "family": "new14",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami welcome leaflet Itwar tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira campus directions Budh tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Abhi koi kaam cancel mat karna."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "welcome leaflet",
+    "Sami",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "campus directions",
+    "Mira",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new15-A",
+  "family": "new15",
+  "style": "Short",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid attendance audit mndy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran venue contract thu tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "mndy wla sat tk shft krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "attendance audit",
+    "Hamid",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "venue contract",
+    "Kiran",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new15-B",
+  "family": "new15",
+  "style": "Short",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid attendance audit mndy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran venue contract thu tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "thu wla sat tk shft krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "attendance audit",
+    "Hamid",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "venue contract",
+    "Kiran",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new15-C",
+  "family": "new15",
+  "style": "Short",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid attendance audit mndy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran venue contract thu tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Wo wla sat tk shft krdo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "attendance audit",
+    "Hamid",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "venue contract",
+    "Kiran",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new15-D",
+  "family": "new15",
+  "style": "Short",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid attendance audit mndy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran venue contract thu tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "abhi cncl mt krna"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "attendance audit",
+    "Hamid",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "venue contract",
+    "Kiran",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new16-A",
+  "family": "new16",
+  "style": "Mixed",
+  "variant": "A",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will upload the folklore transcript by Mangal."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra music credits Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Push folklore transcript to Itwar please."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "folklore transcript",
+    "Farid",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "music credits",
+    "Yusra",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new16-B",
+  "family": "new16",
+  "style": "Mixed",
+  "variant": "B",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will upload the folklore transcript by Mangal."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra music credits Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Push music credits to Itwar please."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "folklore transcript",
+    "Farid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "music credits",
+    "Yusra",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new16-C",
+  "family": "new16",
+  "style": "Mixed",
+  "variant": "C",
+  "action": "Move",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will upload the folklore transcript by Mangal."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra music credits Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Push that one to Itwar please."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "folklore transcript",
+    "Farid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "music credits",
+    "Yusra",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new16-D",
+  "family": "new16",
+  "style": "Mixed",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid will upload the folklore transcript by Mangal."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra music credits Friday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The train was cancelled again."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "folklore transcript",
+    "Farid",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "music credits",
+    "Yusra",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new17-A",
+  "family": "new17",
+  "style": "English",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the bakery menu by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the catering estimate on Saturday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Scrap bakery menu please."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "bakery menu",
+    "Sami",
+    "WED",
+    "CANCELLED"
+   ],
+   [
+    "catering estimate",
+    "Mira",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new17-B",
+  "family": "new17",
+  "style": "English",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the bakery menu by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the catering estimate on Saturday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Scrap catering estimate please."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "bakery menu",
+    "Sami",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "catering estimate",
+    "Mira",
+    "SAT",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new17-C",
+  "family": "new17",
+  "style": "English",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the bakery menu by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the catering estimate on Saturday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Scrap that one please."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "bakery menu",
+    "Sami",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "catering estimate",
+    "Mira",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new17-D",
+  "family": "new17",
+  "style": "English",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will prepare the bakery menu by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira will finish the catering estimate on Saturday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Maybe we should cancel it?"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "bakery menu",
+    "Sami",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "catering estimate",
+    "Mira",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new18-A",
+  "family": "new18",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid badge artwork Jumerat tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran uniform sizes Itwar tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Hamid wala kaam cancel karo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "badge artwork",
+    "Hamid",
+    "THU",
+    "CANCELLED"
+   ],
+   [
+    "uniform sizes",
+    "Kiran",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new18-B",
+  "family": "new18",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid badge artwork Jumerat tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran uniform sizes Itwar tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Kiran wala kaam cancel karo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "badge artwork",
+    "Hamid",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "uniform sizes",
+    "Kiran",
+    "SUN",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new18-C",
+  "family": "new18",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid badge artwork Jumerat tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran uniform sizes Itwar tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Woh wala kaam cancel karo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "badge artwork",
+    "Hamid",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "uniform sizes",
+    "Kiran",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new18-D",
+  "family": "new18",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid badge artwork Jumerat tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran uniform sizes Itwar tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Abhi koi kaam cancel mat karna."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "badge artwork",
+    "Hamid",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "uniform sizes",
+    "Kiran",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new19-A",
+  "family": "new19",
+  "style": "Short",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid security briefing frdy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra parking ticket mndy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "cncl security briefing plz."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "security briefing",
+    "Farid",
+    "FRI",
+    "CANCELLED"
+   ],
+   [
+    "parking ticket",
+    "Yusra",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new19-B",
+  "family": "new19",
+  "style": "Short",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid security briefing frdy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra parking ticket mndy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "cncl parking ticket plz."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "security briefing",
+    "Farid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "parking ticket",
+    "Yusra",
+    "MON",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new19-C",
+  "family": "new19",
+  "style": "Short",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid security briefing frdy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra parking ticket mndy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "cncl that one plz."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "security briefing",
+    "Farid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "parking ticket",
+    "Yusra",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new19-D",
+  "family": "new19",
+  "style": "Short",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid security briefing frdy tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra parking ticket mndy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "abhi cncl mt krna"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "security briefing",
+    "Farid",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "parking ticket",
+    "Yusra",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new20-A",
+  "family": "new20",
+  "style": "Mixed",
+  "variant": "A",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the quiz rubric by Hafta."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua answer sheet Tuesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please take quiz rubric off the list."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "quiz rubric",
+    "Bilal",
+    "SAT",
+    "CANCELLED"
+   ],
+   [
+    "answer sheet",
+    "Dua",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new20-B",
+  "family": "new20",
+  "style": "Mixed",
+  "variant": "B",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the quiz rubric by Hafta."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua answer sheet Tuesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please take answer sheet off the list."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "quiz rubric",
+    "Bilal",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "answer sheet",
+    "Dua",
+    "TUE",
+    "CANCELLED"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new20-C",
+  "family": "new20",
+  "style": "Mixed",
+  "variant": "C",
+  "action": "Cancel",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the quiz rubric by Hafta."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua answer sheet Tuesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Please take that one off the list."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "quiz rubric",
+    "Bilal",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "answer sheet",
+    "Dua",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new20-D",
+  "family": "new20",
+  "style": "Mixed",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal will upload the quiz rubric by Hafta."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua answer sheet Tuesday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The train was cancelled again."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "quiz rubric",
+    "Bilal",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "answer sheet",
+    "Dua",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new21-A",
+  "family": "new21",
+  "style": "English",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the assembly guide by Sunday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the site photos on Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Hand Hamid's assignment to Rida."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "assembly guide",
+    "Rida",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "site photos",
+    "Kiran",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new21-B",
+  "family": "new21",
+  "style": "English",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the assembly guide by Sunday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the site photos on Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Hand Kiran's assignment to Rida."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "assembly guide",
+    "Hamid",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "site photos",
+    "Rida",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new21-C",
+  "family": "new21",
+  "style": "English",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the assembly guide by Sunday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the site photos on Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Hand that assignment to Rida."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "assembly guide",
+    "Hamid",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "site photos",
+    "Kiran",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new21-D",
+  "family": "new21",
+  "style": "English",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Hamid": "Hamid",
+    "Kiran": "Kiran",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Hamid will prepare the assembly guide by Sunday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Kiran will finish the site photos on Wednesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "The projector is fixed."
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Maybe we should cancel it?"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "assembly guide",
+    "Hamid",
+    "SUN",
+    "ACTIVE"
+   ],
+   [
+    "site photos",
+    "Kiran",
+    "WED",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new22-A",
+  "family": "new22",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid sensor readings Peer tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra sample labels Jumerat tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "sensor readings ab Rida ko de do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "sensor readings",
+    "Rida",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "sample labels",
+    "Yusra",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new22-B",
+  "family": "new22",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid sensor readings Peer tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra sample labels Jumerat tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "sample labels ab Rida ko de do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "sensor readings",
+    "Farid",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "sample labels",
+    "Rida",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new22-C",
+  "family": "new22",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid sensor readings Peer tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra sample labels Jumerat tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Woh wala ab Rida ko de do."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "sensor readings",
+    "Farid",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "sample labels",
+    "Yusra",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new22-D",
+  "family": "new22",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Farid": "Farid",
+    "Yusra": "Yusra",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Farid sensor readings Peer tak submit karega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Yusra sample labels Jumerat tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Sab ko awaaz aa rahi hai?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Abhi koi kaam cancel mat karna."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "sensor readings",
+    "Farid",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "sample labels",
+    "Yusra",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new23-A",
+  "family": "new23",
+  "style": "Short",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal help article tue tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua return slips frdy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "tue wla kaam Rida ko dedo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "help article",
+    "Rida",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "return slips",
+    "Dua",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new23-B",
+  "family": "new23",
+  "style": "Short",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal help article tue tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua return slips frdy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "frdy wla kaam Rida ko dedo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "help article",
+    "Bilal",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "return slips",
+    "Rida",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new23-C",
+  "family": "new23",
+  "style": "Short",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal help article tue tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua return slips frdy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Wo wla kaam Rida ko dedo."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "help article",
+    "Bilal",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "return slips",
+    "Dua",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new23-D",
+  "family": "new23",
+  "style": "Short",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Bilal": "Bilal",
+    "Dua": "Dua",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Bilal help article tue tk sbmit krega."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Dua return slips frdy tk sbmit kregi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "wifi chal raha hai"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "abhi cncl mt krna"
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "help article",
+    "Bilal",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "return slips",
+    "Dua",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new24-A",
+  "family": "new24",
+  "style": "Mixed",
+  "variant": "A",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the expense receipts by Budh."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira sponsor invoices Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Rida will handle expense receipts now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "expense receipts",
+    "Rida",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "sponsor invoices",
+    "Mira",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new24-B",
+  "family": "new24",
+  "style": "Mixed",
+  "variant": "B",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the expense receipts by Budh."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira sponsor invoices Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Rida will handle sponsor invoices now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "expense receipts",
+    "Sami",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "sponsor invoices",
+    "Rida",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ },
+ {
+  "id": "new24-C",
+  "family": "new24",
+  "style": "Mixed",
+  "variant": "C",
+  "action": "Reassign",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the expense receipts by Budh."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira sponsor invoices Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "Rida will handle that one now."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "expense receipts",
+    "Sami",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "sponsor invoices",
+    "Mira",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": true
+ },
+ {
+  "id": "new24-D",
+  "family": "new24",
+  "style": "Mixed",
+  "variant": "D",
+  "action": "Keep",
+  "inp": {
+   "speakers": {
+    "Sami": "Sami",
+    "Mira": "Mira",
+    "Rida": "Rida",
+    "Omar": "Omar"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Omar",
+     "text": "Sami will upload the expense receipts by Budh."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Omar",
+     "text": "Mira sponsor invoices Saturday tak submit karegi."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Omar",
+     "text": "Tea after the session?"
+    },
+    {
+     "turn_id": "m04",
+     "speaker_id": "Rida",
+     "text": "The train was cancelled again."
+    }
+   ]
+  },
+  "focus": "m04",
+  "want": [
+   [
+    "expense receipts",
+    "Sami",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "sponsor invoices",
+    "Mira",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "ask": false
+ }
+]

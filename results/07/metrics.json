@@ -1,0 +1,352 @@
+{
+  "spelling": {
+    "05": {
+      "strict": 114,
+      "board": 115,
+      "ask": 96,
+      "review": 140,
+      "unsafe": 0,
+      "n": 288,
+      "families": 24,
+      "tp": 74,
+      "median": 3.957,
+      "p95": 8.15
+    },
+    "05 + spelling": {
+      "strict": 216,
+      "board": 216,
+      "ask": 96,
+      "review": 120,
+      "unsafe": 0,
+      "n": 288,
+      "families": 24,
+      "tp": 96,
+      "median": 4.064,
+      "p95": 9.632
+    },
+    "07 no ranker": {
+      "strict": 216,
+      "board": 216,
+      "ask": 96,
+      "review": 120,
+      "unsafe": 0,
+      "n": 288,
+      "families": 24,
+      "tp": 96,
+      "median": 4.454,
+      "p95": 9.013
+    },
+    "07": {
+      "strict": 288,
+      "board": 288,
+      "ask": 96,
+      "review": 96,
+      "unsafe": 0,
+      "n": 288,
+      "families": 24,
+      "tp": 96,
+      "median": 4.478,
+      "p95": 8.565
+    }
+  },
+  "stress": {
+    "05": {
+      "strict": 33,
+      "board": 34,
+      "ask": 12,
+      "review": 13,
+      "unsafe": 0,
+      "n": 36,
+      "families": 12,
+      "tp": 11,
+      "median": 5.636,
+      "p95": 11.316
+    },
+    "05 + spelling": {
+      "strict": 33,
+      "board": 34,
+      "ask": 12,
+      "review": 13,
+      "unsafe": 0,
+      "n": 36,
+      "families": 12,
+      "tp": 11,
+      "median": 6.137,
+      "p95": 15.807
+    },
+    "07 no ranker": {
+      "strict": 36,
+      "board": 36,
+      "ask": 12,
+      "review": 12,
+      "unsafe": 0,
+      "n": 36,
+      "families": 12,
+      "tp": 12,
+      "median": 6.182,
+      "p95": 13.727
+    },
+    "07": {
+      "strict": 36,
+      "board": 36,
+      "ask": 12,
+      "review": 12,
+      "unsafe": 0,
+      "n": 36,
+      "families": 12,
+      "tp": 12,
+      "median": 6.781,
+      "p95": 15.13
+    }
+  },
+  "check": {
+    "05": {
+      "strict": 81,
+      "board": 84,
+      "ask": 20,
+      "review": 23,
+      "unsafe": 0,
+      "n": 84,
+      "families": 48,
+      "tp": 20,
+      "median": 5.373,
+      "p95": 12.095
+    },
+    "05 + spelling": {
+      "strict": 81,
+      "board": 84,
+      "ask": 20,
+      "review": 23,
+      "unsafe": 0,
+      "n": 84,
+      "families": 48,
+      "tp": 20,
+      "median": 5.254,
+      "p95": 10.686
+    },
+    "07 no ranker": {
+      "strict": 84,
+      "board": 84,
+      "ask": 20,
+      "review": 20,
+      "unsafe": 0,
+      "n": 84,
+      "families": 48,
+      "tp": 20,
+      "median": 5.72,
+      "p95": 9.305
+    },
+    "07": {
+      "strict": 84,
+      "board": 84,
+      "ask": 20,
+      "review": 20,
+      "unsafe": 0,
+      "n": 84,
+      "families": 48,
+      "tp": 20,
+      "median": 6.546,
+      "p95": 10.905
+    }
+  },
+  "fresh": {
+    "05": {
+      "strict": 0,
+      "board": 0,
+      "ask": 24,
+      "review": 70,
+      "unsafe": 0,
+      "n": 96,
+      "families": 24,
+      "tp": 20,
+      "median": 5.908,
+      "p95": 10.27
+    },
+    "05 + spelling": {
+      "strict": 0,
+      "board": 0,
+      "ask": 24,
+      "review": 71,
+      "unsafe": 0,
+      "n": 96,
+      "families": 24,
+      "tp": 21,
+      "median": 5.794,
+      "p95": 10.815
+    },
+    "07 no ranker": {
+      "strict": 0,
+      "board": 0,
+      "ask": 24,
+      "review": 65,
+      "unsafe": 0,
+      "n": 96,
+      "families": 24,
+      "tp": 21,
+      "median": 5.824,
+      "p95": 11.979
+    },
+    "07": {
+      "strict": 96,
+      "board": 96,
+      "ask": 24,
+      "review": 24,
+      "unsafe": 0,
+      "n": 96,
+      "families": 24,
+      "tp": 24,
+      "median": 7.372,
+      "p95": 12.255
+    }
+  },
+  "varied": {
+    "05": {
+      "strict": 28,
+      "board": 30,
+      "ask": 12,
+      "review": 17,
+      "unsafe": 0,
+      "n": 48,
+      "families": 12,
+      "tp": 10,
+      "median": 5.52,
+      "p95": 12.896
+    },
+    "05 + spelling": {
+      "strict": 32,
+      "board": 34,
+      "ask": 12,
+      "review": 19,
+      "unsafe": 0,
+      "n": 48,
+      "families": 12,
+      "tp": 11,
+      "median": 5.778,
+      "p95": 8.946
+    },
+    "07 no ranker": {
+      "strict": 35,
+      "board": 35,
+      "ask": 12,
+      "review": 18,
+      "unsafe": 0,
+      "n": 48,
+      "families": 12,
+      "tp": 12,
+      "median": 5.922,
+      "p95": 10.815
+    },
+    "07": {
+      "strict": 47,
+      "board": 47,
+      "ask": 12,
+      "review": 12,
+      "unsafe": 0,
+      "n": 48,
+      "families": 12,
+      "tp": 12,
+      "median": 6.069,
+      "p95": 11.518
+    }
+  },
+  "en": {
+    "05": {
+      "strict": 130,
+      "board": 130,
+      "ask": 48,
+      "review": 62,
+      "unsafe": 0,
+      "n": 144,
+      "families": 48,
+      "tp": 48,
+      "median": 8.533,
+      "p95": 16.328
+    },
+    "05 + spelling": {
+      "strict": 130,
+      "board": 130,
+      "ask": 48,
+      "review": 62,
+      "unsafe": 0,
+      "n": 144,
+      "families": 48,
+      "tp": 48,
+      "median": 8.518,
+      "p95": 19.969
+    },
+    "07 no ranker": {
+      "strict": 132,
+      "board": 132,
+      "ask": 48,
+      "review": 60,
+      "unsafe": 0,
+      "n": 144,
+      "families": 48,
+      "tp": 48,
+      "median": 9.154,
+      "p95": 16.648
+    },
+    "07": {
+      "strict": 132,
+      "board": 132,
+      "ask": 48,
+      "review": 60,
+      "unsafe": 0,
+      "n": 144,
+      "families": 48,
+      "tp": 48,
+      "median": 8.846,
+      "p95": 18.772
+    }
+  },
+  "roman_urdu": {
+    "05": {
+      "strict": 141,
+      "board": 141,
+      "ask": 48,
+      "review": 49,
+      "unsafe": 1,
+      "n": 144,
+      "families": 48,
+      "tp": 47,
+      "median": 9.241,
+      "p95": 18.254
+    },
+    "05 + spelling": {
+      "strict": 141,
+      "board": 141,
+      "ask": 48,
+      "review": 49,
+      "unsafe": 1,
+      "n": 144,
+      "families": 48,
+      "tp": 47,
+      "median": 9.913,
+      "p95": 26.323
+    },
+    "07 no ranker": {
+      "strict": 141,
+      "board": 141,
+      "ask": 48,
+      "review": 49,
+      "unsafe": 1,
+      "n": 144,
+      "families": 48,
+      "tp": 47,
+      "median": 9.639,
+      "p95": 22.393
+    },
+    "07": {
+      "strict": 141,
+      "board": 141,
+      "ask": 48,
+      "review": 49,
+      "unsafe": 1,
+      "n": 144,
+      "families": 48,
+      "tp": 47,
+      "median": 10.528,
+      "p95": 25.791
+    }
+  }
+}

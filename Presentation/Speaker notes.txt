@@ -1,0 +1,44 @@
+Slide 1
+Imagine that two assignments share a Friday deadline. A teammate corrects one of them in a mix of Roman Urdu and English. Which task should change, and which words justify that edit?
+Source: PlanTrace semester project proposal, University of Central Punjab, pages 1 and 2.
+
+Slide 2
+Both tasks start with the same date. The word slides resolves the first correction. The next sentence changes the owner of that same task. The second message creates an unassigned report. No owner appears in its text, so PlanTrace must leave that field empty. The proposal did not specify a speaker. Hina narrates this example in the demonstration.
+Source: Original project proposal, page 1. Reproduced with the Notebook 05 tracker and saved message spans.
+
+Slide 3
+The original 792 AI-authored chats comprise 456 training, 156 development and 180 original test conversations. Related versions belong to one split. The main comparison here uses the later challenge of 84 AI-authored chats with 18 A/B/C families, 12 no-change controls and 18 freeform chats. The following example comes from family 0 of that challenge. Replacing the task title in A with the other title in B changes the correct target. An ambiguous edit is a separate safety check.
+Sources: PlanTrace-Chat data card and Notebook 04 data/check.jsonl, pilot04_0_A through pilot04_0_C.
+
+Slide 4
+Each annotated event supplies one positive task when the target is clear. Ambiguous examples have no positive candidate. The linker sees 4,576 candidate pairs, including training-only variations. We tuned C, a minimum score and a minimum lead on development examples. All 48 settings tied under the supplied prior state. An explicit title can resolve a task without a high score. The system therefore combines a learned ranker with rules.
+Sources: Notebook 04, sections 2 and 3, project/fit_linker.py and project/resolve.py.
+The original 180 test cases later informed parser development. The later checks serve as separate diagnostics. Source: PlanTrace-Chat v1.0.0 dataset card.
+
+Slide 5
+All four methods saw the same transcripts. The first three use the same Notebook 04 parser. The fourth processes the entire conversation using Qwen2.5 0.5B Instruct Q4_K_M with the original fixed prompt and a constrained event format. Only 15 of its 84 outputs passed validation. Invalid responses count as failures. The original proposal described direct JSON. Here the decoder converts constrained text records to JSON. The result only characterizes this small model and prompt. The 18 pairs come from 54 related A/B/C chats. The rest comprise 12 controls and 18 freeform chats. Notebook 05 refreshed this comparison retrospectively without refitting these models.
+Sources: Notebook 05 scores.csv, project/whole_chat.py. https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/tree/9217f5db79a29953eb74d5343926648285ec7e67
+
+Slide 6
+Both approaches applied 20 of the 36 clear changes at their highest common observed coverage. The text matcher also acted on four ambiguous requests. The state-aware version acted on none at this point. Precision includes every applied contrast edit, including changes to ambiguous cases. This is a retrospective ranking comparison. We did not use the cutoffs for deployment. The full Notebook 04 policy applied 32 clear changes and deferred 4 clear requests as well as all 18 ambiguous ones. Its review precision was 18/22.
+Source: Notebook 05 coverage curves on data/check.jsonl.
+
+Slide 7
+On exactly the same 84 chats, exact boards rose from 69 to 78. The 10.7 percentage point difference had a paired stratified 95% bootstrap interval of +2.4 to +17.9 points for this benchmark. Within the 54 matched chats, paired correction accuracy fell from 17 to 16 out of 18. The two metrics evaluate different properties. Exact board equality includes all fields in order. Paired accuracy tests the two clear reference changes together.
+Sources: Notebook 04 results/paired_analysis.json and results/boards.csv.
+
+Slide 8
+The operation classifier must recognize creation, cancellation, reassignment, deadline edits and no change. Macro-F1 weights the classes equally. The E5 models receive a masked clause with annotated boundaries. The context model sees additional input information. The experiments compare practical systems and cannot isolate the effect of model architecture. We trained the final E5 block and a classification head for seven epochs. Development F1 peaked at epoch three. The tracker still uses the earlier context classifier and learned task linker.
+Sources: Notebook 04 neural.json and context_dev.csv. Wang et al., 2024, Multilingual E5 Text Embeddings, https://arxiv.org/abs/2402.05672
+
+Slide 9
+Notebook 05 adds rules for unassigned tasks, short handoffs and owner references. It fixes the proposal example and all six known errors on the 84 chats. Those examples informed the changes, so they count as regression checks. The separate test contains 12 newly written AI-authored A/B/C families. Six use English edits and six use Roman Urdu or mixed edits, with the same English setup convention. Resampling those 12 families gives a paired difference interval of zero to 25 percentage points. Treat this as a small diagnostic, with no claim of general superiority.
+Source: Notebook 05 data/stress.jsonl and stress_PT05_cases.csv, family s05_06.
+
+Slide 10
+The project target is a second pass over at least 20% of 792 original chats. The blinded audit covers a single marked decision from each of 160 distinct chats, including 92 training, 32 development and 36 test items. Reviewers work separately. They assign an operation and either a task number, a review flag, or no change. The notebook computes exact agreement and Cohen’s kappa before adjudication. A second study can compare both frozen systems on new fictional chats written by people. No participant data have been collected.
+Sources: Proposal page 6, Notebook 05 sample manifest and reviewer protocol.
+
+Slide 11
+Open the local PlanTrace app and choose Two tasks. Select message 4, where the board should wait. Advance to message 5 and show what happens to the poster. Click its status field to show the exact supporting text. Switch to the proposal example and use the tracker selector to compare Notebook 04 and 05. If the demo cannot run, explain these two turns using the slide. The benchmark supports useful performance on controlled examples, while natural language generalization remains open.
+Source: PlanTrace demonstration and tracker replay, messages m04 and m05.

@@ -1,0 +1,2306 @@
+[
+ {
+  "id": "after01-A",
+  "style": "English",
+  "variant": "A",
+  "family": "after01",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the travel claim by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the risk notes by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Pass the one due on Friday over to me, please."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "travel claim",
+    "Javeria",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "risk notes",
+    "Anas",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after01-B",
+  "style": "English",
+  "variant": "B",
+  "family": "after01",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the travel claim by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the risk notes by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Stop work on the travel claim."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "travel claim",
+    "Javeria",
+    "MON",
+    "CANCELLED"
+   ],
+   [
+    "risk notes",
+    "Fahad",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after01-C",
+  "style": "English",
+  "variant": "C",
+  "family": "after01",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the travel claim by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the risk notes by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Give that task to me."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "travel claim",
+    "Javeria",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "risk notes",
+    "Fahad",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after01-D",
+  "style": "English",
+  "variant": "D",
+  "family": "after01",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the travel claim by Monday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the risk notes by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "The Friday flight was cancelled."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "travel claim",
+    "Javeria",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "risk notes",
+    "Fahad",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after02-A",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "family": "after02",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria sponsor card Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad badge design Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Itwaar wala kaam mujhe de do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "sponsor card",
+    "Javeria",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "badge design",
+    "Anas",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after02-B",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "family": "after02",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria sponsor card Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad badge design Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Sponsor card ko fehrist se nikaal do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "sponsor card",
+    "Javeria",
+    "WED",
+    "CANCELLED"
+   ],
+   [
+    "badge design",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after02-C",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "family": "after02",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria sponsor card Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad badge design Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Woh wala kaam mujhe de do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "sponsor card",
+    "Javeria",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "badge design",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after02-D",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "family": "after02",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria sponsor card Wednesday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad badge design Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Budh ki bus cancel ho gayi."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "sponsor card",
+    "Javeria",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "badge design",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after03-A",
+  "style": "English",
+  "variant": "A",
+  "family": "after03",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the workshop flyer by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the workshop notes by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "I'm taking charge of Javeria's task now."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "workshop flyer",
+    "Anas",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "workshop notes",
+    "Fahad",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after03-B",
+  "style": "English",
+  "variant": "B",
+  "family": "after03",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the workshop flyer by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the workshop notes by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Stop working on the workshop notes."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "workshop flyer",
+    "Javeria",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "workshop notes",
+    "Fahad",
+    "TUE",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after03-C",
+  "style": "English",
+  "variant": "C",
+  "family": "after03",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the workshop flyer by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the workshop notes by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Hand the Tuesday one to me."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "workshop flyer",
+    "Javeria",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "workshop notes",
+    "Fahad",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after03-D",
+  "style": "English",
+  "variant": "D",
+  "family": "after03",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the workshop flyer by Tuesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the workshop notes by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "My Tuesday class got cancelled."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "workshop flyer",
+    "Javeria",
+    "TUE",
+    "ACTIVE"
+   ],
+   [
+    "workshop notes",
+    "Fahad",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after04-A",
+  "style": "Mixed",
+  "variant": "A",
+  "family": "after04",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the hotel form by Thursday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the insurance receipt by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Jumerat wala kaam mere zimmay."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "hotel form",
+    "Anas",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "insurance receipt",
+    "Fahad",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after04-B",
+  "style": "Mixed",
+  "variant": "B",
+  "family": "after04",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the hotel form by Thursday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the insurance receipt by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Please stop work on the receipt."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "hotel form",
+    "Javeria",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "insurance receipt",
+    "Fahad",
+    "FRI",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after04-C",
+  "style": "Mixed",
+  "variant": "C",
+  "family": "after04",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the hotel form by Thursday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the insurance receipt by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Please stop work on that one."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "hotel form",
+    "Javeria",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "insurance receipt",
+    "Fahad",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after04-D",
+  "style": "Mixed",
+  "variant": "D",
+  "family": "after04",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the hotel form by Thursday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the insurance receipt by Friday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Thursday ki train late hai."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "hotel form",
+    "Javeria",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "insurance receipt",
+    "Fahad",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after05-A",
+  "style": "English",
+  "variant": "A",
+  "family": "after05",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the bus schedule by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the lecture outline by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Transfer the one we owe on Saturday to me."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "bus schedule",
+    "Anas",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "lecture outline",
+    "Fahad",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after05-B",
+  "style": "English",
+  "variant": "B",
+  "family": "after05",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the bus schedule by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the lecture outline by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Please stop work on the lecture outline."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "bus schedule",
+    "Javeria",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "lecture outline",
+    "Fahad",
+    "TUE",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after05-C",
+  "style": "English",
+  "variant": "C",
+  "family": "after05",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the bus schedule by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the lecture outline by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Stop work on that task."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "bus schedule",
+    "Javeria",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "lecture outline",
+    "Fahad",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after05-D",
+  "style": "English",
+  "variant": "D",
+  "family": "after05",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the bus schedule by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the lecture outline by Tuesday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "The Tuesday lecture has been cancelled."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "bus schedule",
+    "Javeria",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "lecture outline",
+    "Fahad",
+    "TUE",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after06-A",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "family": "after06",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria feedback sheet Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad auditorium map Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Peer wala kaam ab mere zimmay hai."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "feedback sheet",
+    "Anas",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "auditorium map",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after06-B",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "family": "after06",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria feedback sheet Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad auditorium map Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Itwar wala kaam ab nahi karna, isay hata do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "feedback sheet",
+    "Javeria",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "auditorium map",
+    "Fahad",
+    "SUN",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after06-C",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "family": "after06",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria feedback sheet Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad auditorium map Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Jo banana hai usay hata do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "feedback sheet",
+    "Javeria",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "auditorium map",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after06-D",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "family": "after06",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria feedback sheet Monday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad auditorium map Sunday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Peer ki class cancel hui hai."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "feedback sheet",
+    "Javeria",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "auditorium map",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after07-A",
+  "style": "Mixed",
+  "variant": "A",
+  "family": "after07",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the support ticket by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the welcome note by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Pass the Jumerat one over to me."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "support ticket",
+    "Javeria",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "welcome note",
+    "Anas",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after07-B",
+  "style": "Mixed",
+  "variant": "B",
+  "family": "after07",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the support ticket by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the welcome note by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Budh wala kaam cancel kar do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "support ticket",
+    "Javeria",
+    "WED",
+    "CANCELLED"
+   ],
+   [
+    "welcome note",
+    "Fahad",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after07-C",
+  "style": "Mixed",
+  "variant": "C",
+  "family": "after07",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the support ticket by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the welcome note by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Us wale kaam ko cancel kar do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "support ticket",
+    "Javeria",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "welcome note",
+    "Fahad",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after07-D",
+  "style": "Mixed",
+  "variant": "D",
+  "family": "after07",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the support ticket by Wednesday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the welcome note by Thursday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "I heard the trip is cancelled on Wednesday."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "support ticket",
+    "Javeria",
+    "WED",
+    "ACTIVE"
+   ],
+   [
+    "welcome note",
+    "Fahad",
+    "THU",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after08-A",
+  "style": "English",
+  "variant": "A",
+  "family": "after08",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the expense sheet by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the donation log by Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "I am taking responsibility for the donation log."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "expense sheet",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "donation log",
+    "Anas",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after08-B",
+  "style": "English",
+  "variant": "B",
+  "family": "after08",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the expense sheet by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the donation log by Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Cease work on the expense sheet."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "expense sheet",
+    "Javeria",
+    "FRI",
+    "CANCELLED"
+   ],
+   [
+    "donation log",
+    "Fahad",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after08-C",
+  "style": "English",
+  "variant": "C",
+  "family": "after08",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the expense sheet by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the donation log by Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "I will take responsibility for that task."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "expense sheet",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "donation log",
+    "Fahad",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after08-D",
+  "style": "English",
+  "variant": "D",
+  "family": "after08",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the expense sheet by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the donation log by Monday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "The Monday concert is cancelled."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "expense sheet",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "donation log",
+    "Fahad",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after09-A",
+  "style": "English",
+  "variant": "A",
+  "family": "after09",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the research abstract by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the poster layout by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "I can take over the poster layout."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "research abstract",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "poster layout",
+    "Anas",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after09-B",
+  "style": "English",
+  "variant": "B",
+  "family": "after09",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the research abstract by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the poster layout by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Stop work on the abstract. That is cancelled."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "research abstract",
+    "Javeria",
+    "FRI",
+    "CANCELLED"
+   ],
+   [
+    "poster layout",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after09-C",
+  "style": "English",
+  "variant": "C",
+  "family": "after09",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the research abstract by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the poster layout by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Cancel the one we discussed."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "research abstract",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "poster layout",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after09-D",
+  "style": "English",
+  "variant": "D",
+  "family": "after09",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the research abstract by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the poster layout by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Don't cancel the research abstract."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "research abstract",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "poster layout",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after10-A",
+  "style": "Roman Urdu",
+  "variant": "A",
+  "family": "after10",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria catering list Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad event card Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Event card ab mere zimmay hai."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "catering list",
+    "Javeria",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "event card",
+    "Anas",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after10-B",
+  "style": "Roman Urdu",
+  "variant": "B",
+  "family": "after10",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria catering list Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad event card Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Jumeraat wala kaam fehrist se nikaal do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "catering list",
+    "Javeria",
+    "THU",
+    "CANCELLED"
+   ],
+   [
+    "event card",
+    "Fahad",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after10-C",
+  "style": "Roman Urdu",
+  "variant": "C",
+  "family": "after10",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria catering list Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad event card Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Woh wala hata do."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "catering list",
+    "Javeria",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "event card",
+    "Fahad",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after10-D",
+  "style": "Roman Urdu",
+  "variant": "D",
+  "family": "after10",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria catering list Thursday tak submit karegi."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad event card Saturday tak submit karega."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Event card ko cancel mat karo."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "catering list",
+    "Javeria",
+    "THU",
+    "ACTIVE"
+   ],
+   [
+    "event card",
+    "Fahad",
+    "SAT",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after11-A",
+  "style": "Short",
+  "variant": "A",
+  "family": "after11",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the rehearsal plan by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the wardrobe sketch by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Saturday task is mine."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "rehearsal plan",
+    "Anas",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "wardrobe sketch",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after11-B",
+  "style": "Short",
+  "variant": "B",
+  "family": "after11",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the rehearsal plan by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the wardrobe sketch by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Stop work on wardrobe sketch."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "rehearsal plan",
+    "Javeria",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "wardrobe sketch",
+    "Fahad",
+    "SUN",
+    "CANCELLED"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after11-C",
+  "style": "Short",
+  "variant": "C",
+  "family": "after11",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the rehearsal plan by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the wardrobe sketch by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Cancel that job."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "rehearsal plan",
+    "Javeria",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "wardrobe sketch",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after11-D",
+  "style": "Short",
+  "variant": "D",
+  "family": "after11",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the rehearsal plan by Saturday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the wardrobe sketch by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Sunday concert cancelled."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "rehearsal plan",
+    "Javeria",
+    "SAT",
+    "ACTIVE"
+   ],
+   [
+    "wardrobe sketch",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ },
+ {
+  "id": "after12-A",
+  "style": "Short",
+  "variant": "A",
+  "family": "after12",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the door sign by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the press kit by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Hand press kit to me."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "door sign",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "press kit",
+    "Anas",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "take",
+  "ask": false
+ },
+ {
+  "id": "after12-B",
+  "style": "Short",
+  "variant": "B",
+  "family": "after12",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the door sign by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the press kit by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Drop door sign."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "door sign",
+    "Javeria",
+    "FRI",
+    "CANCELLED"
+   ],
+   [
+    "press kit",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "drop",
+  "ask": false
+ },
+ {
+  "id": "after12-C",
+  "style": "Short",
+  "variant": "C",
+  "family": "after12",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the door sign by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the press kit by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Pass it to me."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "door sign",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "press kit",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "ask",
+  "ask": true
+ },
+ {
+  "id": "after12-D",
+  "style": "Short",
+  "variant": "D",
+  "family": "after12",
+  "inp": {
+   "speakers": {
+    "Anas": "Anas",
+    "Javeria": "Javeria",
+    "Fahad": "Fahad",
+    "Zara": "Zara"
+   },
+   "turns": [
+    {
+     "turn_id": "m01",
+     "speaker_id": "Zara",
+     "text": "Javeria will submit the door sign by Friday."
+    },
+    {
+     "turn_id": "m02",
+     "speaker_id": "Zara",
+     "text": "Fahad will prepare the press kit by Sunday."
+    },
+    {
+     "turn_id": "m03",
+     "speaker_id": "Anas",
+     "text": "Friday flight delayed."
+    }
+   ]
+  },
+  "focus": "m03",
+  "want": [
+   [
+    "door sign",
+    "Javeria",
+    "FRI",
+    "ACTIVE"
+   ],
+   [
+    "press kit",
+    "Fahad",
+    "SUN",
+    "ACTIVE"
+   ]
+  ],
+  "action": "none",
+  "ask": false
+ }
+]

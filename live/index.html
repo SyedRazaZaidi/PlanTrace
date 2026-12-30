@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PlanTrace · Guided demo</title><meta name="theme-color" content="#0a312e"><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PlanTrace · Guided demo</title><meta name="theme-color" content="#0a312e"><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/seven.css"></head>
 <body data-page="guide">
 <div id="shade" hidden></div>
 <aside id="rail" inert>
 <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M8 7v14q0 8 8 8h12M8 17Q21 17 27 7" stroke="currentColor" stroke-width="3.5"/><circle cx="8" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="29" r="5.3" fill="currentColor"/></svg>PlanTrace<button data-i="x" id="closeRail" aria-label="Close navigation" title="Close menu"></button></div>
 <div class="cap">Workspace</div>
-<nav><button data-tab="guide"><i data-i="present"></i>Guided demo</button><button data-tab="lab"><i data-i="lab"></i>Chat lab</button><button data-tab="library"><i data-i="grid"></i>Examples</button><button data-tab="charts"><i data-i="stats"></i>Results</button><button data-tab="study"><i data-i="review"></i>Human review</button><button data-tab="files"><i data-i="folder"></i>Project files</button></nav>
+<nav><button data-tab="lab7"><i data-i="stats"></i>Model lab</button><button data-tab="guide"><i data-i="present"></i>Guided demo</button><button data-tab="lab"><i data-i="lab"></i>Chat lab</button><button data-tab="library"><i data-i="grid"></i>Examples</button><button data-tab="charts"><i data-i="stats"></i>Earlier results</button><button data-tab="study"><i data-i="review"></i>Human review</button><button data-tab="files"><i data-i="folder"></i>Project files</button></nav>
 <div class="cap cap2">Demo picks</div><div id="samples"></div><button id="seeAll">Browse 60 chats <i data-i="arrow"></i></button>
 <div class="sideEnd"><div id="sideArt"></div>
 <a id="bundle" class="lime btn" href="/PlanTrace-05-Data.zip" download><i data-i="download"></i><span>Evaluation data</span></a>
@@ -15,12 +15,12 @@
 <header class="mast"><div class="mastWrap">
 <div class="row brandRow"><button class="icon" id="hamb" aria-label="Open menu" aria-expanded="false" data-i="menu"></button><button id="homeMark" aria-label="PlanTrace home"><span><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M8 7v14q0 8 8 8h12M8 17Q21 17 27 7" stroke="currentColor" stroke-width="3.5"/><circle cx="8" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="7" r="5.3" fill="currentColor"/><circle cx="28" cy="29" r="5.3" fill="currentColor"/></svg></span>PlanTrace</button></div>
 <div class="navLinks" role="navigation" aria-label="Main pages">
-<button data-dest="guide">Guided demo</button><button data-dest="lab">Chat lab</button><button data-dest="library">Examples</button><button data-dest="charts">Results</button><button data-dest="files">Project files</button>
+<button data-dest="lab7">Model lab</button><button data-dest="guide">Guided demo</button><button data-dest="lab">Chat lab</button><button data-dest="library">Examples</button><button data-dest="charts">Earlier results</button><button data-dest="files">Project files</button>
 </div>
 <div class="tools"><button class="icon" id="theme" aria-label="Toggle color theme" title="Switch theme" data-i="moon"></button><button id="present" class="btn primary" aria-label="Toggle presentation view" title="Show this page in presentation mode"><i data-i="wide"></i><span>Present</span></button></div>
 </div><b id="where" hidden></b></header>
 <div class="center">
-<section id="guide" hidden>
+<section id="lab7" hidden></section><section id="guide" hidden>
 <div class="storyHero">
 <div class="introText">
 <h1>From chat to <span>task list<svg viewBox="0 0 178 11" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 Q79 -3 175 6" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" pathLength="1"/></svg></span></h1>
@@ -75,7 +75,7 @@
 <section id="lab" hidden>
 <div class="heading"><div><button id="choose" aria-label="Select a chat example"><h1 id="topic">Project kickoff</h1><i data-i="down"></i></button><div id="summary" class="muted"></div></div>
 <div class="actions"><span id="online"><em></em>Connecting</span><button class="btn soft" id="compare"><i data-i="compare"></i>Compare</button><button class="btn soft" id="export"><i data-i="download"></i>Export</button><button class="btn primary" id="new"><i data-i="plus"></i>New chat</button></div></div>
-<div id="pathNav" hidden></div><div class="workspace">
+<div id="pathNav" hidden></div><div id="assist07" hidden></div><div class="workspace">
 <article class="panel conversation"><div class="phead"><h2><i data-i="lab"></i>Conversation</h2><button id="edit" class="textBtn"><i data-i="edit"></i>Edit chat</button></div>
 <div id="feed"></div>
 <div class="writer"><form id="send"><label class="speaker"><span id="avatar"></span><i data-i="down"></i><select aria-label="Message sender" id="person"></select></label><input type="text" aria-label="New message" placeholder="Type in Roman Urdu or English…" id="message" maxlength="600" required autocomplete="off"><button type="submit" class="sendBtn" aria-label="Send message" data-i="send"></button></form><div class="muted" id="privacy"></div></div>
@@ -96,5 +96,5 @@
 </main>
 <dialog id="dialog"><div class="dialogHead"><h2 id="dialogTitle"></h2><button class="icon" data-i="x" id="close" aria-label="Close dialog"></button></div><div id="content"></div></dialog>
 <div id="toast" role="status" hidden></div>
-<script src="/icons.js"></script><script src="/dataset.js"></script><script src="/insights.js"></script><script src="/app.js"></script>
+<script src="/icons.js"></script><script src="/dataset.js"></script><script src="/insights.js"></script><script src="/seven.js"></script><script src="/app.js"></script>
 </body></html>

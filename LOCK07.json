@@ -1,0 +1,23 @@
+{
+  "version": "07",
+  "note": "Locked before the new scenario suite. Legacy suites are diagnostic.",
+  "sha256": {
+    "data07/check.jsonl": "acd099766bcbc99eabf397ed5dcf2283d9ba28dbc236989957cbe7f910452f85",
+    "data07/dev.jsonl": "ac532d60f63168e3719f7526ae7f9a01c7f251c2d7f7c5cfb2291d0605953c19",
+    "data07/spelling.json": "f3ba411a1517c2eec6ce7e6d2edf8855d085b22ae1b6c105d68de9e2610f68ae",
+    "data07/stress.jsonl": "d07a2ebebdb82cb97e400fb40603c9345989406ecb7e56d8beb7cef285af857d",
+    "data07/train.jsonl": "c2c7e9e0aeeb1fd3d9e948e40a834f2e197cbac0a23c324543bc1305d8abb246",
+    "project/candidate.py": "ac831f4b0ddfe8581591575733ab1bf65c1c0b738ce82c93a1272832207b3f6c",
+    "project/engine.py": "317721cf4543b52f547831ab884146821ea0b16672282989e0b6f02a1ad7b2ad",
+    "project/refined.py": "75c53f4e360a6fdf52068ab5ccdae78f7e6d39620f720241a99a50c071910be5",
+    "project/resolve.py": "0a06493fa60ef6206132eb4eb4125ef29e9e61bfbe0e2228b5c71dbe3488efd8",
+    "project/revised.py": "7894549c891f06e7ce4331d635aa61839b1ec8168c5e6ba4d9411600f6a33b8d",
+    "project/spans07.py": "7adab315c069b50340ad819c08af55504e97ec294ac7fe089f260d270d0b4b8b",
+    "project/tracker.py": "5ce70b590fa909c877584c99a61f3ed9c1710045f25c351bf643b0a109026d85",
+    "resources/previous.json.gz": "ea6da56bea3d602a3a424724efcea5e35bc6540dd2b1010da55d566ce180e94b",
+    "results/linker.json": "c40e0a3d1d87c07fb0f1a73e2efda57b796328e7bf3d69e3c0d0390b66fb9517",
+    "results/span07.json": "de18b15c1d8171bc69b2b69d6f9713867423a5a3da6d810a86a7dcf30822d089",
+    "study07.py": "0a56a653577fe7c99be02b5324395488c3d8e61fb24e6b62cd4990febef36bb5",
+    "train07.py": "306cd6e353b13a4fe94ecc0df15da3a877126971da67f902e605aa1140700be3"
+  }
+}

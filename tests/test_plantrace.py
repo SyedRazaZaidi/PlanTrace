@@ -42,12 +42,12 @@ class PlanTraceTests(unittest.TestCase):
             {"Home Page": "TUE", "Help Page": "FRI"},
         )
 
-    def test_library_runs_on_all_three_versions_and_selectors(self):
+    def test_library_runs_on_all_five_versions_and_selectors(self):
         self.assertEqual(len(SCENARIOS), 60)
         self.assertEqual(len({c["id"] for c in SCENARIOS}), 60)
         self.assertEqual(sum(len(c["messages"]) for c in SCENARIOS), 617)
         for chat in SCENARIOS:
-            for version in ("first", "updated", "latest"):
+            for version in ("first", "updated", "latest", "seven", "plus"):
                 for method in ("Recency", "Text", "State"):
                     with self.subTest(chat=chat["id"], version=version, method=method):
                         output = analyze({**chat, "version": version, "method": method})
@@ -73,7 +73,7 @@ class PlanTraceTests(unittest.TestCase):
             self.assertTrue(lookup[route].is_file(), route)
         self.assertNotIn("/.git/config", lookup)
         self.assertNotIn("/serve.py", lookup)
-        self.assertEqual(len([k for k in lookup if k.endswith(".ipynb")]), 5)
+        self.assertEqual(len([k for k in lookup if k.endswith(".ipynb")]), 7)
         for data in ("Roman-Urdu", "Extended", "04-Data", "05-Data"):
             with zipfile.ZipFile(lookup[f"/PlanTrace-{data}.zip"]) as archive:
                 self.assertIsNone(archive.testzip())

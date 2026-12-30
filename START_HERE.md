@@ -1,62 +1,33 @@
-# PlanTrace 05
-### Roman Urdu–English task tracking  ·  AIDC 3063 Natural Language Processing
+# PlanTrace 07+  ·  Classroom walkthrough
 
-Clone the repository or extract the downloaded ZIP. Open **PlanTrace-Replay.html** in Chrome, Edge, Safari or Firefox for a presentation without Wi-Fi. The browser replays 540 saved runs across 60 examples, three tracker versions and three task selection methods. The charts use archived evaluation outputs. The form and Notebook 05 files are embedded in the replay.
+Use Python 3.10 or newer. Extract the whole ZIP to one folder. On Windows double-click **Start PlanTrace 07.bat**. On macOS or Linux open a terminal in this folder, run `python3 serve.py` and open http://127.0.0.1:8014/. Keep that terminal open during the demo. No network connection or extra packages are needed to run the local app.
 
-### Present the project in one minute
+If Python is unavailable, open **PlanTrace-07-Reader.html** to show the executed study, or **PlanTrace-Replay.html** to present the earlier version 05 walkthrough. The two files work offline. A live 07+ prediction needs the Python server.
 
-1. Open **Guided demo**. Select **Present** for a cleaner screen. Choose **Play demo**, or use the left and right arrow keys to go at your own pace.
-2. Say “PlanTrace reads a group chat and keeps a task list. Green shows the task, purple shows who is responsible, and amber shows the deadline.”
-3. In message 2, pause and point out that both the slides and the report are due Friday. The report still needs a volunteer.
-4. Continue to message 3. Say “Ayesha now has the slides until Monday. The report stays on Friday because the correction named the slides.” The crossed-out text shows the previous values.
-5. For a follow-up question, select **How it works** and **Try that example**. Both pages are due Friday. Advance to message 5 to resolve the ambiguity. Press Esc to leave presentation mode.
+## A two-minute presentation
 
-The four guided examples use PlanTrace 05 with current-board selection. Explanations and English glosses are written for teaching. The task lists come from model decisions. The online app runs the predictor and the offline page replays the same saved outputs. **Open in chat lab** shows the current step with more controls, including source messages, editing and tracker comparisons.
+1. **Model lab** · “PlanTrace turns a group chat into a task list. It tracks the task, the owner and the deadline, even when the conversation changes languages.”
+2. **Try a live chat** · Point out the two task names, survey and budget. Show that Fri and Mon have been expanded without changing the original evidence. Read “Woh wala kaam hata do” aloud. It means “Remove that task.” Two tasks fit, so the tracker asks. Select Budget, then Undo all choices.
+3. **Compare** · The left side shows 07+. Compare with 05 using the same messages. Explain how a classifier learned which words name the deliverable. Open Details to see the supporting phrase. A model score is a ranking signal, not a calibrated probability of correctness.
+4. **Model lab → Follow-up** · “We compared the two versions on the same 48 scripted conversations. Version 07 passed 32 and 07+ passed 47. We checked both the final board and whether it should have asked for help.”
+5. **Case explorer → 07+ errors** · Replay “Sunday concert cancelled.” The tracker cancels the wrong item because it shares the date. Reject this edit and show both tasks active. “My correction fixes the example in this session. Our reported score still counts the error.”
+6. **Notebook 07** · Show the title F1 heatmap, paired comparison and error analysis. Explain that the new chats cover only 12 starting boards. Independent evaluation on consented real chats is still pending.
 
-### Pick a scenario for class
+## Questions to prepare for
 
-Open **Examples** from the navigation bar or use **Library** above the conversation. The 60 examples contain 617 messages. They include 17 Roman Urdu chats, 22 English chats and 21 mixed chats. Search names or phrases, choose a setting, or filter by length and action. Star an example to keep it under Saved in this browser. Surprise me draws from the current selection.
+**Is it machine learning?** Yes. The pipeline uses the earlier operation classifier and task linker, then a new logistic model for title candidates. Normalization, negation and reference rules support the learned models. Report the parts separately.
 
-- **University innovation expo** has 42 messages and eight tasks. Use Key moments → Review to reach M16. Two tasks are due on Friday. Ask the class which task the organizer meant, then advance to M17. Next try M38 to see two cancellations in a single message.
-- **Website refresh** has two aligned versions. Use Key moments to select M03, then Compare languages. “Jumma wla kaam Mangal tak krdo” could describe either page. M05 resolves the target. Eight pairs support this side-by-side view.
-- **Hackathon control room** includes a request to transfer Eman’s task at M17. Look at the board first. She has two active tasks. Compare trackers to see whether a method acts or asks.
-- **Class challenge** includes 12 questions. Ask the class to predict the intended change from the previous task board. Reveal the answer, read the actual PlanTrace 05 output and open the chat at that message. The displayed score belongs to the participant. The last question demonstrates a model limitation.
-- **Export chats** saves the filtered collection as JSON or a CSV of messages. The live editor accepts the collection JSON and lets you choose a chat. PlanTrace-Scenarios.json contains all 60 chats and teaching notes. It can also be imported through New chat.
+**What prevents leakage?** Training and development chats have disjoint family IDs. The fit checks overlapping positive training and development examples. We froze 07 before the varied tests, then used the errors to develop 07+. The last 48 chats came after 07+ was frozen. They use similar templates and the same authorship process, which limits generalization.
 
-All examples are AI-authored illustrations. One missed handoff reuses a benchmark probe. The language pairs share scenarios. These examples are separate from model training and do not increase the evaluation sample. Task counts and action filters describe the default tracker's output. The scenario notes and quiz use intended outcomes, which can differ from those predictions.
+**Why does 05 score zero on the follow-up?** This test begins with unfamiliar lowercase titles. Missing an initial task makes the whole board fail, even when a later decision is correct. Show Varied chats to give context.
 
-### Analyze a new conversation
+**What should happen next?** Evaluate the frozen tracker with two independent reviewers on new, consented and anonymized chats. Include paraphrases, time expressions and unrelated cancellations. Measure agreement before resolving disagreements.
 
-From a terminal in the repository root, run `python serve.py` with Python 3.10 or newer. On some systems use `python3 serve.py` or `py serve.py`. Visit **http://127.0.0.1:8014/** in your browser. The application uses the Python standard library and the included weights. No model downloads, API key or GPU are needed for this app. Stop the server with Ctrl+C.
+## Reproduce the results
 
-Choose **New chat**. Include everyone mentioned in the participant list. Paste one message per line, or import a UTF-8 TXT file or an exported PlanTrace analysis JSON. Use fictional chats only. A short example follows.
-
-    Hina: Ali slides Friday tak submit karega.
-    Hina: Report bhi Friday ko due hai.
-    Ali: Slides Friday nahi, Monday. Ayesha submit karegi.
-
-Add Hina, Ali and Ayesha to the roster. Check that the slides move to Monday with Ayesha and the report stays on Friday. The local app does not save chats to disk. Export before refreshing. Keep the server local. The app has no accounts or access controls.
-
-### Optional deeper discussion
-
-1. **Project kickoff** · Open Chat lab and choose Project kickoff. Click Present and play the conversation. Ayesha takes over the slides. The final Roman Urdu instruction moves the Friday task to Wednesday. Click Slides for its source history and Details for the ranking. The score ranks candidate tasks and can be overridden by explicit rules.
-2. **Proposal example** · Use the title menu to pick this example. Check the two updates from the last message. Compare 05 and 04. Switch to calendar view. Use the arrow keys to step through messages, then Esc to leave presentation mode.
-3. **Results** · Use Detailed results for the full charts. Explain that a board matches only when every task ID, title, owner, date and status is correct in creation order. In the 36 new probes, version 05 matched 34 boards and version 04 matched 32. Both flagged 11 of 12 ambiguities. One extra solved pair in 12 families is a small, uncertain gain.
-4. **Case explorer** · Select an owner change sent for review. The tracker misses a handoff phrased as “The Tuesday job is mine starting today.” Discuss what extra language examples could help. Use the slider on the original matched challenge to explain why more reviews have a cost.
-
-### Reproduce the study
-
-Open [Notebook 05](notebooks/05_PlanTrace_Evaluation_and_Review.ipynb) in Colab and run all cells on CPU. Supply [PlanTrace-05-Data.zip](notebooks/PlanTrace-05-Data.zip) when prompted. For a read-only walkthrough use **PlanTrace-05-Reader.html**. The notebook records references, versions and the evaluation method. It reruns the trackers and scores the archived Qwen outputs. It does not retrain Qwen or E5. The application uses a classifier and learned linker with rule-based parsing. Model 05 changes rules in model 04.
-
-The small probes, benchmark messages and reference keys are AI-authored. The 84-chat challenge informed subsequent development. The English and Roman Urdu slices share scenarios. Do not pool them or present these figures as real-world performance. An exact board may still hide a missed review. The matrix measures actions at a focus turn, which explains why its errors can differ from the board count.
-
-### Independent review
-
-Open **Project files** and choose **Review guide**. **PlanTrace-Review.html** contains a blank audit of 160 decisions from distinct scenario families. Give reviewers only that file, separately. They should not see the answer keys, demo, charts or one another’s choices. Use aliases. Avoid personal data. Have each reviewer export JSON. Use reviewer_A.json and reviewer_B.json and select Two reviews in Notebook 05. A separate adjudicator can supply resolution.json. Keep the raw exports private. Report actual coverage and agreement. This package contains no completed human responses.
-
-### Contents
-
-- **serve.py**, **live/**, **project/**, **resources/** and **results/** run the local app. The DM Sans font is bundled with its SIL Open Font License in live/OFL.txt.
-- **PlanTrace-Replay.html** is the portable browser demonstration. **PlanTrace-Review.html** is the standalone review instrument.
-- **notebooks/PlanTrace-05-Data.zip** contains reproducibility code, model inputs, reference answers, split information and frozen outputs. See the notebook for provenance. See the [notebook guide](README.md#notebooks) to reproduce the earlier model fitting.
-- **notebooks/SHA256SUMS.txt** records checksums for the notebooks and their inputs.
+- Open **notebooks/07_PlanTrace.ipynb** in a fresh Colab CPU runtime. Choose Run all and upload **notebooks/PlanTrace-07-Data.zip** unchanged at the first prompt. The notebook scores the frozen release after checking a new fit. Its contents can be inspected by extracting the data archive separately.
+- The release was tested with Python 3.12, scikit-learn 1.8.0, NumPy 2.3.5 and Matplotlib 3.10.8. Colab package versions may differ. The initial cell verifies the input ZIP before loading code.
+- **notebooks/PlanTrace-07-Run.zip** contains saved figures, predictions and the run record. **results/final07/** contains the web comparison. Timing varies across runs.
+- To re-score locally with Python only, run `python final07.py`. This refreshes **results/final07/**. To validate the app, run `python -m unittest discover -s tests -v`.
+- **Guided demo**, the quiz and **Earlier results** preserve the earlier teaching material. **Model lab** and the default **Chat lab** use 07+. The historical stage 06 demo remains available under **Project files**.
+- Source data, labels and controlled benchmark chats were packaged for academic use. See **docs/DATA_SOURCES.md**. Never share private chats or reviewer answers.
