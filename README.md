@@ -1,35 +1,31 @@
-# PlanTrace · Roman Urdu and English task tracking
+# PlanTrace
 
-PlanTrace turns group chats into a task board. It tracks who agreed to do what, which deadlines changed and when to ask for clarification. Select a task to see the messages behind it.
+**Track tasks, owners and deadlines in English and Roman Urdu conversations.**
 
-[Classroom walkthrough](START_09.md) · [Open Notebook 09 in Colab](https://colab.research.google.com/github/SyedRazaZaidi/PlanTrace/blob/main/notebooks/09_PlanTrace.ipynb) · [Colab input ZIP](notebooks/PlanTrace-09-Data.zip) · [Saved run](notebooks/PlanTrace-09-Run.zip)
+[Run the classroom demo](START_HERE_PLANTRACE.md) · [Executed notebook](notebooks/10_PlanTrace.ipynb) · [Colab inputs](notebooks/PlanTrace-10-Data.zip) · [Saved run](notebooks/PlanTrace-10-Run.zip)
 
-![PlanTrace Studio 09 showing a bilingual conversation and the pitch deck deadline moving from Friday to Monday](docs/studio09.png)
+![PlanTrace showing a bilingual conversation, the pitch deck deadline change and three tasks](docs/workspace.png)
 
-## Run Studio 09
+## One conversation, one board
 
-1. [Download the project](https://github.com/SyedRazaZaidi/PlanTrace/archive/refs/heads/main.zip) and extract it. The text tracker uses Python 3.10 or newer and runs offline with the standard library.
-2. On Windows, double-click **Start PlanTrace 09.bat**. On macOS or Linux, run `python3 start09.py` in the extracted folder.
-3. Open [the local studio](http://127.0.0.1:8019/) and keep the terminal open. Select **Replay** to follow the deadline change. In **Examples**, try **Two Friday deadlines** and answer `dono` to see how a short reply resolves an ambiguous request.
+Run **Start PlanTrace.bat** on Windows or `python3 plantrace.py` on macOS and Linux. Open [PlanTrace on your computer](http://127.0.0.1:8019/). Python 3.10+ is the only runtime dependency for the text app. Earlier launchers and reports are preserved for reproducibility.
 
-## What changed in 09
+Select **Present → Class demo** to replay the original project example. Use **Ask PlanTrace** to ask about the current board and open the messages behind an answer. The assistant runs in the browser using patterns and task evidence. Use anonymized practice chats. Import and export details are in the [guide](START_HERE_PLANTRACE.md).
 
-Studio 09 keeps the trained 08 models fixed and adds rules for short assignments, spelling variants, dates and follow-up answers. In **Experiments** you can compare the two versions on the same conversation. **Graph** traces a decision back to its source. **Minutes** collects the decisions for export.
+## What the evidence supports
 
-| Scripted diagnostic | Studio 09 passes |
-| --- | ---: |
-| Spelling variants | 120 / 144 |
-| Changes to a message | 71 / 72 |
-| Follow-up dialogue | 144 / 144 |
-| **Total** | **335 / 360** |
+| Collection | Earlier tracker | Frozen candidate | After reviewing errors |
+| --- | ---: | ---: | ---: |
+| New scripted conversations | 20 / 32 | 29 / 32 | 32 / 32 |
+| Development checks | 335 / 360 | 360 / 360 | 360 / 360 |
+| Earlier challenge | 48 / 48 | 48 / 48 | 48 / 48 |
+| Earlier regression checks | 888 / 888 | 888 / 888 | 888 / 888 |
 
-These examples target the new rules. They measure performance on constructed cases and cannot estimate accuracy in everyday chats. Spelling accounts for 24 of the 25 failures. See [test cases](results/09/cases.json), [errors](results/09/failures.json) and [comparison with individual rules disabled](results/09/metrics.json).
+The frozen candidate passed 15/16 English and 14/16 Roman Urdu conversations. These are 16 matched, AI-authored scenarios. The last column checks fixes on familiar examples. No general accuracy guarantee follows from these results.
 
-In a separate [Studio 08 pilot](README-08.md), the two sets of judgments agreed on the action and target for 8 of 12 chats. Both earlier trackers matched 7 of those 8 shared decisions. The public project includes aggregate counts and omits personal submissions.
+The operation classifier, title ranker and task linker retain their trained parameters. Notebook 10 evaluates language rules for spelling, word order, references, deadlines and repeated assignments. It compares the candidate with archived predictions for three baselines on the same 84 chats. It keeps the earlier [human pilot](README-08.md) separate. See [per-chat predictions](results/10/predictions.csv), [unseen wording errors](results/10/errors.json), [frozen inputs](data10/lock.json) and [data credits](docs/DATA_SOURCES.md).
 
-## Project history
-
-The [first Git commit](https://github.com/SyedRazaZaidi/PlanTrace/commit/2323ad39d373feef5651b1a5307bbe0c3864ca6d) contains stages 01–05. The [commit history](https://github.com/SyedRazaZaidi/PlanTrace/commits/main/) also includes saved snapshots from stages 06–09, with separate imports for the 12-chat pilot and its results. Dates on those imports record when the snapshots entered Git. The notebooks contain the saved experiment outputs.
+Run `python3 study10.py` to regenerate results and `python3 -m unittest discover -s tests -v` to test the app. The input ZIP for Colab includes the exact Python sources and data. Earlier project snapshots and their import history are documented in [the prior study](README-09.md).
 
 ## Notebooks
 
@@ -46,8 +42,7 @@ Each notebook includes saved outputs. To reproduce a stage, download its matchin
 | 07 | [Title learning and safer edits](notebooks/07_PlanTrace.ipynb) | [Stage 07 data](notebooks/PlanTrace-07-Data.zip) |
 | 08 | [External validation and human review](notebooks/08_PlanTrace.ipynb) | [Stage 08 data](notebooks/PlanTrace-08-Data.zip) |
 | 09 | [Dialogue, spelling and controlled comparisons](notebooks/09_PlanTrace.ipynb) | [Stage 09 data](notebooks/PlanTrace-09-Data.zip) |
-
-Run `python check09.py` for Studio 09 and `python -m unittest discover -s tests -v` for the standard-library tests. Run `python study08.py` in an environment with scikit-learn to regenerate the numerical study. Read [the first-run instructions](START_HERE.md) for the human study workflow and demo script.
+| 10 | [Bilingual robustness and transfer](notebooks/10_PlanTrace.ipynb) | [Stage 10 data](notebooks/PlanTrace-10-Data.zip) |
 
 ## Credits
 
