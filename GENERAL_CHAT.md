@@ -17,8 +17,8 @@ The server loads the model into memory. Open [PlanTrace](http://127.0.0.1:8019/)
 
 ## What the assistant can see
 
-- **This board** matches English and Roman Urdu questions against the displayed task evidence in the browser. Open the message buttons to check an answer.
+- **This board** matches English and Roman Urdu questions against the displayed task evidence in the browser. Explicit edit requests use the server to prepare a proposed board. Only confirmation applies the change. Open the message buttons to check an answer.
 - **General chat** uses the app server’s language model. The browser submits the new question and up to three prior general exchanges, subject to the model context limit. It sends no task board or imported conversation automatically. Each mode has its own clear button. Reloading discards both histories.
-- The model cannot browse the web, open files, or update tasks. It may make factual errors. Check important answers and avoid sensitive information. The app keeps no persistent chat database. CPU inference can take time and handles one answer at a time. Select **Stop** to interrupt generation.
+- The model cannot browse the web, open files, or update tasks. It may make factual errors. Check important answers and avoid sensitive information. General conversations are separate from the optional SQLite board snapshots. CPU inference can take time and handles one answer at a time. Select **Stop** to interrupt generation.
 
 The dashboard reports the tracking studies. Its earlier Qwen 0.5B comparison uses a different model and evaluation task. Those scores do not measure the quality of answers from General chat.

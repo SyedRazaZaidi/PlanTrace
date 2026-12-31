@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlanTrace · Presenter's guide</title>
+<style>body{background:#f4f8f6;color:#163b32;font:17px/1.6 system-ui;margin:auto;padding:5% 5% 10%;max-width:850px}h1{font-size:clamp(32px,5vw,54px);line-height:1.08;letter-spacing:-1px}h2{margin-top:1.6em;line-height:1.25}h3{margin-bottom:0}p{margin:8px 0 15px}strong,small{color:#026651}small{font-weight:bold;letter-spacing:1.5px}blockquote{background:#0e4238;color:white;padding:20px 26px;border-radius:14px;margin:12px 0}kbd{font-family:inherit;padding:3px 7px;border:1px solid #aec8bd;border-radius:4px}section{break-inside:avoid}li{margin:9px 0}@media print{body{font-size:11pt;padding:0}h1{font-size:26pt}blockquote{color:inherit;border:1px solid #ccc}h2{break-after:avoid}}</style>
+<small>PLANTRACE　 /　 AIDC 3063</small>
+<h1>A five-minute classroom demonstration</h1>
+<p>Start the app before class. Keep the PowerPoint or the offline slides open as a backup. In the browser slides, use arrow keys to advance, <kbd>N</kbd> for notes and <kbd>F</kbd> for full screen. Use fictional messages throughout.</p>
+<section><h2>First minute · State the problem</h2>
+<blockquote>Two tasks share a Friday deadline. If a later message moves only one of them, can the system keep the other task intact and show why?</blockquote>
+<p>Choose <strong>Classroom demo</strong> in the sidebar. Read the final message aloud. Point out that the slides moved to Monday and Ayesha took over. The report stayed on Friday without an assigned owner. Open <strong>See reasoning</strong> for the source words.</p></section>
+<section><h2>Second minute · Let the teacher choose</h2>
+<p>Return to your chat. Choose <strong>Workspace → Examples → Two Friday deadlines</strong>. Read “Jumma wala kaam hata do.” Ask the audience which task should disappear. Show the available choices. Enter <strong>rehne do</strong> to preserve both.</p></section>
+<section><h2>Third minute · Confirm a change</h2>
+<p>Choose <strong>Two promises, one message</strong>. The initial message contains two assignments. Open <strong>Ask PlanTrace → This board</strong> and type the following.</p>
+<blockquote>Move the presentation to Wednesday.</blockquote>
+<p>First discard the proposal. Repeat it and confirm. Open the source link, then show <strong>Minutes → Roman Urdu</strong>. For an Urdu example, open <strong>Urdu script</strong> in Examples. Supported templates are limited. No external model is needed for these steps.</p></section>
+<section><h2>Fourth minute · Explain the evaluation</h2>
+<p>In <strong>Overview</strong>, compare English and Roman Urdu under <strong>Multilingual models</strong>. Select a bar to show the confusion matrix. On the bilingual transfer chart, choose <strong>Frozen</strong> and open an orange cell, then switch to <strong>After fixes</strong>.</p>
+<blockquote>Our frozen tracker passed 29 of 32 new scripted conversations. After inspecting the errors we repaired all three. The same 32 cases now help us catch regressions.</blockquote></section>
+<section><h2>Fifth minute · Discuss limits</h2>
+<p>Open the unrelated-question results. All 180 left the example board unchanged and seven prompted a clarification. This checks false edits on English information requests. The final bilingual system still needs blind human evaluation. Invite a new fictional chat in <strong>Challenge → Teacher’s chat</strong>.</p></section>
+<h2>Viva questions</h2>
+<section><h3>What did you train?</h3><p>The project includes an operation classifier, title ranker and task linker. Notebook 11 trained logistic regression classifiers using character features and frozen mBERT and XLM-R embeddings. The optional chat model uses pretrained weights.</p></section>
+<section><h3>Why can PlanTrace outperform a transformer?</h3><p>It receives the participant list and conversation history, and the scripted data follows domain patterns. The transformer classifiers use only the current message. A fair architecture-only test would equalize those inputs.</p></section>
+<section><h3>Does a high confidence estimate guarantee a correct task?</h3><p>No. The displayed estimate concerns the first message label. The task title, owner, target and date can still be wrong. A confidence band may contain few examples.</p></section>
+<section><h3>Is the chatbot the tracking model?</h3><p>No. This board uses tracked evidence and requests confirmation. General chat uses an optional local Qwen 1.5B model and cannot access the board or the internet. The earlier Qwen benchmark used a separate 0.5B model.</p></section>
+<section><h3>Why is there no final human accuracy figure?</h3><p>The 12-chat pilot concerns an earlier version. Agreement between reviewers was 8 out of 12. Independent writers and blinded annotations are still needed for the final system.</p></section>
+<section><h3>What would you improve next?</h3><p>Collect independently written bilingual chats with varied names, short references and informal spellings. Freeze the model and evaluation rules before seeing labels. Measure missed edits, wrong targets and unnecessary clarifications separately.</p></section></html>

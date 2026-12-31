@@ -1,0 +1,24 @@
+name: PlanTrace checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check release files
+        run: sha256sum --quiet -c SHA256SUMS.txt
+      - name: Run tracker, assistant and workspace tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify saved commands and external controls
+        run: |
+          python study12.py
+          python study13.py
+          git diff --exit-code -- results/final/commands.json results/final/audit.json

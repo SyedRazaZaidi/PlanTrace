@@ -180,6 +180,19 @@ samples.push(
     'Omar: Move the tickets to parson.',
   ],
 );
+samples.push(
+  [
+    'Two promises, one message',
+    'Noor: Ali kal tak presentation bana dega, lekin report Sara Friday ko submit karegi.',
+    'Noor: Ali ki presentation Monday tak postpone kar do.',
+  ],
+  [
+    'Urdu script',
+    'نور: علی جمعہ تک رپورٹ تیار کرے گا۔',
+    'نور: رپورٹ پیر تک منتقل کر دو۔',
+    'نور: رپورٹ سارہ کو دے دو۔',
+  ],
+);
 const extras = samples.length;
 let libraryReady = false;
 A.samples = async () => {
@@ -235,7 +248,7 @@ A.samples = async () => {
 A.dataInfo = () =>
   modal(
     'Your data',
-    `<p>Chats stay in this tab until reload or replacement. The Python tracker processes text on this app’s server in memory. The cloud preview sends selected messages to your workspace. Use the downloadable app on your own computer for local processing. This board searches the current conversation inside your browser. General chat sends your question and up to three prior exchanges from that tab to a model on the app server. It does not send the task board. General chat stays in this page until you clear it or reload. Avoid sensitive information.</p><p>Use fictional or anonymized conversations with permission. Dictation is optional and may use an online speech service. Files you export can include chat text and names.</p>`,
+    `<p>Unsaved chats stay in this tab until reload or replacement. Saved snapshots use SQLite on this app server. Clearing browser data loses your access key. Delete saved copies from Workspace → Saved before leaving a shared computer. The Python tracker processes text on this app’s server in memory. The cloud preview sends selected messages to your workspace. Use the downloadable app on your own computer for local processing. Board questions search the current chat in your browser. Task instructions are sent to the tracker for preview. General chat sends your question and up to three prior exchanges from that tab to a model on the app server. It does not send the task board. General chat stays in this page until you clear it or reload. Avoid sensitive information.</p><p>Use fictional or anonymized conversations with permission. Dictation is optional and may use an online speech service. Files you export can include chat text and names.</p>`,
   );
 function parseChat(raw) {
   const rows = [];
@@ -299,9 +312,11 @@ A.import = () => {
 
 // Ask PlanTrace answers from the current board and its evidence only.
 const assistant = $('assistant');
+assistant.addEventListener('close', cancelSpeech);
 let dialogue = [],
   lastTasks = [];
 function clearBot() {
+  resetProposal();
   dialogue = [];
   lastTasks = [];
   drafts.board = '';
@@ -489,6 +504,7 @@ function botLog() {
         `<div class="${r.me ? 'me' : 'botReply'}"><span>${r.me ? esc(r.text) : replyHtml(r.text)}</span>${r.ids?.length ? '<div class="group">' + [...new Set(r.ids)].map((i) => b('cite:' + i, '', 'Message ' + i, 'slim')).join('') + '</div>' : ''}${r.pending ? '<i class="thinking" aria-label="Generating answer"></i>' : ''}${r.note ? '<small>' + esc(r.note) + '</small>' : ''}</div>`,
     )
     .join('');
+  body.insertAdjacentHTML('beforeend', previewCard());
   body.scrollTop = body.scrollHeight;
 }
 function showBot() {
@@ -507,20 +523,22 @@ function showBot() {
       text:
         'Ask me about “' +
         title +
-        '” in English or Roman Urdu. I can show the messages behind each answer.',
+        '” in English or Roman Urdu. Try “Move the ' +
+        (openTasks()[0]?.title || 'report') +
+        ' to Friday” or ask for the source of a task.',
     });
   assistant.innerHTML = `<div class="paneltop row"><h2>${ico('spark')} Ask PlanTrace</h2><div class="group">${b('wipe', 'restart', '', 'slim plain', 'Clear this chat') + b('hideBot', 'x', '', 'slim plain', 'Close assistant')}</div></div>
  <div class="botModes" role="group" aria-label="Answer source">
  <button data-do="botMode:board" aria-pressed="${!general}">${ico('stack9', 16)}This board</button>
  <button data-do="botMode:general" aria-pressed="${general}">${ico('globe', 16)}General chat</button></div>
- <div class="botSource">${general ? (ready ? esc(modelStatus.model) + ' · No web access' : 'Local language model') : 'Current conversation · With message references'}</div>
+ <div class="botSource">${general ? (ready ? esc(modelStatus.model) + ' · No web access' : 'Local language model') : 'Current board · Confirm changes before applying'}</div>
  <div id="botLog" role="log" aria-live="polite"></div>
  <div class="botInput">${
    ready
      ? `<div class="group">${prompts[chatMode].map((v, i) => b('prompt:' + i, '', v, 'slim soft')).join('')}</div>
  <form id="botForm"><input id="question" placeholder="${general ? 'Ask a general question…' : 'Ask about this chat…'}" aria-label="Your question" maxlength="${general ? 1200 : 220}" autocomplete="off">
- ${pending ? b('stopReply', 'pause', 'Stop', 'primary') : '<button type="submit" class="primary" aria-label="Ask">' + ico('send9') + '</button>'}</form>
- <small>${general ? 'Only this Q&A goes to the app server. AI can make mistakes.' : 'Read-only · Searches this board in your browser'}</small>`
+ ${pending ? b('stopReply', 'pause', 'Stop', 'primary') : '<button type="submit" class="primary" aria-label="Ask">' + ico('send9') + '</button>'}</form>${voiceTools()}
+ <small>${general ? 'Only this Q&A goes to the app server. AI can make mistakes.' : 'Review proposed edits before applying them.'}</small>`
      : b('botMode:board', 'stack9', 'Ask about this board', 'soft')
  }</div>`;
   if (!assistant.open) assistant.showModal();
@@ -541,8 +559,7 @@ function showBot() {
     drafts[chatMode] = '';
     input.value = '';
     if (general) return askGeneral(q);
-    dialogue.push({ text: q, me: true }, ...answer(q));
-    botLog();
+    boardReply(q);
     input.focus();
   };
 }
@@ -553,6 +570,7 @@ A.ask = () => {
   showBot();
 };
 A.botMode = async (mode) => {
+  cancelSpeech();
   chatMode = mode;
   showBot();
   if (mode === 'general' && !modelStatus?.available) {
@@ -628,6 +646,8 @@ async function askGeneral(question) {
 }
 A.stopReply = () => generating?.abort();
 A.wipe = () => {
+  cancelSpeech();
+  if (chatMode === 'board') resetProposal();
   drafts[chatMode] = '';
   if (chatMode === 'general') {
     A.stopReply();
@@ -777,7 +797,21 @@ function studyView() {
     heading(
       'Research',
       'English benchmark · Roman Urdu and mixed-language task tracking',
-      b('files', 'folder', 'Project files') + link('/study', 'Read the study', true),
+      b('files', 'folder', 'Project files') +
+        link('/talk', 'Class presentation', true) +
+        link('/PlanTrace.pptx', 'PowerPoint with notes') +
+        link('/PlanTrace-Report.pdf', 'Final report') +
+        link('/final-run.zip', 'Saved final results') +
+        link('/guide', 'Demo guide and viva', true) +
+        available
+          .filter((k) => /^\/1[123]_/.test(k))
+          .sort()
+          .map((k, i) =>
+            link(k, ['Transformer comparison', 'Conversational tracking', 'Final evaluation'][i]),
+          )
+          .join('') +
+        link('/final-inputs.zip', 'Shared data for the final notebooks') +
+        link('/study', 'Read the study', true),
     ) +
       `<div class="split">
  <section class="panel pad"><div class="over">Board and clarification checks</div><h2>How often did the tracker get both right?</h2>
@@ -852,7 +886,28 @@ A.failure = (i) => {
 A.files = () =>
   modal(
     'Project files',
-    `<div class="lines">${available.includes('/PlanTrace.zip') ? link('/PlanTrace.zip', 'Complete PlanTrace project') : ''}${link('/study', 'Read the study', true) + link('/notebook.ipynb', 'Colab notebook') + link('/inputs.zip', 'Colab inputs') + link('/run.zip', 'Saved experiment') + link('/experiment.csv', 'Predictions and references') + link('/sample.txt', 'Sample chat') + link('/review.csv', 'Blank independent review sheet')}</div><details class="gap"><summary>Earlier research notebooks</summary><div class="lines gap">${available
+    `<div class="lines">${available.includes('/PlanTrace.zip') ? link('/PlanTrace.zip', 'Complete PlanTrace project') : ''}${
+      link('/talk', 'Class presentation', true) +
+      link('/PlanTrace.pptx', 'PowerPoint with notes') +
+      link('/PlanTrace-Report.pdf', 'Final report') +
+      link('/final-run.zip', 'Saved final results') +
+      link('/guide', 'Demo guide and viva', true) +
+      available
+        .filter((k) => /^\/1[123]_/.test(k))
+        .sort()
+        .map((k, i) =>
+          link(k, ['Transformer comparison', 'Conversational tracking', 'Final evaluation'][i]),
+        )
+        .join('') +
+      link('/final-inputs.zip', 'Shared data for the final notebooks') +
+      link('/study', 'Read the study', true) +
+      link('/notebook.ipynb', 'Colab notebook') +
+      link('/inputs.zip', 'Colab inputs') +
+      link('/run.zip', 'Saved experiment') +
+      link('/experiment.csv', 'Predictions and references') +
+      link('/sample.txt', 'Sample chat') +
+      link('/review.csv', 'Blank independent review sheet')
+    }</div><details class="gap"><summary>Earlier research notebooks</summary><div class="lines gap">${available
       .filter((k) => /^\/0\d_/.test(k))
       .sort()
       .map((k, i) =>
@@ -878,10 +933,12 @@ document.addEventListener('change', (e) => {
 });
 
 Promise.all(
-  ['/metrics', '/misses', '/available', '/visuals'].map((p) => fetch(p).then((r) => r.json())),
+  ['/metrics', '/misses', '/available', '/visuals', '/benchmark', '/audit'].map((p) =>
+    fetch(p).then((r) => r.json()),
+  ),
 )
   .then((data) => {
-    [stats, misses, available, overviewData] = data;
+    [stats, misses, available, overviewData, benchmark, audit] = data;
     if (view === 'overview' && D) overviewPage();
     if (view === 'study') studyView();
   })

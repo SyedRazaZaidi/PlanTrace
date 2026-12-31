@@ -511,6 +511,9 @@ const chapters = [
   ['Validation', 'Study external labels and the small human pilot.'],
   ['Dialogue', 'Follow clarifications and short assignments.'],
   ['Transfer', 'Compare matched scenarios and audit the fixes.'],
+  ['Transformers', 'Compare multilingual BERT and XLM-R with two classifiers.'],
+  ['Commands', 'Check confirmed changes and Urdu-script evidence.'],
+  ['Final audit', 'Check unrelated questions and remove one component at a time.'],
 ];
 A.chapter = (i) => {
   const [label, desc] = chapters[i];
@@ -537,7 +540,7 @@ function overviewPage() {
   paint(
     'main',
     `<div class="row heading intro"><div class="flex"><h1>Project overview</h1><p>From bilingual conversations to a traceable task board.</p></div>
- <div class="group">${b('report', 'download', 'Export', '') + b('view:desk', '', 'Open workspace ' + ico('arrow', 17), 'primary')}</div></div>
+ <div class="group">${(available.includes('/PlanTrace.zip') ? link('/PlanTrace.zip', 'Download ZIP') : '') + link('/talk', 'Slides', true) + b('report', 'download', 'Export', '') + b('view:desk', '', 'Open workspace ' + ico('arrow', 17), 'primary')}</div></div>
  <section class="signal">${waveField()}<div id="flow"></div></section>
  ${statTiles()}
  <div class="charts">${
@@ -562,7 +565,7 @@ function overviewPage() {
        )}</div><div class="row keys"><span><i></i>Already correct</span><span><i style="background:#b4a0fc"></i>Recovered</span></div>${caption('Known checks verify the fixes. The transfer test measures fresh wording.')}`,
    )
  }</div>
- <section class="panel plot journey"><div class="chartTitle"><h2>Research journey</h2>${b('files', 'folder', 'Project files', 'slim')}</div><p>Follow the work from the data to the final test. Select a stage for its notebook.</p><div class="chapterLine">${chapters.map(([label], i) => b('chapter:' + i, '', `<span>${i + 1}</span>${label}`)).join('')}</div></section>`,
+ ${experimentCard()}<section class="panel plot journey"><div class="chartTitle"><h2>Research journey</h2>${b('files', 'folder', 'Project files', 'slim')}</div><p>Follow the work from the data to the final test. Select a stage for its notebook.</p><div class="chapterLine">${chapters.map(([label], i) => b('chapter:' + i, '', `<span>${i + 1}</span>${label}`)).join('')}</div></section>`,
   );
   liveFlow();
   plotCompare();

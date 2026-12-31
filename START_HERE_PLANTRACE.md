@@ -6,7 +6,11 @@
 
 Extract the entire ZIP. Install Python 3.10 or newer if it is missing. On Windows, double-click **Start PlanTrace.bat** in the main folder. Keep the terminal open. On macOS or Linux, open a terminal in the folder containing plantrace.py and run `python3 plantrace.py`. Visit http://127.0.0.1:8019/ if the browser does not open automatically. The local text app works offline with the Python standard library.
 
-In the download, **source** contains the repository files, including the ten notebooks, their input archives, test suites and earlier studies. Only the main launcher is needed. Open **PlanTrace-Study.html** for an offline reading copy.
+In the download, **source** contains the repository files, including all thirteen notebooks, their input archives, test suites and earlier studies. Only the main launcher is needed. Open **Presentation/Final.html** in the source folder for the offline slide deck. The submission ZIP also puts the final report, PowerPoint, offline slides and viva guide in the top folder. Use the arrow keys to move between slides. Press N for notes and F for full screen.
+
+## Before presenting
+
+Use the **Faculty showcase** example first. Open **Saved** to keep a snapshot. Try **Ask PlanTrace → This board** and type “Move the slides to Wednesday.” Review, discard and repeat. Confirm the edit on the second try. The core demonstration works offline. Speech input requires a supported browser and may need an online service. General chat requires separate model installation. The original ten notebooks remain available alongside the three final experiments.
 
 ## Start with the visual overview
 
@@ -32,11 +36,15 @@ Choose a message with the arrows in the top graphic, then select its result to s
 
 ## Boundaries
 
-The board assistant searches the displayed plan and cites messages. It uses a small set of English and Roman Urdu question patterns and does not search the internet. Use full task titles and the listed participant names. The cue highlights and evidence labels are explanations, not calibrated probabilities. Review a date before importing a calendar file. For commitments, kal means tomorrow, parson means the day after tomorrow and “next Thursday” is Thursday in the following Monday–Sunday week. The meeting date applies to all turns, including imported chats.
+The board assistant previews edit requests before confirmation. For questions, it searches the displayed plan and cites messages. It uses a small set of English and Roman Urdu question patterns and does not search the internet. Use full task titles and the listed participant names. The cue highlights and evidence labels are explanations, not calibrated probabilities. Review a date before importing a calendar file. For commitments, kal means tomorrow, parson means the day after tomorrow and “next Thursday” is Thursday in the following Monday–Sunday week. The meeting date applies to all turns, including imported chats.
 
-Use fictional or anonymized examples with permission. The browser parses imports and sends the confirmed selection to the running Python server. The cloud preview processes that text in the workspace. Use the downloaded app locally for sensitive data. Optional speech recognition may use a browser provider. The app keeps no chat database. Export work before replacing a conversation or reloading the page.
+Use fictional or anonymized examples with permission. The browser parses imports and sends the confirmed selection to the running Python server. The cloud preview processes that text in the workspace. Use the downloaded app locally for sensitive data. Optional speech recognition may use a browser provider. Saved snapshots use a private SQLite file in the source directory. The browser holds the key. Anyone with access to the database file can read it. Do not share private data or that file. Export work before replacing a conversation or reloading the page.
 
-## Reproduce the latest study
+## Reproduce the final experiments
+
+Use a fresh Google Colab CPU session for each of **11_PlanTrace.ipynb**, **12_PlanTrace.ipynb** and **13_PlanTrace.ipynb**. Run all cells and upload **PlanTrace-Final-Data.zip** when prompted. You can use the same ZIP for each notebook. The executed notebooks include results even if you have no internet. All four files are in the source/notebooks folder. PlanTrace-Final-Run.zip contains the final CSV and JSON outputs.
+
+## Reproduce the earlier transfer study
 
 Use the notebook and matching input ZIP from **Project files** or the **notebooks** folder. In a new Google Colab CPU session upload **10_PlanTrace.ipynb**, run all cells and provide **PlanTrace-10-Data.zip** when requested. The saved run contains predictions, errors, metrics and a blank sheet for future review. Python users can run `python3 study10.py` from the source directory and `python3 -m unittest discover -s tests -v` for the automated checks.
 

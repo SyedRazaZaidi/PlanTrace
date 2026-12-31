@@ -1,0 +1,902 @@
+[
+ {
+  "id": 0,
+  "question": "in spanish, meet me tomorrow is said how",
+  "intent": "translate"
+ },
+ {
+  "id": 1,
+  "question": "in french, how do i say, see you later",
+  "intent": "translate"
+ },
+ {
+  "id": 2,
+  "question": "how do you say hello in japanese",
+  "intent": "translate"
+ },
+ {
+  "id": 3,
+  "question": "how do i ask about the weather in chinese",
+  "intent": "translate"
+ },
+ {
+  "id": 4,
+  "question": "how can i say \"cancel my order\" in french",
+  "intent": "translate"
+ },
+ {
+  "id": 5,
+  "question": "how do i say dinner in spanish",
+  "intent": "translate"
+ },
+ {
+  "id": 6,
+  "question": "how do you say good bye in french",
+  "intent": "translate"
+ },
+ {
+  "id": 7,
+  "question": "how do i say thank you in spanish",
+  "intent": "translate"
+ },
+ {
+  "id": 8,
+  "question": "how do i say good bye in chinese",
+  "intent": "translate"
+ },
+ {
+  "id": 9,
+  "question": "how can i say thank you very much in chinese",
+  "intent": "translate"
+ },
+ {
+  "id": 10,
+  "question": "i need to know how to say hello in france",
+  "intent": "translate"
+ },
+ {
+  "id": 11,
+  "question": "would you tell me how to say goodbye in france",
+  "intent": "translate"
+ },
+ {
+  "id": 12,
+  "question": "how do you say hello in mexico",
+  "intent": "translate"
+ },
+ {
+  "id": 13,
+  "question": "tell me how to say hello in chile",
+  "intent": "translate"
+ },
+ {
+  "id": 14,
+  "question": "i want to know how to say goodbye in france",
+  "intent": "translate"
+ },
+ {
+  "id": 15,
+  "question": "would you translate a sentence into russian for me, please",
+  "intent": "translate"
+ },
+ {
+  "id": 16,
+  "question": "would you translate a phrase into mandarin for me",
+  "intent": "translate"
+ },
+ {
+  "id": 17,
+  "question": "can you translate this name into spanish for me, please",
+  "intent": "translate"
+ },
+ {
+  "id": 18,
+  "question": "could you translate this into chinese for me, please",
+  "intent": "translate"
+ },
+ {
+  "id": 19,
+  "question": "could you translate water into dutch for me",
+  "intent": "translate"
+ },
+ {
+  "id": 60,
+  "question": "may i please have a definition for the work churlish",
+  "intent": "definition"
+ },
+ {
+  "id": 61,
+  "question": "i want to know what trenchant means",
+  "intent": "definition"
+ },
+ {
+  "id": 62,
+  "question": "what is the meaning of fascism",
+  "intent": "definition"
+ },
+ {
+  "id": 63,
+  "question": "can you tell me what a septuagenarian is",
+  "intent": "definition"
+ },
+ {
+  "id": 64,
+  "question": "can you define the word schadenfreude",
+  "intent": "definition"
+ },
+ {
+  "id": 65,
+  "question": "what does unsavory mean",
+  "intent": "definition"
+ },
+ {
+  "id": 66,
+  "question": "please define erection for me",
+  "intent": "definition"
+ },
+ {
+  "id": 67,
+  "question": "what does idiosyncratic mean",
+  "intent": "definition"
+ },
+ {
+  "id": 68,
+  "question": "tell me the meaning of condemnation",
+  "intent": "definition"
+ },
+ {
+  "id": 69,
+  "question": "define monetary for me please",
+  "intent": "definition"
+ },
+ {
+  "id": 70,
+  "question": "tell me the meaning of hegemony",
+  "intent": "definition"
+ },
+ {
+  "id": 71,
+  "question": "what does indignation mean",
+  "intent": "definition"
+ },
+ {
+  "id": 72,
+  "question": "define ambivalence for me please",
+  "intent": "definition"
+ },
+ {
+  "id": 73,
+  "question": "please define institutional racism",
+  "intent": "definition"
+ },
+ {
+  "id": 74,
+  "question": "define antagonist for me please",
+  "intent": "definition"
+ },
+ {
+  "id": 75,
+  "question": "what does distinguish mean",
+  "intent": "definition"
+ },
+ {
+  "id": 76,
+  "question": "what is the meaning of word alliance",
+  "intent": "definition"
+ },
+ {
+  "id": 77,
+  "question": "i need to know what dominate means",
+  "intent": "definition"
+ },
+ {
+  "id": 78,
+  "question": "what is the definition of the word migrate",
+  "intent": "definition"
+ },
+ {
+  "id": 79,
+  "question": "tell me please what paean means",
+  "intent": "definition"
+ },
+ {
+  "id": 280,
+  "question": "what time is it in france",
+  "intent": "time"
+ },
+ {
+  "id": 281,
+  "question": "what's the time in london right now",
+  "intent": "time"
+ },
+ {
+  "id": 282,
+  "question": "what hour is it in london",
+  "intent": "time"
+ },
+ {
+  "id": 283,
+  "question": "what's the time",
+  "intent": "time"
+ },
+ {
+  "id": 284,
+  "question": "what is the time in london",
+  "intent": "time"
+ },
+ {
+  "id": 285,
+  "question": "i need to know what time it is",
+  "intent": "time"
+ },
+ {
+  "id": 286,
+  "question": "what time of day is it in london",
+  "intent": "time"
+ },
+ {
+  "id": 287,
+  "question": "tell me what time it is",
+  "intent": "time"
+ },
+ {
+  "id": 288,
+  "question": "what time of day is it",
+  "intent": "time"
+ },
+ {
+  "id": 289,
+  "question": "what time is it in the pacific timezone",
+  "intent": "time"
+ },
+ {
+  "id": 290,
+  "question": "what time is it in pacific standard time",
+  "intent": "time"
+ },
+ {
+  "id": 291,
+  "question": "what time is it over in pacific time",
+  "intent": "time"
+ },
+ {
+  "id": 292,
+  "question": "what time is in over there in pacific standard time",
+  "intent": "time"
+ },
+ {
+  "id": 293,
+  "question": "what time is it in the pacific standard time",
+  "intent": "time"
+ },
+ {
+  "id": 294,
+  "question": "what is the time in paris now",
+  "intent": "time"
+ },
+ {
+  "id": 295,
+  "question": "time in manhattan",
+  "intent": "time"
+ },
+ {
+  "id": 296,
+  "question": "how late is it now in ourense",
+  "intent": "time"
+ },
+ {
+  "id": 297,
+  "question": "what is the current time right now in hollywood",
+  "intent": "time"
+ },
+ {
+  "id": 298,
+  "question": "what time is it now in michigan",
+  "intent": "time"
+ },
+ {
+  "id": 299,
+  "question": "what's the clock say",
+  "intent": "time"
+ },
+ {
+  "id": 320,
+  "question": "when is my flight going to board",
+  "intent": "flight_status"
+ },
+ {
+  "id": 321,
+  "question": "when am i boarding my flight",
+  "intent": "flight_status"
+ },
+ {
+  "id": 322,
+  "question": "at what time should i be boarding my flight",
+  "intent": "flight_status"
+ },
+ {
+  "id": 323,
+  "question": "can you please update the status of flight dl123",
+  "intent": "flight_status"
+ },
+ {
+  "id": 324,
+  "question": "when is the expected arrival of flight dl123",
+  "intent": "flight_status"
+ },
+ {
+  "id": 325,
+  "question": "is flight dl123 due to land as schedule",
+  "intent": "flight_status"
+ },
+ {
+  "id": 326,
+  "question": "will flight dl123 be on time",
+  "intent": "flight_status"
+ },
+ {
+  "id": 327,
+  "question": "are there any expected delays for flight dl123",
+  "intent": "flight_status"
+ },
+ {
+  "id": 328,
+  "question": "i would like to know flight dl123's status",
+  "intent": "flight_status"
+ },
+ {
+  "id": 329,
+  "question": "tell me flight dl123's statud",
+  "intent": "flight_status"
+ },
+ {
+  "id": 330,
+  "question": "for flight dl123 what's the status",
+  "intent": "flight_status"
+ },
+ {
+  "id": 331,
+  "question": "could you tell me the status of flight dl123",
+  "intent": "flight_status"
+ },
+ {
+  "id": 332,
+  "question": "when is my flight expected to arrive",
+  "intent": "flight_status"
+ },
+ {
+  "id": 333,
+  "question": "at what time is my flight scheduled to land",
+  "intent": "flight_status"
+ },
+ {
+  "id": 334,
+  "question": "what time is my flight going to land",
+  "intent": "flight_status"
+ },
+ {
+  "id": 335,
+  "question": "ostensibly when is my flight going to land",
+  "intent": "flight_status"
+ },
+ {
+  "id": 336,
+  "question": "when is my flight going to arrive",
+  "intent": "flight_status"
+ },
+ {
+  "id": 337,
+  "question": "what time does my flight board",
+  "intent": "flight_status"
+ },
+ {
+  "id": 338,
+  "question": "what is the boarding time for my upcoming flight",
+  "intent": "flight_status"
+ },
+ {
+  "id": 339,
+  "question": "when is my flight boarding",
+  "intent": "flight_status"
+ },
+ {
+  "id": 600,
+  "question": "whats the travel time to redmond right now",
+  "intent": "distance"
+ },
+ {
+  "id": 601,
+  "question": "travel time to bend, oregon",
+  "intent": "distance"
+ },
+ {
+  "id": 602,
+  "question": "how long will the trip to portland be",
+  "intent": "distance"
+ },
+ {
+  "id": 603,
+  "question": "how long is it going to take me to get to bellevue",
+  "intent": "distance"
+ },
+ {
+  "id": 604,
+  "question": "how long will it take to get to tacoma",
+  "intent": "distance"
+ },
+ {
+  "id": 605,
+  "question": "how long is the drive to the closest gas station",
+  "intent": "distance"
+ },
+ {
+  "id": 606,
+  "question": "how much time to drive to the closest bank",
+  "intent": "distance"
+ },
+ {
+  "id": 607,
+  "question": "can you tell me the drive time to the nearest gas station",
+  "intent": "distance"
+ },
+ {
+  "id": 608,
+  "question": "i need to know how long it will take me to get to the bank",
+  "intent": "distance"
+ },
+ {
+  "id": 609,
+  "question": "how long will it take for me to get to the gas station",
+  "intent": "distance"
+ },
+ {
+  "id": 610,
+  "question": "what is the remaining time until we are at our destination",
+  "intent": "distance"
+ },
+ {
+  "id": 611,
+  "question": "how many miles away am i from madison square garden",
+  "intent": "distance"
+ },
+ {
+  "id": 612,
+  "question": "how long would it take to get to chicago by bus",
+  "intent": "distance"
+ },
+ {
+  "id": 613,
+  "question": "how long to seattle on a bus",
+  "intent": "distance"
+ },
+ {
+  "id": 614,
+  "question": "how long is it to ann arbor by bus",
+  "intent": "distance"
+ },
+ {
+  "id": 615,
+  "question": "how long to washington dc on a bus",
+  "intent": "distance"
+ },
+ {
+  "id": 616,
+  "question": "if going to lake placid, ny, how long would it be by bus",
+  "intent": "distance"
+ },
+ {
+  "id": 617,
+  "question": "what is the average time it takes to get to target in los angeles",
+  "intent": "distance"
+ },
+ {
+  "id": 618,
+  "question": "can you please tell me how long it will take to get to target in austin",
+  "intent": "distance"
+ },
+ {
+  "id": 619,
+  "question": "how long would it take to get to mcdonald's in houston",
+  "intent": "distance"
+ },
+ {
+  "id": 640,
+  "question": "what is the timezone of saigon",
+  "intent": "timezone"
+ },
+ {
+  "id": 641,
+  "question": "what timezone is hanoi in",
+  "intent": "timezone"
+ },
+ {
+  "id": 642,
+  "question": "what timezone do ho chi minh use",
+  "intent": "timezone"
+ },
+ {
+  "id": 643,
+  "question": "what timezone is honolulu in",
+  "intent": "timezone"
+ },
+ {
+  "id": 644,
+  "question": "what timezone is paris in",
+  "intent": "timezone"
+ },
+ {
+  "id": 645,
+  "question": "which time zone is germany is in",
+  "intent": "timezone"
+ },
+ {
+  "id": 646,
+  "question": "what are the time zones of russia",
+  "intent": "timezone"
+ },
+ {
+  "id": 647,
+  "question": "which time zones does european countries use",
+  "intent": "timezone"
+ },
+ {
+  "id": 648,
+  "question": "what is the time zone of china",
+  "intent": "timezone"
+ },
+ {
+  "id": 649,
+  "question": "tell me the timezone for hong kong",
+  "intent": "timezone"
+ },
+ {
+  "id": 650,
+  "question": "which timezone contains the city of orlando",
+  "intent": "timezone"
+ },
+ {
+  "id": 651,
+  "question": "british columbia can be found in what timezone",
+  "intent": "timezone"
+ },
+ {
+  "id": 652,
+  "question": "in what timezone is atlanta located",
+  "intent": "timezone"
+ },
+ {
+  "id": 653,
+  "question": "give me the timezone where vancouver is",
+  "intent": "timezone"
+ },
+ {
+  "id": 654,
+  "question": "what timezone is the country in",
+  "intent": "timezone"
+ },
+ {
+  "id": 655,
+  "question": "is the timezone there different",
+  "intent": "timezone"
+ },
+ {
+  "id": 656,
+  "question": "what's the timezone over there",
+  "intent": "timezone"
+ },
+ {
+  "id": 657,
+  "question": "what's london's timezone",
+  "intent": "timezone"
+ },
+ {
+  "id": 658,
+  "question": "do you know london's timezone",
+  "intent": "timezone"
+ },
+ {
+  "id": 659,
+  "question": "what timezone is london in",
+  "intent": "timezone"
+ },
+ {
+  "id": 1180,
+  "question": "give me the date",
+  "intent": "date"
+ },
+ {
+  "id": 1181,
+  "question": "tell me the date",
+  "intent": "date"
+ },
+ {
+  "id": 1182,
+  "question": "which day is it today",
+  "intent": "date"
+ },
+ {
+  "id": 1183,
+  "question": "what day of the week are we on",
+  "intent": "date"
+ },
+ {
+  "id": 1184,
+  "question": "in 4 days, what date will it be",
+  "intent": "date"
+ },
+ {
+  "id": 1185,
+  "question": "would you let me know what date it will be in 3 days",
+  "intent": "date"
+ },
+ {
+  "id": 1186,
+  "question": "tell me the date it will be 5 days from now",
+  "intent": "date"
+ },
+ {
+  "id": 1187,
+  "question": "would you let me know today's date",
+  "intent": "date"
+ },
+ {
+  "id": 1188,
+  "question": "i need to know the date it will be 4 days from now",
+  "intent": "date"
+ },
+ {
+  "id": 1189,
+  "question": "let me know what date it will be in 3 days",
+  "intent": "date"
+ },
+ {
+  "id": 1190,
+  "question": "let me know what today's date is",
+  "intent": "date"
+ },
+ {
+  "id": 1191,
+  "question": "i would like to get today's date",
+  "intent": "date"
+ },
+ {
+  "id": 1192,
+  "question": "what date will it be 8 days from now",
+  "intent": "date"
+ },
+ {
+  "id": 1193,
+  "question": "what date will it be 9 days from now",
+  "intent": "date"
+ },
+ {
+  "id": 1194,
+  "question": "what date will it be 6 days from now",
+  "intent": "date"
+ },
+ {
+  "id": 1195,
+  "question": "what date will it be 5 days from now",
+  "intent": "date"
+ },
+ {
+  "id": 1196,
+  "question": "what date will it be 7 days from now",
+  "intent": "date"
+ },
+ {
+  "id": 1197,
+  "question": "tell me what today's date is",
+  "intent": "date"
+ },
+ {
+  "id": 1198,
+  "question": "is today monday",
+  "intent": "date"
+ },
+ {
+  "id": 1199,
+  "question": "what is the current date",
+  "intent": "date"
+ },
+ {
+  "id": 2160,
+  "question": "what's is the current weather forecast",
+  "intent": "weather"
+ },
+ {
+  "id": 2161,
+  "question": "tell me the forecast",
+  "intent": "weather"
+ },
+ {
+  "id": 2162,
+  "question": "what's the weather like",
+  "intent": "weather"
+ },
+ {
+  "id": 2163,
+  "question": "what's the forecast for the day",
+  "intent": "weather"
+ },
+ {
+  "id": 2164,
+  "question": "i need to know the weather",
+  "intent": "weather"
+ },
+ {
+  "id": 2165,
+  "question": "weather forecast please",
+  "intent": "weather"
+ },
+ {
+  "id": 2166,
+  "question": "what's today's weather",
+  "intent": "weather"
+ },
+ {
+  "id": 2167,
+  "question": "i need to know today's forecast",
+  "intent": "weather"
+ },
+ {
+  "id": 2168,
+  "question": "is it going to rain tomorrow",
+  "intent": "weather"
+ },
+ {
+  "id": 2169,
+  "question": "what is the weather outside",
+  "intent": "weather"
+ },
+ {
+  "id": 2170,
+  "question": "what will be the weather tomorrow",
+  "intent": "weather"
+ },
+ {
+  "id": 2171,
+  "question": "what is the weather in atlanta",
+  "intent": "weather"
+ },
+ {
+  "id": 2172,
+  "question": "what is the weather in tokyo",
+  "intent": "weather"
+ },
+ {
+  "id": 2173,
+  "question": "what's the humidity today",
+  "intent": "weather"
+ },
+ {
+  "id": 2174,
+  "question": "what was the temperature yesterday",
+  "intent": "weather"
+ },
+ {
+  "id": 2175,
+  "question": "what's today's high and low",
+  "intent": "weather"
+ },
+ {
+  "id": 2176,
+  "question": "what's the weather today",
+  "intent": "weather"
+ },
+ {
+  "id": 2177,
+  "question": "what's the chance of rain",
+  "intent": "weather"
+ },
+ {
+  "id": 2178,
+  "question": "how cold is it in wisconsin today",
+  "intent": "weather"
+ },
+ {
+  "id": 2179,
+  "question": "can you tell the temperature it will tomorrow",
+  "intent": "weather"
+ },
+ {
+  "id": 2940,
+  "question": "is there much traffic between here and work right now",
+  "intent": "traffic"
+ },
+ {
+  "id": 2941,
+  "question": "what's the traffic like right now for my route to work",
+  "intent": "traffic"
+ },
+ {
+  "id": 2942,
+  "question": "is the traffic bad going downtown right now",
+  "intent": "traffic"
+ },
+ {
+  "id": 2943,
+  "question": "how's the traffic this morning",
+  "intent": "traffic"
+ },
+ {
+  "id": 2944,
+  "question": "how bad is the traffic on the way to downtown",
+  "intent": "traffic"
+ },
+ {
+  "id": 2945,
+  "question": "what's the traffic like going to central park",
+  "intent": "traffic"
+ },
+ {
+  "id": 2946,
+  "question": "is there heavy traffic on the way to the city",
+  "intent": "traffic"
+ },
+ {
+  "id": 2947,
+  "question": "how bad is traffic on the way into oakville right now",
+  "intent": "traffic"
+ },
+ {
+  "id": 2948,
+  "question": "how does the traffic look on my way to work right now",
+  "intent": "traffic"
+ },
+ {
+  "id": 2949,
+  "question": "what does my commute look like",
+  "intent": "traffic"
+ },
+ {
+  "id": 2950,
+  "question": "what is the traffic like on the road to downtown dallas",
+  "intent": "traffic"
+ },
+ {
+  "id": 2951,
+  "question": "what kind of traffic is on hwy 1 going to the downtown area right now",
+  "intent": "traffic"
+ },
+ {
+  "id": 2952,
+  "question": "how is the traffic on rt 5 towards my work , community bank",
+  "intent": "traffic"
+ },
+ {
+  "id": 2953,
+  "question": "is there any traffic on the road i take home from work right now, rt 40",
+  "intent": "traffic"
+ },
+ {
+  "id": 2954,
+  "question": "tell me how the traffic is on rt 7 to the airport today",
+  "intent": "traffic"
+ },
+ {
+  "id": 2955,
+  "question": "what will the traffic be like if i headed out to work right now",
+  "intent": "traffic"
+ },
+ {
+  "id": 2956,
+  "question": "what kind of traffic can i expect on the way to church",
+  "intent": "traffic"
+ },
+ {
+  "id": 2957,
+  "question": "how's the traffic to work",
+  "intent": "traffic"
+ },
+ {
+  "id": 2958,
+  "question": "can you give me a traffic update for a trip to the grocery store",
+  "intent": "traffic"
+ },
+ {
+  "id": 2959,
+  "question": "how's the traffic looking if i headed to fred meyer",
+  "intent": "traffic"
+ }
+]

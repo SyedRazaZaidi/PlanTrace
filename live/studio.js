@@ -305,10 +305,10 @@ function workspace() {
   }
   paint(
     'main',
-    `<div class="row heading worktitle"><div class="projectTitle"><button data-do="samples" class="projectIcon" aria-label="Switch example">${ico('rocket', 25)}</button><div class="flex"><h1><button class="name" data-do="samples">${esc(title)} ${ico('down', 19)}</button></h1><p><i class="live"></i> Live analysis <span>·</span> ${chat.length} messages <span>·</span> ${D.tasks.length} tasks</p></div></div><div class="group">${b('import', 'upload', 'Import chat') + b('export', 'download', 'Export') + b('new', 'plus', 'New chat', 'primary')}</div></div>
+    `<div class="row heading worktitle"><div class="projectTitle"><button data-do="samples" class="projectIcon" aria-label="Switch example">${ico('rocket', 25)}</button><div class="flex"><h1><button class="name" data-do="samples">${esc(title)} ${ico('down', 19)}</button></h1><p><i class="live"></i> Live analysis <span>·</span> ${chat.length} messages <span>·</span> ${D.tasks.length} tasks</p></div></div><div class="group">${b('snapshots', 'folder', 'Saved') + b('import', 'upload', 'Import chat') + b('export', 'download', 'Export') + b('new', 'plus', 'New chat', 'primary')}</div></div>
  <div class="split workspace"><section class="panel chat"><div class="row paneltop"><h2>${ico('chat', 19)} Conversation</h2><div class="group">${b('samples', 'stack9', 'Examples', 'slim soft') + b('options', 'dots', '', 'plain slim', 'Edit chat')}</div></div>
  
- <div id="thread" class="thread"></div><div id="player"></div><div class="compose"><textarea id="draft" maxlength="600" rows="2" aria-label="New message" placeholder="Write in English or Roman Urdu…">${esc(draft)}</textarea><div class="row"><input id="speaker" value="${esc(speaker)}" placeholder="Speaker" maxlength="36" aria-label="Speaker"><div class="group">${b('voice', 'mic', '', 'plain', 'Dictate') + b('send', 'send9', '', 'primary', 'Send message')}</div></div></div></section>
+ <div id="thread" class="thread"></div><div id="player"></div><div class="compose"><textarea id="draft" maxlength="600" rows="2" aria-label="New message" placeholder="Type in English, Roman Urdu or اردو…">${esc(draft)}</textarea><div class="row"><input id="speaker" value="${esc(speaker)}" placeholder="Speaker" maxlength="36" aria-label="Speaker"><div class="group">${b('voice', 'mic', '', 'plain', 'Dictate') + b('send', 'send9', '', 'primary', 'Send message')}</div></div></div></section>
  <div class="stack"><section class="hero">${artwork()}<div id="trace" aria-live="polite"></div></section><section class="panel"><div class="tabs" id="boardTabs"></div><div class="results" id="out"></div></section></div></div>`,
   );
   $('draft').oninput = (e) => (draft = e.target.value);
@@ -540,7 +540,7 @@ function trace(e, d) {
     ],
     [action(e), e.reason],
   ];
-  return `<div class="box quote">${quote}</div><p class="thin"><mark class="c0">Person</mark>　<mark class="c1">Task</mark>　<mark class="c2">Date</mark>　<mark class="c3">Cue</mark></p><div>${steps.map(([a, v], i) => `<div class="step" style="animation-delay:${i * 0.09}s"><span class="glyph c${i % 4}">${i + 1}</span><div class="flex"><b>${esc(a)}</b><p>${esc(v)}</p></div></div>`).join('')}</div><p class="thin">Highlights show matching words. The final decision also uses the active board and context rules. The language estimate does not select a model.</p>`;
+  return `<div class="box quote" dir="auto">${quote}</div>${inspector(d, e)}<p class="thin"><mark class="c0">Person</mark>　<mark class="c1">Task</mark>　<mark class="c2">Date</mark>　<mark class="c3">Cue</mark></p><div>${steps.map(([a, v], i) => `<div class="step" style="animation-delay:${i * 0.09}s"><span class="glyph c${i % 4}">${i + 1}</span><div class="flex"><b>${esc(a)}</b><p>${esc(v)}</p></div></div>`).join('')}</div><p class="thin">Highlights show matching words. The final decision also uses the active board and context rules. The language estimate does not select a model.</p>`;
 }
 A.why = () => {
   const i = sel;
@@ -749,14 +749,15 @@ function minutes() {
 }
 function renderMinutes() {
   return (
-    '<div class="lines">' +
-    minutes()
-      .map(([tag, text]) => {
-        let k = { h: 'h2', s: 'h3', p: 'p' }[tag];
-        return '<' + k + '>' + esc(text) + '</' + k + '>';
-      })
-      .join('') +
-    '</div>'
+    summaryBox() +
+    ('<div class="lines">' +
+      minutes()
+        .map(([tag, text]) => {
+          let k = { h: 'h2', s: 'h3', p: 'p' }[tag];
+          return '<' + k + '>' + esc(text) + '</' + k + '>';
+        })
+        .join('') +
+      '</div>')
   );
 }
 function download(name, body, type = 'text/plain;charset=utf-8') {

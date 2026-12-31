@@ -1,0 +1,292 @@
+[
+ {
+  "lang": "Mixed",
+  "name": "Mixed assignment",
+  "text": "Ali kal tak presentation bana dega, lekin report Sara Friday ko submit karegi.",
+  "actual": [
+   [
+    "presentation",
+    "Ali",
+    "TOMORROW",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "expected": [
+   [
+    "presentation",
+    "Ali",
+    "TOMORROW",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Mixed",
+  "name": "Postpone one",
+  "text": "Ali ki presentation Monday tak postpone kar do.",
+  "actual": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "expected": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Sara",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Mixed",
+  "name": "Handoff",
+  "text": "Give the report to Hira.",
+  "actual": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Hira",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "expected": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Hira",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Mixed",
+  "name": "Finish",
+  "text": "The report is done.",
+  "actual": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Hira",
+    "FRI",
+    "DONE"
+   ]
+  ],
+  "expected": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ],
+   [
+    "report",
+    "Hira",
+    "FRI",
+    "DONE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Mixed",
+  "name": "Cancel",
+  "text": "Cancel the presentation.",
+  "actual": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "CANCELLED"
+   ],
+   [
+    "report",
+    "Hira",
+    "FRI",
+    "DONE"
+   ]
+  ],
+  "expected": [
+   [
+    "presentation",
+    "Ali",
+    "MON",
+    "CANCELLED"
+   ],
+   [
+    "report",
+    "Hira",
+    "FRI",
+    "DONE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Urdu script",
+  "name": "Assignment",
+  "text": "علی جمعہ تک رپورٹ تیار کرے گا۔",
+  "actual": [
+   [
+    "report",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "expected": [
+   [
+    "report",
+    "Ali",
+    "FRI",
+    "ACTIVE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Urdu script",
+  "name": "Change date",
+  "text": "رپورٹ پیر تک منتقل کر دو۔",
+  "actual": [
+   [
+    "report",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "expected": [
+   [
+    "report",
+    "Ali",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Urdu script",
+  "name": "Change owner",
+  "text": "رپورٹ سارہ کو دے دو۔",
+  "actual": [
+   [
+    "report",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "expected": [
+   [
+    "report",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Urdu script",
+  "name": "Unsupported",
+  "text": "یہ ایک پیغام ہے۔",
+  "actual": [
+   [
+    "report",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "expected": [
+   [
+    "report",
+    "Sara",
+    "MON",
+    "ACTIVE"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ },
+ {
+  "lang": "Urdu script",
+  "name": "Cancel",
+  "text": "رپورٹ منسوخ کر دو۔",
+  "actual": [
+   [
+    "report",
+    "Sara",
+    "MON",
+    "CANCELLED"
+   ]
+  ],
+  "expected": [
+   [
+    "report",
+    "Sara",
+    "MON",
+    "CANCELLED"
+   ]
+  ],
+  "spans": true,
+  "ok": true
+ }
+]

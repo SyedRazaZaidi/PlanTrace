@@ -1,0 +1,235 @@
+.finalPlots {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 28px;
+  margin-top: var(--gap);
+}
+.finalPlots > div {
+  min-width: 0;
+}
+.finalPlots > div + div {
+  padding-left: 28px;
+  border-left: 1px solid var(--rule);
+}
+.modelRows {
+  display: grid;
+  gap: 5px;
+  margin: 14px -5px;
+}
+.modelRows button {
+  display: grid;
+  grid-template-columns: 125px 1fr 52px;
+  gap: 8px;
+  text-align: left;
+  padding: 7px 5px;
+  background: none;
+  box-shadow: none;
+  border: 0;
+  font-size: 13px;
+}
+.modelRows button:hover {
+  background: var(--bg);
+}
+.modelRows strong {
+  text-align: right;
+}
+.modelRows i {
+  display: block;
+  background: var(--bg);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.modelRows em {
+  display: block;
+  height: 12px;
+  border-radius: 10px;
+  background: var(--fill);
+  transform-origin: left;
+  animation: fillbar 0.65s both;
+}
+@keyframes fillbar {
+  from {
+    transform: scaleX(0);
+  }
+}
+.auditBlock {
+  background: linear-gradient(115deg, #0b3932, #0f644c);
+  border-radius: 16px;
+  padding: 19px 22px;
+  margin: 16px 0 12px;
+  color: white;
+}
+.auditBlock strong {
+  display: block;
+  font-size: 35px;
+  letter-spacing: -1.5px;
+  line-height: 1.25;
+  color: #d3fc92;
+}
+.auditBlock small {
+  font-size: 20px;
+  color: #cef4ec;
+}
+.auditBlock p {
+  color: #c9eee1;
+}
+.matrixWrap {
+  overflow: auto;
+}
+.opGrid {
+  width: 100%;
+  border-spacing: 4px;
+  font-size: 13px;
+  margin: 14px 0;
+}
+.opGrid th,
+.opGrid td {
+  padding: 9px 7px;
+  text-align: center;
+  border-radius: 6px;
+}
+.goodCell {
+  background: #087963;
+  color: white;
+}
+.badCell {
+  background: #ffe7d1;
+  color: #803e10;
+}
+.proposal,
+.summaryBox,
+.inspectTokens {
+  padding: 14px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--bg);
+  margin: 8px 0;
+}
+.proposal {
+  flex: none;
+  border-color: var(--sea);
+}
+.diffLine {
+  margin: 12px 0;
+  display: grid;
+  gap: 5px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.diffLine s {
+  color: var(--muted);
+}
+.summaryBox {
+  margin: 0 0 18px;
+}
+.summaryBox p {
+  white-space: pre-line;
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.75;
+}
+.snap small {
+  display: block;
+}
+.snap {
+  overflow-wrap: anywhere;
+}
+.voiceTools {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+.voiceTools select {
+  width: auto;
+  font-size: 12px;
+  padding: 2px 6px;
+}
+.voiceTools button {
+  font-size: 12px;
+  padding: 6px;
+}
+.voiceTools button:last-child {
+  margin-left: auto;
+}
+#voiceHint:not(:empty) {
+  margin: 3px 0 5px;
+}
+.tokenRow {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.tokenRow span {
+  border-radius: 6px;
+  padding: 4px 8px;
+  color: var(--violet);
+  background: var(--card);
+  font-weight: 600;
+  font-size: 13px;
+  animation: tokenFade 0.35s both;
+  overflow-wrap: anywhere;
+}
+@keyframes tokenFade {
+  from {
+    opacity: 0.1;
+    transform: translateY(5px);
+  }
+}
+.inspectTokens p {
+  font-size: 13px;
+}
+.chapterLine {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  row-gap: 16px;
+}
+.chapterLine button:nth-child(7):after {
+  display: none;
+}
+@media (max-width: 1100px) {
+  .finalPlots {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .finalPlots > div + div {
+    padding-left: 16px;
+  }
+}
+@media (max-width: 780px) {
+  .finalPlots {
+    grid-template-columns: 1fr;
+  }
+  .finalPlots > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+    padding: 16px 0 0;
+  }
+  .chapterLine {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .chapterLine button:after {
+    display: none;
+  }
+  .modelRows button {
+    grid-template-columns: 108px 1fr 44px;
+    font-size: 12px;
+  }
+}
+@media (max-height: 650px) {
+  #voiceHint,
+  .botInput > .group {
+    display: none !important;
+  }
+}
+@media print {
+  .printOverview .finalPlots {
+    display: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tokenRow span,
+  .modelRows em {
+    animation: none;
+  }
+}
